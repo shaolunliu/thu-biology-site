@@ -18,6 +18,7 @@
 | 新老師到職 | `people.json` 新增一筆（含 `name_en`、`slug`、`scholar.orcid`），個人頁會自動產生 |
 | 搜尋結果摘要文字、首頁標題 | `data/site.json` 的 `seo` |
 | 課程地圖（各學期課程、學分結構、畢業出路） | `data/courses.json` |
+| 課程與修業子頁（學生手冊、必修科目表、碩博士班規定、學程、網路資源） | `data/academic_pages.json`；附件放 `files`、圖片放 `images`，`_核對` 只給系辦看 |
 | 招生常見問題 | `data/pages.json` → `admissions.faq` |
 
 ## 照片總覽

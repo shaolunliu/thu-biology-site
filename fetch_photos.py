@@ -32,6 +32,11 @@ def targets():
             yield x["id"], x.get("image_source"), x.get("caption") or x.get("label")
     for x in news["items"]:
         yield "news-" + x["id"], x.get("image_source"), x["title"]
+    ap = ROOT / "data/academic_pages.json"
+    if ap.exists():
+        for pg in json.loads(ap.read_text(encoding="utf-8"))["pages"]:
+            for im in pg.get("images", []):
+                yield im["id"], im.get("image_source"), im.get("alt") or pg["title"]
 
 
 def existing(key):
@@ -40,12 +45,21 @@ def existing(key):
 
 def fetch_files():
     """courses.json 的 files：下載到 assets/files/<id><ext>"""
+    items = []
     p = ROOT / "data/courses.json"
-    if not p.exists():
-        return
+    if p.exists():
+        items += json.loads(p.read_text(encoding="utf-8")).get("files", [])
+    ap = ROOT / "data/academic_pages.json"
+    if ap.exists():
+        for pg in json.loads(ap.read_text(encoding="utf-8"))["pages"]:
+            items += pg.get("files", [])
     d = ROOT / "assets/files"
     d.mkdir(parents=True, exist_ok=True)
-    for f in json.loads(p.read_text(encoding="utf-8")).get("files", []):
+    seen = set()
+    for f in items:
+        if f["id"] in seen:
+            continue
+        seen.add(f["id"])
         out = d / (f["id"] + f.get("ext", ".pdf"))
         if out.exists() or not f.get("file_source"):
             continue

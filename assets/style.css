@@ -316,3 +316,19 @@ ul.plain{list-style:none;padding:0;margin:0}
 .cm-biomed .cm-chips li{background:#e8f0f8}
 .cm-ecology .cm-chips li{background:#f5eedf}
 .plain-list li{margin:.3rem 0}
+
+/* 課程與修業子頁 */
+.page-cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.page-cards a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.page-cards a:hover{border-color:var(--ochre)}
+.page-cards strong{display:block;color:var(--green);font-size:1.08rem}
+.page-cards span{display:block;font-size:.9rem;color:var(--muted);line-height:1.6;margin-top:2px}
+.rule-list li{margin:.4rem 0}
+.data-table td{text-align:left;font-size:1rem;font-weight:400;width:auto}
+.file-list{list-style:none;padding:0;display:grid;gap:8px}
+.file-list a{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;color:var(--ink)}
+.file-list a:hover{border-color:var(--ochre)}
+.f-ext{flex:none;min-width:44px;text-align:center;font-size:.75rem;font-weight:700;border:2px solid var(--green);color:var(--green);border-radius:6px;padding:1px 4px}
+.doc-img{margin:0 0 18px}
+.doc-img img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.doc-img figcaption{font-size:.88rem;color:var(--muted)}

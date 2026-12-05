@@ -56,119 +56,53 @@
       {
         "id": "undergrad",
         "title": "大學部",
-        "links": [
-          {
-            "label": "學生手冊",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course16"
-          },
-          {
-            "label": "必修科目表（生醫組）",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course11"
-          },
-          {
-            "label": "必修科目表（生態組）",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course12"
-          },
-          {
-            "label": "輔系",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course13"
-          },
-          {
-            "label": "雙學位",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course14"
-          },
-          {
-            "label": "碩士班先修課程",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course15"
-          },
-          {
-            "label": "開課明細",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Course17"
-          },
-          {
-            "label": "海外雙聯學位",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=dualdegree"
-          }
+        "pages": [
+          "handbook",
+          "required-biomed",
+          "required-ecology",
+          "minor",
+          "double-major",
+          "master-prereq",
+          "course-list",
+          "dual-degree"
         ]
       },
       {
         "id": "master",
         "title": "碩士班",
-        "links": [
-          {
-            "label": "必修科目表",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course21"
-          },
-          {
-            "label": "在學注意事項",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course22"
-          },
-          {
-            "label": "學位畢業申請",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course23"
-          },
-          {
-            "label": "先修課程",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course25"
-          },
-          {
-            "label": "其他資訊",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course24"
-          }
+        "pages": [
+          "master-required",
+          "master-notes",
+          "master-graduation",
+          "master-prereq",
+          "master-other"
         ]
       },
       {
         "id": "phd",
         "title": "博士班",
-        "links": [
-          {
-            "label": "必修科目表",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course31"
-          },
-          {
-            "label": "重要法規",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course32"
-          },
-          {
-            "label": "在學注意事項",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course33"
-          },
-          {
-            "label": "學位畢業申請",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course34"
-          }
+        "pages": [
+          "phd-required",
+          "phd-regulations",
+          "phd-notes",
+          "phd-graduation"
         ]
       },
       {
         "id": "programs",
         "title": "學程",
-        "links": [
-          {
-            "label": "生態產業學程",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course41"
-          },
-          {
-            "label": "教育學程",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course42"
-          },
-          {
-            "label": "生物技術學程",
-            "url": "http://agr.thu.edu.tw/bio01.htm"
-          }
+        "pages": [
+          "eco-industry",
+          "education-program",
+          "biotech-program"
         ]
       },
       {
         "id": "resources",
         "title": "網路資源",
-        "links": [
-          {
-            "label": "校內資源",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course51"
-          },
-          {
-            "label": "校外資源",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course52"
-          }
+        "pages": [
+          "campus-resources",
+          "external-resources"
         ]
       }
     ]

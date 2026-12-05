@@ -34,6 +34,7 @@ NEWS = load("news")
 PAGES = load("pages")
 PUBS = load("publications")["by_teacher"]
 COURSES = load("courses") if (DATA / "courses.json").exists() else None
+ACAD = {x["id"]: x for x in load("academic_pages")["pages"]} if (DATA / "academic_pages.json").exists() else {}
 GROUPS = {g["id"]: g for g in PEOPLE["groups"]}
 CATS = {c["id"]: c for c in NEWS["categories"]}
 
@@ -309,6 +310,40 @@ def course_map_html():
 <p class="note">課程資料最後核對日期 {e(C.get('source_checked', ''))}。</p>"""
 
 
+ACAD_SECTION = {"undergrad": "大學部", "master": "碩士班", "phd": "博士班", "programs": "學程", "resources": "網路資源"}
+
+
+def page_academic(a):
+    out = ""
+    for b in a.get("blocks", []):
+        h = f'<h2>{e(b["h"])}</h2>' if b.get("h") else ""
+        paras = "".join(f"<p>{e(x)}</p>" for x in b.get("paragraphs", []))
+        lst = ('<ul class="rule-list">' + "".join(f"<li>{e(x)}</li>" for x in b["list"]) + "</ul>") if b.get("list") else ""
+        tbl = ""
+        if b.get("table"):
+            t = b["table"]
+            tbl = ('<div class="table-wrap"><table class="credit-table data-table"><thead><tr>' + "".join(f'<th scope="col">{e(c)}</th>' for c in t["head"])
+                   + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in t["rows"]) + "</tbody></table></div>")
+        out += f"<section>{h}{tbl}{paras}{lst}</section>"
+    for g in a.get("groups", []):
+        out += f'<section><h2>{e(g["h"])}</h2>' + link_list([{"label": n, "url": u} for n, u in g["items"]]) + "</section>"
+    if a.get("images"):
+        imgs = "".join(f'<figure class="doc-img"><a href="{e(img_src(i["id"], i.get("image_source")))}" target="_blank" rel="noopener">'
+                       f'<img src="{e(img_src(i["id"], i.get("image_source")))}" alt="{e(i.get("alt", ""))}" loading="lazy" referrerpolicy="no-referrer"></a>'
+                       f'<figcaption>{e(i.get("alt", ""))}（點圖可放大）</figcaption></figure>' for i in a["images"])
+        out += f'<section class="doc-imgs">{imgs}</section>'
+    if a.get("files"):
+        lis = "".join(f'<li><a href="{e(file_href(f))}" download><span class="f-ext">{e(f.get("ext", "").lstrip(".").upper())}</span>{e(f["label"])}</a></li>' for f in a["files"])
+        out += f'<section><h2>表單與文件下載</h2><ul class="file-list">{lis}</ul></section>'
+    if a.get("links"):
+        out += f'<section><h2>相關系統與網站</h2>{link_list(a["links"])}</section>'
+    sec = a.get("section", "")
+    back = f'<p><a href="{href("academics", sec)}">← 回到課程與修業：{e(ACAD_SECTION.get(sec, ""))}</a></p>'
+    return (f'<div class="page-head"><div class="wrap"><p class="crumb"><a href="{href("academics")}">課程與修業</a> ／ {e(ACAD_SECTION.get(sec, ""))}</p>'
+            f'<h1>{e(a["title"])}</h1>{f"<p class=lead>{e(a[chr(108)+chr(101)+chr(97)+chr(100)])}</p>" if a.get("lead") else ""}</div></div>'
+            f'<div class="wrap content narrow">{out}{back}</div>')
+
+
 def page_index():
     quick = "".join(
         f'<li><a class="quick" href="{href(q["page"], q.get("anchor", "")) if q.get("page") else e(q["url"])}"'
@@ -425,6 +460,10 @@ def page_sections(key):
             continue
         paras = "".join(f"<p>{e(x)}</p>" for x in s.get("paragraphs", []))
         links = link_list(s["links"]) if s.get("links") else ""
+        if s.get("pages"):
+            links += '<ul class="page-cards">' + "".join(
+                f'<li><a href="{href("academics-" + pid)}"><strong>{e(ACAD[pid]["title"])}</strong><span>{e(ACAD[pid].get("lead", ""))}</span></a></li>'
+                for pid in s["pages"] if pid in ACAD) + "</ul>"
         secs += f'<section id="{s["id"]}"><h2>{e(s["title"])}</h2>{paras}{links}</section>'
     if p.get("faq"):
         qa = "".join(f'<details class="faq"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in p["faq"])
@@ -545,6 +584,8 @@ def all_pages():
         "careers": ("實習與就業", page_sections("careers")),
         "contact": ("聯絡我們", page_contact()),
     }
+    for aid, a in ACAD.items():
+        pages["academics-" + aid] = (a["title"], page_academic(a))
     for f in PEOPLE["faculty"]:
         pages["faculty-" + f["slug"]] = (f"{f['name']} {f['name_en']}｜{f['title']}", page_faculty_detail(f))
     for it in NEWS["items"]:
@@ -584,6 +625,8 @@ def jsonld_for(pid, title):
     if pid != "index":
         if pid.startswith("faculty-"):
             crumbs.append({"@type": "ListItem", "position": 2, "name": "師資陣容", "item": page_url("faculty")})
+        if pid.startswith("academics-"):
+            crumbs.append({"@type": "ListItem", "position": 2, "name": "課程與修業", "item": page_url("academics")})
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title, "item": page_url(pid)})
         out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
     if pid.startswith("faculty-"):
@@ -612,6 +655,9 @@ def description_for(pid):
     d = SITE["seo"]["descriptions"]
     if pid in d:
         return d[pid]
+    if pid.startswith("academics-") and pid[10:] in ACAD:
+        a = ACAD[pid[10:]]
+        return f"東海大學生命科學系{a['title']}。{a.get('lead', '')}"
     if pid.startswith("faculty-"):
         f = next(x for x in PEOPLE["faculty"] if "faculty-" + x["slug"] == pid)
         return (f"{f['name']}（{f['name_en']}），東海大學生命科學系{f['title']}，研究專長："
@@ -642,6 +688,14 @@ def head(title, css, pid="index", preview=False):
 
 # 舊站網址 → 新頁面（給 404.html 與 .htaccess 用）
 OLD_MAP = [
+    ("Course16", "academics-handbook.html"), ("Course11", "academics-required-biomed.html"), ("Course12", "academics-required-ecology.html"),
+    ("Course13", "academics-minor.html"), ("Course14", "academics-double-major.html"), ("Course15", "academics-master-prereq.html"),
+    ("Course17", "academics-course-list.html"), ("dualdegree", "academics-dual-degree.html"),
+    ("course21", "academics-master-required.html"), ("course22", "academics-master-notes.html"), ("course23", "academics-master-graduation.html"),
+    ("course24", "academics-master-other.html"), ("course25", "academics-master-prereq.html"),
+    ("course31", "academics-phd-required.html"), ("course32", "academics-phd-regulations.html"), ("course33", "academics-phd-notes.html"),
+    ("course34", "academics-phd-graduation.html"), ("course41", "academics-eco-industry.html"), ("course42", "academics-education-program.html"),
+    ("course51", "academics-campus-resources.html"), ("course52", "academics-external-resources.html"),
     ("999", "about.html#chair"), ("deve", "about.html#giving"), ("Regulation", "about.html#giving"), ("About3", "about.html#giving"),
     ("news1", "news.html#announce"), ("news3", "news.html#feature"), ("news4", "news.html#seminar"), ("news5", "news.html#course"),
     ("enrollnews", "admissions.html#undergrad"), ("Admission", "admissions.html"), ("page", "admissions.html#international"),
@@ -693,7 +747,8 @@ def build():
     shutil.copytree(ROOT / "assets", DIST / "assets")
 
     def cur_of(pid):
-        return "news" if pid.startswith("news-") else "faculty" if pid.startswith("faculty-") else pid
+        return ("news" if pid.startswith("news-") else "faculty" if pid.startswith("faculty-")
+                else "academics" if pid.startswith("academics-") else pid)
 
     # 正式版：多頁
     MODE["preview"] = False

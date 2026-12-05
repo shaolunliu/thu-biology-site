@@ -1,0 +1,1229 @@
+{
+  "_說明": "課程與修業各子頁的內容。每頁會產生 academics-<id>.html。files 的附件與 images 的圖片由 fetch_photos.py 下載到 assets/files、assets/img；_核對 欄位只給系辦看，不會顯示在網頁上。",
+  "pages": [
+    {
+      "id": "handbook",
+      "section": "undergrad",
+      "title": "學生手冊",
+      "lead": "請依自己的入學學年度，下載適用的學生手冊。",
+      "files": [
+        {
+          "id": "handbook-115",
+          "label": "115 學年度（2026）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2026%20(1).pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-114",
+          "label": "114 學年度（2025）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2025_merged.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-113",
+          "label": "113 學年度（2024）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2024%E8%88%87%E5%B0%81%E9%9D%A2.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-112",
+          "label": "112 學年度（2023）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2023.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-111",
+          "label": "111 學年度（2022）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2022-1110906(2).pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-110",
+          "label": "110 學年度（2021）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2021.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-109",
+          "label": "109 學年度（2020）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2020.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-108",
+          "label": "108 學年度（2019）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2019.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-107",
+          "label": "107 學年度（2018）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2018.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-106",
+          "label": "106 學年度（2017）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A2017-%E6%9C%80%E7%B5%82%E7%89%88.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "handbook-105",
+          "label": "105 學年度（2016）入學生適用",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E7%94%9F%E7%A7%91%E5%AD%B8%E7%94%9F%E6%89%8B%E5%86%8A201608.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "images": [
+        {
+          "id": "acad-handbook-1",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(37).png",
+          "alt": "學生手冊說明圖"
+        }
+      ]
+    },
+    {
+      "id": "required-biomed",
+      "section": "undergrad",
+      "title": "必修科目表（生醫組）",
+      "lead": "生物醫學組大學部必修科目一覽。",
+      "images": [
+        {
+          "id": "acad-req-biomed-1",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(18).png",
+          "alt": "生醫組必修科目表（第 1 頁）"
+        },
+        {
+          "id": "acad-req-biomed-2",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(20).png",
+          "alt": "生醫組必修科目表（第 2 頁）"
+        }
+      ],
+      "_核對": "舊站以圖片呈現，建議系辦提供文字或 Excel 版，改成可搜尋、可放大的表格。"
+    },
+    {
+      "id": "required-ecology",
+      "section": "undergrad",
+      "title": "必修科目表（生態組）",
+      "lead": "生態暨生物多樣性組大學部必修科目一覽。",
+      "images": [
+        {
+          "id": "acad-req-eco-1",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(21).png",
+          "alt": "生態組必修科目表（第 1 頁）"
+        },
+        {
+          "id": "acad-req-eco-2",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(22).png",
+          "alt": "生態組必修科目表（第 2 頁）"
+        }
+      ],
+      "_核對": "同上，建議改成文字表格。"
+    },
+    {
+      "id": "minor",
+      "section": "undergrad",
+      "title": "輔系",
+      "lead": "全校各系學生都可以申請輔修生命科學系，不分組。",
+      "blocks": [
+        {
+          "h": "必修科目",
+          "table": {
+            "head": [
+              "科目",
+              "學分"
+            ],
+            "rows": [
+              [
+                "普通生物學（一）",
+                "3"
+              ],
+              [
+                "普通生物學實驗（一）",
+                "1"
+              ],
+              [
+                "普通生物學（二）",
+                "3"
+              ],
+              [
+                "普通生物學實驗（二）",
+                "1"
+              ],
+              [
+                "遺傳學",
+                "3"
+              ],
+              [
+                "生態學",
+                "3"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "選修科目",
+          "paragraphs": [
+            "選修至少 6 學分。"
+          ],
+          "table": {
+            "head": [
+              "科目",
+              "學分"
+            ],
+            "rows": [
+              [
+                "遺傳學實驗",
+                "1"
+              ],
+              [
+                "生態學實驗",
+                "1"
+              ],
+              [
+                "分子生物學",
+                "3"
+              ],
+              [
+                "分子生物學實驗",
+                "1"
+              ],
+              [
+                "演化學",
+                "3"
+              ],
+              [
+                "生物統計",
+                "3"
+              ],
+              [
+                "生物統計實驗",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "畢業條件",
+          "paragraphs": [
+            "輔系共需修滿 20 學分。"
+          ]
+        }
+      ],
+      "_核對": "舊站標示必修 6 科 17 學分，但列出的科目合計 14 學分，請確認。"
+    },
+    {
+      "id": "double-major",
+      "section": "undergrad",
+      "title": "雙主修",
+      "lead": "想同時取得兩個學系的學位，可以申請雙主修。",
+      "blocks": [
+        {
+          "h": "申請時間與資格",
+          "list": [
+            "每年 9 月開學前後提出申請。",
+            "前一學年每學期學業平均成績須達 65 分以上。",
+            "向教務處課務組填寫申請表，並經加修學系同意。"
+          ]
+        },
+        {
+          "h": "學分要求",
+          "paragraphs": [
+            "除通識與共同必修外，須修畢加修學系的全部專業科目，約多修 40 至 90 學分，實際依各學系規定。"
+          ]
+        },
+        {
+          "h": "證書",
+          "paragraphs": [
+            "不另發證書，完成後會在畢業證書上加註雙主修學系名稱。"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "東海大學輔系、雙主修、學分學程資訊",
+          "url": "http://cross.mythu.org/law#"
+        }
+      ]
+    },
+    {
+      "id": "master-prereq",
+      "section": "undergrad",
+      "title": "碩士班先修課程",
+      "lead": "本系大學部同學可以在大三前申請先修碩士班課程，提早銜接研究所。",
+      "blocks": [
+        {
+          "h": "申請資格",
+          "paragraphs": [
+            "本系大學部在學學生。"
+          ]
+        },
+        {
+          "h": "申請期間",
+          "paragraphs": [
+            "自大二下學期結束前一個月起，至大三下學期結束前一個月止。"
+          ]
+        },
+        {
+          "h": "應備文件",
+          "list": [
+            "申請表",
+            "歷年成績單正本",
+            "學位選修暨研究計畫書"
+          ]
+        },
+        {
+          "h": "注意事項",
+          "paragraphs": [
+            "獲准修讀先修課程的同學，仍須參加碩士班甄試或考試，錄取後才取得碩士班學籍。",
+            "本系規定依循「東海大學碩士班先修課程實施要點」，細節請見系上施行細則。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "prereq-univ",
+          "label": "東海大學碩士班先修課程實施要點（PDF）",
+          "file_source": "https://aca.thu.edu.tw/upload/research_upload/60_%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E7%A2%A9%E5%A3%AB%E7%8F%AD%E5%85%88%E4%BF%AE%E8%AA%B2%E7%A8%8B%E5%AF%A6%E6%96%BD%E8%A6%81%E9%BB%9E1130423.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "prereq-dept",
+          "label": "生命科學系碩士班先修課程施行細則（2013 年版）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E5%AD%B8%E7%94%9F%E4%BA%94%E5%B9%B4%E4%B8%80%E8%B2%AB%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87-2013%E5%B9%B4%E7%89%88(1).doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "prereq-form",
+          "label": "碩士先修課程申請表（114）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E7%B3%BB%E7%A2%A9%E5%A3%AB%E5%85%88%E4%BF%AE%E8%AA%B2%E7%A8%8B%E7%94%B3%E8%AB%8B%E8%A1%A8(114).doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "prereq-plan",
+          "label": "碩士先修課程學位選修暨研究計畫書",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E7%A2%A9%E5%A3%AB%E5%85%88%E4%BF%AE%E8%AA%B2%E7%A8%8B%E5%AD%B8%E4%BD%8D%E9%81%B8%E4%BF%AE%E6%9A%A8%E7%A0%94%E7%A9%B6%E8%A8%88%E7%95%AB%E6%9B%B8.doc",
+          "ext": ".doc"
+        }
+      ]
+    },
+    {
+      "id": "course-list",
+      "section": "undergrad",
+      "title": "開課明細",
+      "lead": "每學期的開課科目與授課大綱，可以在學校的師生資訊系統查詢。",
+      "blocks": [
+        {
+          "h": "查詢步驟",
+          "list": [
+            "進入東海大學師生資訊系統，點選「其他資訊」中的開課明細查詢，或直接開啟「開課明細及授課大綱」頁面。",
+            "選擇學年度與學期，再選擇學系。請選「生命科學系」本身，不要選生醫組或生態組。",
+            "選擇大學部或研究所後送出查詢。",
+            "點選課程名稱，就能看到該門課的授課大綱。"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "開課明細及授課大綱（師生資訊系統）",
+          "url": "http://fsis.thu.edu.tw/wwwteac/teacpub/05_deptop_TFM.php"
+        },
+        {
+          "label": "東海大學師生資訊系統",
+          "url": "http://fsis.thu.edu.tw/wwwteac/ccsd3/ccsd3_gen.php?job=&loginn="
+        }
+      ],
+      "files": [
+        {
+          "id": "courses-1121",
+          "label": "112 學年度第 1 學期開課明細表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1121%E9%96%8B%E8%AA%B2%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "courses-1122",
+          "label": "112 學年度第 2 學期開課明細表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1122%E9%96%8B%E8%AA%B2%E6%98%8E%E7%B4%B0.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "images": [
+        {
+          "id": "acad-courselist-1",
+          "image_source": "https://biology.thu.edu.tw/img.php?img=1293_ae5e8374.jpg&dir=archive",
+          "alt": "師生資訊系統開課明細查詢畫面"
+        }
+      ],
+      "_核對": "舊站只放到 112 學年度的開課明細表，建議補上最新學期或只保留查詢步驟。"
+    },
+    {
+      "id": "dual-degree",
+      "section": "undergrad",
+      "title": "海外雙聯學位",
+      "lead": "東海大學與海外夥伴學校合作雙聯學位，生命科學系同學可以申請。詳細條件以國際處公告為準。",
+      "blocks": [
+        {
+          "h": "合作學校",
+          "table": {
+            "head": [
+              "學校",
+              "學制",
+              "適用學系",
+              "申請期限"
+            ],
+            "rows": [
+              [
+                "美國天普大學（Temple University）",
+                "學士 3 年＋碩士 2 年",
+                "全校",
+                "每年 4 月 1 日前"
+              ],
+              [
+                "美國北園大學（North Park University）",
+                "學士 2 年＋學士 2 年",
+                "限生命科學系",
+                "未公告"
+              ],
+              [
+                "法國雷恩商學院（ESC Rennes）",
+                "學士 3 年＋碩士 1 年",
+                "全校",
+                "每年 3 月 30 日前"
+              ],
+              [
+                "澳洲新南威爾斯大學（UNSW）",
+                "學士 3 年＋學士 1 年＋碩士 N 年",
+                "全校，限大三申請",
+                "3 月 30 日前；校內申請 3 月 1 日前，另有語言門檻"
+              ]
+            ]
+          }
+        }
+      ],
+      "files": [
+        {
+          "id": "dual-temple-1",
+          "label": "天普大學雙聯學位簡報",
+          "file_source": "https://oir.thu.edu.tw/files/users/67/%E6%9D%B1%E6%B5%B7-%E5%A4%A9%E6%99%AE%E5%A4%A7%E5%AD%B8%E7%A7%8B%E5%AD%A3-%E7%B0%A1%E5%A0%B1%E6%AA%94-20221020.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "dual-temple-2",
+          "label": "天普大學雙聯學位說明",
+          "file_source": "https://oir.thu.edu.tw/files/users/77/Temple%20DBMD-2023Jan_7.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "dual-unsw-english",
+          "label": "UNSW 英語入學門檻",
+          "file_source": "https://oir.thu.edu.tw/files/users/67/Study%20Abroad%20English%20Entry%20Requirements%20Flyer.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "國際處雙聯學位專頁",
+          "url": "https://oir.thu.edu.tw/front/303_dual_Joint_/303_1_OutDual/pages.php?ID=dGh1X29zYSYzMDNfMV9PdXREdWFs"
+        },
+        {
+          "label": "UNSW 雙聯學位資訊（Google Drive）",
+          "url": "https://drive.google.com/file/d/1X7rb5mL-mYMC81ZFqEzn5phpf65NQL4d/view?usp=sharing"
+        },
+        {
+          "label": "ESC Rennes 系所介紹（Google Drive）",
+          "url": "https://drive.google.com/drive/folders/1_zOfXdU8FmC0mU4Fm6AoKkobBE4yDVQ8?usp=drive_link"
+        }
+      ],
+      "_核對": "系主任的話提到與紐約州立大學的雙聯學位，但舊站此頁沒有列出，請補充。"
+    },
+    {
+      "id": "master-required",
+      "section": "master",
+      "title": "碩士班必修科目表",
+      "lead": "碩士班兩組都須修滿 30 學分，其中必修 16 學分、選修 14 學分。",
+      "blocks": [
+        {
+          "h": "生醫組",
+          "table": {
+            "head": [
+              "必修科目",
+              "學分"
+            ],
+            "rows": [
+              [
+                "碩士論文",
+                "6"
+              ],
+              [
+                "專題討論（一）",
+                "2"
+              ],
+              [
+                "專題討論（二）",
+                "2"
+              ],
+              [
+                "分子細胞生物學（一）",
+                "3"
+              ],
+              [
+                "分子細胞生物學（二）",
+                "3"
+              ],
+              [
+                "醫藥生物化學綜論（一）",
+                "2"
+              ],
+              [
+                "醫藥生物化學綜論（二）",
+                "2"
+              ]
+            ]
+          },
+          "paragraphs": [
+            "分子細胞生物學與醫藥生物化學綜論至少修習 6 學分。"
+          ]
+        },
+        {
+          "h": "生態組",
+          "table": {
+            "head": [
+              "必修科目",
+              "學分"
+            ],
+            "rows": [
+              [
+                "碩士論文",
+                "6"
+              ],
+              [
+                "專題討論（一）",
+                "2"
+              ],
+              [
+                "專題討論（二）",
+                "2"
+              ],
+              [
+                "進階生態與演化學（一）",
+                "3"
+              ],
+              [
+                "進階生態與演化學（二）",
+                "3"
+              ]
+            ]
+          },
+          "paragraphs": [
+            "另須從實驗設計、應用回歸分析、多變量統計分析、統計生態學四門課中擇一修習（各 3 學分）。"
+          ]
+        }
+      ],
+      "_核對": "生醫組列出的必修科目合計 20 學分，與標示的必修 16 學分不同；舊站「分子細胞生物學（一）」註明「至少修習 6 學分」，我改寫為兩類課程至少 6 學分，請確認。舊站寫「綜綸」應為「綜論」。"
+    },
+    {
+      "id": "master-notes",
+      "section": "master",
+      "title": "碩士班在學注意事項",
+      "lead": "修業年限、學分抵免、教學經驗與學位論文專業檢核的規定。",
+      "blocks": [
+        {
+          "h": "修業年限",
+          "list": [
+            "碩士班至少修業 1 年，最長 4 年；含休學最長 6 年。",
+            "休學最多 4 學期，可連續或分次。"
+          ]
+        },
+        {
+          "h": "抵免學分",
+          "list": [
+            "適用對象包括重新入學的研究生、依規定於入學前修習研究所課程者，以及大學部時修習碩士班課程、成績 70 分以上且未計入大學部畢業學分者。",
+            "開學後 2 週內，將大學部成績單正本、抵免學分申請表與修習碩士班課程證明書送交系辦。",
+            "已核准抵免的課程不得重複修習。"
+          ]
+        },
+        {
+          "h": "教學經驗",
+          "list": [
+            "碩士班、博士班學生都須完成。",
+            "每學期至少協助一門大學部實驗課，至少 2 學期。",
+            "每次實驗課後由授課老師與助教簽名，申請學位口試時須繳交教學經驗表。",
+            "博士生如具教育部講師資格，或在大專院校累計擔任講師 1 年以上，可以免除。"
+          ]
+        },
+        {
+          "h": "學位論文專業檢核",
+          "paragraphs": [
+            "本規定經 2021 年 2 月 25 日系務會議通過、3 月 19 日院務會議核定。論文題目須與指導教授的專業領域相關，申請時繳交題目、中英文摘要與參考文獻，並經指導教授同意。",
+            "研究主題與研究方法都須符合本系專業領域才算通過。小幅修改且研究方向不變者不必重新審查；更換指導教授或研究方向有重大改變時，須重新審查。",
+            "未通過者須依檢核表記載的理由，與指導教授修改後，在收到結果 3 個工作天內重新送審。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "grad-credit-transfer",
+          "label": "研究生抵免學分申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/21%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8A%B5%E5%85%8D%E5%AD%B8%E5%88%86%E7%94%B3%E8%AB%8B%E8%A1%A8.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "grad-ug-course-cert",
+          "label": "學士班學生修習碩士班課程證明書",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=330_ad1634f4.pdf&dir=archive&title=%E9%81%B8%E4%BF%AE%E7%A2%A9%E5%A3%AB%E8%AA%B2%E7%A8%8B%E8%AD%89%E6%98%8E%E6%9B%B8",
+          "ext": ".pdf"
+        },
+        {
+          "id": "grad-teaching-form",
+          "label": "研究生教學經驗表",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=332_f3fe15d8.doc&dir=archive&title=%E7%A0%94%E7%A9%B6%E7%94%9F%E6%95%99%E5%AD%B8%E7%B6%93%E9%A9%97%E8%A1%A8",
+          "ext": ".doc"
+        },
+        {
+          "id": "grad-thesis-review",
+          "label": "研究生學位論文專業檢核要點（2021）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%B8%E4%BD%8D%E8%AB%96%E6%96%87%E5%B0%88%E6%A5%AD%E6%AA%A2%E6%A0%B8%E8%A6%81%E9%BB%9E2021_3_19.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "_核對": "舊站提到「學位論文專業檢核表」但沒有附檔，請補上。"
+    },
+    {
+      "id": "master-graduation",
+      "section": "master",
+      "title": "碩士班學位畢業申請",
+      "lead": "學位考試、論文撰寫、上傳、印製到離校的流程。",
+      "blocks": [
+        {
+          "h": "學位考試申請",
+          "list": [
+            "修畢應修學分，並完成兩組師生都會參加的研究生畢業專題報告。",
+            "依教務處公告，上學期於 1 月 15 日前、下學期於 7 月 15 日前提出申請；所有文件最晚在口試日 2 週前送交系辦。",
+            "應備文件包括學位考試申請表（由學生資訊系統填寫後列印）、教學經驗實習紀錄表、學位考試資格檢查表。",
+            "口試委員 3 至 5 人，其中至少三分之一為校外委員。",
+            "上學期須於 1 月 31 日前、下學期須於 7 月 31 日前完成口試並繳交成績。"
+          ]
+        },
+        {
+          "h": "論文撰寫",
+          "list": [
+            "請依「論文撰寫注意事項」撰寫，以中文為主。",
+            "已用於取得其他學位的論文不得再次提出。",
+            "直式或橫式皆可，內文以 14 號楷書或明體為原則。"
+          ]
+        },
+        {
+          "h": "論文上傳",
+          "list": [
+            "向系辦江先生（分機 32401）索取上傳帳號與密碼。",
+            "上傳後執行「申請查核」，再通知系辦審核。",
+            "線上列印授權書並簽名；電子論文須送圖書館，紙本論文不需要。"
+          ]
+        },
+        {
+          "h": "論文印製",
+          "list": [
+            "共印 4 本，精裝 1 本（黑底燙金），平裝 3 本（黃底黑字）。",
+            "平裝 2 本送圖書館，平裝 1 本與精裝 1 本送系辦。",
+            "裝訂後為 A4 大小，封面與書背格式請見附件。"
+          ]
+        },
+        {
+          "h": "離校手續",
+          "list": [
+            "上學期畢業者於 2 月 14 日前、下學期畢業者於 8 月 15 日前繳交論文並完成離校手續。",
+            "學期中畢業者只能先領臨時證明，正式學位證書於 1 月底或 6 月畢業典禮時發給。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "grad-teaching-form",
+          "label": "教學經驗實習紀錄表",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=332_f3fe15d8.doc&dir=archive&title=%E7%A0%94%E7%A9%B6%E7%94%9F%E6%95%99%E5%AD%B8%E7%B6%93%E9%A9%97%E8%A1%A8",
+          "ext": ".doc"
+        },
+        {
+          "id": "master-exam-checklist",
+          "label": "學位考試資格檢查表",
+          "file_source": "https://biology.thu.edu.tw/files/archive/884_01b58dbc.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "master-thesis-guide",
+          "label": "論文撰寫注意事項",
+          "file_source": "https://biology.thu.edu.tw/files/archive/916_7f330ea5.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "master-thesis-cover",
+          "label": "論文封面、書背格式",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E8%AB%96%E6%96%87%E5%B0%81%E9%9D%A2%E6%9B%B8%E8%83%8C%E6%A0%BC%E5%BC%8F.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "臺灣博碩士論文上傳系統",
+          "url": "http://ndltdcc.ncl.edu.tw/"
+        }
+      ]
+    },
+    {
+      "id": "master-other",
+      "section": "master",
+      "title": "碩士班其他資訊",
+      "lead": "專題討論與專題演講的進行方式。",
+      "blocks": [
+        {
+          "h": "專題討論與演講",
+          "list": [
+            "研究生專題討論與專題演講的順序，公告於系上布告欄的「研究生專討順序表」。",
+            "研究生畢業專題報告由兩組師生共同參加。",
+            "請假或調換順序，請直接聯絡該組負責老師。"
+          ]
+        },
+        {
+          "h": "上課地點",
+          "table": {
+            "head": [
+              "項目",
+              "教室"
+            ],
+            "rows": [
+              [
+                "生醫組專題討論",
+                "LS113"
+              ],
+              [
+                "生態組專題討論",
+                "LS114"
+              ],
+              [
+                "畢業專題報告",
+                "LS114"
+              ],
+              [
+                "專題演講",
+                "LS114"
+              ]
+            ]
+          }
+        }
+      ],
+      "files": [
+        {
+          "id": "seminar-score",
+          "label": "Seminar 評分表",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=1311_2674da70.doc&dir=archive&title=seminar%E8%A9%95%E5%88%86%E8%A1%A8",
+          "ext": ".doc"
+        }
+      ],
+      "_核對": "舊站列出的各組負責老師是 109 學年度資料，已不放上新站，請提供本學年度負責老師。"
+    },
+    {
+      "id": "phd-required",
+      "section": "phd",
+      "title": "博士班必修科目表",
+      "lead": "博士班須修滿 32 學分，其中必修 22 學分、選修 10 學分。",
+      "blocks": [
+        {
+          "h": "必修學分組成",
+          "table": {
+            "head": [
+              "項目",
+              "學分"
+            ],
+            "rows": [
+              [
+                "專題討論（一）至（四）",
+                "4"
+              ],
+              [
+                "博士論文",
+                "12"
+              ],
+              [
+                "專業必修課程",
+                "6"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "各組專業必修",
+          "list": [
+            "生醫組須修習分子細胞生物學與醫藥生物化學綜論，共 6 學分。",
+            "生態組須修習進階生態與演化學（一）、（二）等課程共 6 學分，另須修習統計生態學 3 學分。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "courses-1121",
+          "label": "112 學年度第 1 學期開課明細表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1121%E9%96%8B%E8%AA%B2%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "courses-1122",
+          "label": "112 學年度第 2 學期開課明細表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1122%E9%96%8B%E8%AA%B2%E6%98%8E%E7%B4%B0.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "學校課程查詢系統",
+          "url": "https://fsis.thu.edu.tw/wwwstud/frontend/CourseList.php"
+        }
+      ],
+      "_核對": "舊站「1131 開課明細表」連到的是 1121 的檔案，已略去；生態組統計生態學 3 學分是否計入 6 學分專業必修，請確認。"
+    },
+    {
+      "id": "phd-regulations",
+      "section": "phd",
+      "title": "博士班重要法規",
+      "lead": "博士班規則、候選人資格考核與學位考試的相關法規。",
+      "files": [
+        {
+          "id": "phd-rules",
+          "label": "生命科學系博士班規則",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=339_e23a2a93.doc&dir=archive&title=%E5%8D%9A%E5%A3%AB%E7%8F%AD%E8%A6%8F%E5%89%87",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-qualify-rules",
+          "label": "生命科學系博士班候選人資格考核實施辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E7%B3%BB%E5%8D%9A%E5%A3%AB%E8%B3%87%E6%A0%BC%E8%80%83%E6%A0%B8%E5%AF%A6%E6%96%BD%E8%BE%A6%E6%B3%95.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "grad-degree-exam-rules",
+          "label": "東海大學研究生學位考試規則",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=349_2ab18823.pdf&dir=archive&title=File",
+          "ext": ".pdf"
+        }
+      ],
+      "_核對": "舊站只有附件，沒有條文摘要。如需要，可以把資格考重點整理成文字放在本頁。"
+    },
+    {
+      "id": "phd-notes",
+      "section": "phd",
+      "title": "博士班在學注意事項",
+      "lead": "修業年限、資格考與論文進度的規定。",
+      "blocks": [
+        {
+          "h": "修業年限",
+          "list": [
+            "至少修業 2 年，最長 7 年；含休學最長 9 年。",
+            "休學最多 4 學期，可連續或分次。"
+          ]
+        },
+        {
+          "h": "抵免學分與教學經驗",
+          "paragraphs": [
+            "規定與碩士班相同，請見「碩士班在學注意事項」。"
+          ]
+        },
+        {
+          "h": "第一年",
+          "list": [
+            "提出課程委員會組成申請。",
+            "開始填寫教學經驗實習紀錄，至少 1 年。"
+          ]
+        },
+        {
+          "h": "資格考",
+          "list": [
+            "修畢必修學分後才能參加，分為筆試與口試，兩者都通過才成為博士候選人。",
+            "須在第 6 學期結束前完成（不含休學期間）。",
+            "考試 2 週前送交筆試申請書、口試申請書與資格考檢查表。"
+          ]
+        },
+        {
+          "h": "通過資格考之後",
+          "list": [
+            "組成學位考試委員會。",
+            "每年繳交論文進度報告。",
+            "學位論文專業檢核的規定與碩士班相同。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "grad-credit-transfer-odt",
+          "label": "研究生抵免學分申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8A%B5%E5%85%8D%E5%AD%B8%E5%88%86%E7%94%B3%E8%AB%8B%E8%A1%A8(1).odt",
+          "ext": ".odt"
+        },
+        {
+          "id": "grad-ug-course-cert",
+          "label": "學士班學生修習碩士班課程證明書",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=330_ad1634f4.pdf&dir=archive&title=%E9%81%B8%E4%BF%AE%E7%A2%A9%E5%A3%AB%E8%AA%B2%E7%A8%8B%E8%AD%89%E6%98%8E%E6%9B%B8",
+          "ext": ".pdf"
+        },
+        {
+          "id": "grad-teaching-form",
+          "label": "研究生教學經驗表",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=332_f3fe15d8.doc&dir=archive&title=%E7%A0%94%E7%A9%B6%E7%94%9F%E6%95%99%E5%AD%B8%E7%B6%93%E9%A9%97%E8%A1%A8",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-committee-course",
+          "label": "課程委員會組成申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/02%E8%AA%B2%E7%A8%8B%E5%A7%94%E5%93%A1%E6%9C%83%E7%B5%84%E6%88%90%E7%94%B3%E8%AB%8B0909.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-teaching-log",
+          "label": "研究生教學經驗實習紀錄表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%A0%94%E7%A9%B6%E7%94%9F%E6%95%99%E5%AD%B8%E7%B6%93%E9%A9%97%E8%A1%A8(2).doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-qual-written",
+          "label": "資格考筆試申請書",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=333_cdad1117.doc&dir=archive&title=%E8%B3%87%E6%A0%BC%E8%80%83%E7%AD%86%E8%A9%A6%E7%94%B3%E8%AB%8B%E6%9B%B8",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-qual-oral",
+          "label": "資格考口試申請書",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=334_a2e8732a.doc&dir=archive&title=%E8%B3%87%E6%A0%BC%E8%80%83%E5%8F%A3%E8%A9%A6%E7%94%B3%E8%AB%8B%E6%9B%B8",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-qual-checklist",
+          "label": "資格考檢查表",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=335_1a862d42.doc&dir=archive&title=%E8%B3%87%E6%A0%BC%E8%80%83%E6%AA%A2%E6%9F%A5%E8%A1%A8",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-committee-degree",
+          "label": "博士班學位考試委員會組成申請書",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=833_ab29724a.doc&dir=archive&title=%E5%8D%9A%E7%8F%AD%E5%AD%B8%E4%BD%8D%E8%80%83%E8%A9%A6%E5%A7%94%E5%93%A1%E6%9C%83%E7%B5%84%E6%88%90%E7%94%B3%E8%AB%8B%E6%9B%B8960626",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-progress",
+          "label": "博士班論文進度報告表",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=834_638773c7.doc&dir=archive&title=%E5%8D%9A%E7%8F%AD%E8%AB%96%E6%96%87%E9%80%B2%E5%BA%A6%E5%A0%B1%E5%91%8A%E8%A1%A8960626",
+          "ext": ".doc"
+        }
+      ]
+    },
+    {
+      "id": "phd-graduation",
+      "section": "phd",
+      "title": "博士班學位畢業申請",
+      "lead": "博士學位考試、論文撰寫、上傳、印製到離校的流程。",
+      "blocks": [
+        {
+          "h": "學位考試申請",
+          "list": [
+            "修畢應修學分並完成研究生畢業專題報告。",
+            "申請文件經系務會議通過後才能進行口試。",
+            "申請與口試期限依教務處每學期公告；所有文件最晚在口試日 2 週前送交。",
+            "口試委員 5 至 9 人，其中至少三分之一為校外委員。"
+          ]
+        },
+        {
+          "h": "應備文件",
+          "list": [
+            "學位考試申請表（由學生資訊系統填寫後列印）",
+            "教學經驗實習紀錄表",
+            "論文初稿",
+            "已發表論文，至少 1 篇 SCI 期刊論文",
+            "第二階段資格審查表"
+          ]
+        },
+        {
+          "h": "論文撰寫、上傳與印製",
+          "paragraphs": [
+            "規定與碩士班相同，請見「碩士班學位畢業申請」。上傳帳號請洽系辦江文宏先生（分機 32401）。"
+          ]
+        },
+        {
+          "h": "離校與證書",
+          "list": [
+            "依教務處公告期限完成離校手續。",
+            "學期中畢業者只能先領臨時證明，正式學位證書於 1 月或 6 月畢業典禮時發給。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "phd-teaching-record",
+          "label": "教學經驗實習紀錄表",
+          "file_source": "https://biology.thu.edu.tw/files/archive/886_344783f6.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-stage2-check",
+          "label": "博士班學位考試資格檢查表（第二階段）",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=528_26c39898.doc&dir=archive&title=%E5%8D%9A%E5%A3%AB%E7%8F%AD%E5%AD%B8%E4%BD%8D%E8%80%83%E8%A9%A6%E8%B3%87%E6%A0%BC%E6%AA%A2%E6%9F%A5%E8%A1%A8",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-thesis-guide",
+          "label": "論文撰寫注意事項",
+          "file_source": "https://biology.thu.edu.tw/files/archive/917_3240a861.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "phd-thesis-cover",
+          "label": "論文封面、書背格式",
+          "file_source": "https://biology.thu.edu.tw/files/archive/574_02091473.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "臺灣博碩士論文上傳系統",
+          "url": "http://ndltdcc.ncl.edu.tw/"
+        }
+      ]
+    },
+    {
+      "id": "eco-industry",
+      "section": "programs",
+      "title": "生態產業學程",
+      "lead": "培養綠色生態產業人才、永續利用自然資源，全校學生都可以修讀。",
+      "blocks": [
+        {
+          "h": "三大方向",
+          "list": [
+            "生態旅遊",
+            "生態教育與生態設計",
+            "生態評估與經營管理"
+          ]
+        },
+        {
+          "paragraphs": [
+            "課程與林業、營建、觀光等單位合作，提供實務訓練。"
+          ]
+        },
+        {
+          "h": "學分規定",
+          "list": [
+            "至少修滿 15 學分，包括核心 4 學分、選修 11 學分。",
+            "核心課程須修「生態產業概論」，並從生態學、生命科學概論、普通生物學、普通動物學中擇一。",
+            "選修分為基礎生物、生物多樣性、生態教育與設計、生態評估與經營四領域，每領域至少一門，且至少 4 學分為外系課程。",
+            "可延長修業至多 2 年；學分是否計入畢業學分，依各學系規定。"
+          ]
+        },
+        {
+          "h": "申請方式",
+          "list": [
+            "第一學期加退選截止前，到系辦登記。",
+            "修畢學分者於畢業當年 5 月初提出資格審查，審查通過後發給證明；申請時須在學，休學或畢業後不受理。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "eco-industry-rules",
+          "label": "生態產業學程修業規定",
+          "file_source": "https://biology.thu.edu.tw/download.php?filename=853_92ba4649.doc&dir=archive&title=992_%E7%94%9F%E6%85%8B%E7%94%A2%E6%A5%AD%E5%AD%B8%E7%A8%8B%E4%BF%AE%E6%A5%AD%E8%A6%8F%E5%AE%9A_20100319.doc",
+          "ext": ".doc"
+        }
+      ],
+      "_核對": "修業規定為 2010 年版，請確認是否仍適用。"
+    },
+    {
+      "id": "education-program",
+      "section": "programs",
+      "title": "教育學程",
+      "lead": "想取得中學生物科教師資格的同學，可以申請修讀東海大學師資培育中心的教育學程。",
+      "blocks": [
+        {
+          "h": "申請時間",
+          "paragraphs": [
+            "通常於每年 5 月至 6 月受理。"
+          ]
+        },
+        {
+          "h": "關於師資培育中心",
+          "paragraphs": [
+            "東海大學師資培育中心招收全校各學院學生，培養學科專業與教學能力兼備的中等學校教師。資格、學分與甄選方式依中心每年公告為準。"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "東海大學師資培育中心",
+          "url": "http://edu.thu.edu.tw/edupage/"
+        }
+      ],
+      "_核對": "舊站列出的中心承辦人與分機可能已異動，新站改為只連結中心網站。"
+    },
+    {
+      "id": "biotech-program",
+      "section": "programs",
+      "title": "生物技術學程",
+      "lead": "生物技術學程由校內跨院系開設，提供生物技術相關的系統課程。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "學程的修讀資格、課程與學分規定，請見學程網頁或洽開設單位。"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "生物技術學程網頁",
+          "url": "http://agr.thu.edu.tw/bio01.htm"
+        }
+      ],
+      "_核對": "舊站此項連到農學院網頁，目前無法讀取；請提供學程的開設單位與修業規定，以便整合成完整內容。"
+    },
+    {
+      "id": "campus-resources",
+      "section": "resources",
+      "title": "校內資源",
+      "lead": "在東海學習與研究常用的校內單位與系統。",
+      "groups": [
+        {
+          "h": "研究中心與圖書",
+          "items": [
+            [
+              "生命科學研究中心",
+              "https://lsrc.thu.edu.tw/"
+            ],
+            [
+              "東海大學生態與環境研究中心",
+              "https://cee.thu.edu.tw/"
+            ],
+            [
+              "東海大學圖書館",
+              "http://www.lib.thu.edu.tw/"
+            ]
+          ]
+        },
+        {
+          "h": "課務與校園自然",
+          "items": [
+            [
+              "師生資訊系統（開課明細查詢）",
+              "http://fsis.thu.edu.tw/wwwteac/ccsd3/ccsd3_sso.php?job=other&loginn=N"
+            ],
+            [
+              "東海校園的動物與植物",
+              "http://thugo.thu.edu.tw/chinese/03_ecological/00_overview.php"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "external-resources",
+      "section": "resources",
+      "title": "校外資源",
+      "lead": "生命科學研究常用的資料庫、研究機構與物種資料。",
+      "groups": [
+        {
+          "h": "文獻與資料庫",
+          "items": [
+            [
+              "中央研究院生命科學圖書館",
+              "http://lsl.sinica.edu.tw/"
+            ],
+            [
+              "BIOSIS Previews 生命科學資料庫",
+              "https://www.ebsco.com/e/zh-tw/products-and-services/research-databases/biosis-previews"
+            ],
+            [
+              "臺灣博碩士論文知識加值系統",
+              "https://ndltd.ncl.edu.tw/"
+            ],
+            [
+              "NCBI",
+              "https://www.ncbi.nlm.nih.gov/"
+            ],
+            [
+              "FlyBase（果蠅基因資料庫）",
+              "https://flybase.org/"
+            ]
+          ]
+        },
+        {
+          "h": "研究與保育機構",
+          "items": [
+            [
+              "國家科學及技術委員會",
+              "https://www.nstc.gov.tw/"
+            ],
+            [
+              "農業部林業試驗所",
+              "https://www.tfri.gov.tw/"
+            ],
+            [
+              "農業部林業及自然保育署",
+              "https://www.forest.gov.tw/"
+            ],
+            [
+              "農業部生物多樣性研究所",
+              "https://www.tbri.gov.tw/"
+            ],
+            [
+              "國立自然科學博物館",
+              "https://www.nmns.edu.tw/"
+            ]
+          ]
+        },
+        {
+          "h": "物種資料庫與圖鑑",
+          "items": [
+            [
+              "台灣生物多樣性資訊機構（TaiBIF）",
+              "https://portal.taibif.tw/"
+            ],
+            [
+              "臺灣魚類資料庫",
+              "https://fishdb.sinica.edu.tw/chi/home.php"
+            ],
+            [
+              "台灣植物資訊整合查詢系統",
+              "http://tai2.ntu.edu.tw/index.php"
+            ],
+            [
+              "台灣常見蜘蛛圖鑑",
+              "http://subject.forest.gov.tw/species/twspider/index.htm"
+            ],
+            [
+              "台灣苔類、蘚類、海藻彩色植物圖鑑",
+              "http://subject.forest.gov.tw/species/mosses/index.htm"
+            ],
+            [
+              "青蛙小站",
+              "http://www.froghome.tw/"
+            ]
+          ]
+        },
+        {
+          "h": "學會與保育團體",
+          "items": [
+            [
+              "台灣哺乳動物學會",
+              "http://www.mammal.url.tw/"
+            ],
+            [
+              "台灣昆蟲學會",
+              "http://140.112.100.36/tes/index.php?lang=chinese"
+            ],
+            [
+              "中華民國真菌學會",
+              "http://web2.nmns.edu.tw/TFungi/chinese/"
+            ],
+            [
+              "台灣濕地保護聯盟",
+              "http://www.wetland.org.tw/"
+            ]
+          ]
+        }
+      ],
+      "_核對": "已更新改制機關名稱與網址：國科會（原 nsc.gov.tw）、林業及自然保育署（原林務局）、生物多樣性研究所（原特有生物研究保育中心）、TaiBIF 新網址；移除舊站的「蛙蛙世界學習網」重複項。其餘網址沿用舊站，未逐一測試。"
+    }
+  ]
+}
