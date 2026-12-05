@@ -27,11 +27,12 @@ jobs:
         if: github.event_name != 'push'
         run: |
           python3 update_publications.py
-          python3 fetch_photos.py
           git config user.name "thu-biology-bot"
           git config user.email "biology@thu.edu.tw"
           git add data/publications.json publications_report.md assets/img assets/files
           if ! git diff --cached --quiet; then git commit -m "Weekly publication update" && git push; fi
+      - name: Install pdftoppm
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - run: python3 fetch_photos.py
       - name: Build site
         # 測試期間 SITE_STAGING=1（不讓 Google 收錄）。正式上線、改用 biology.thu.edu.tw 時：

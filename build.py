@@ -566,6 +566,12 @@ def doc_extras(a):
             f'<figure class="doc-img"><a href="{e(img_src(i["id"], i.get("image_source")))}" target="_blank" rel="noopener">'
             f'<img src="{e(img_src(i["id"], i.get("image_source")))}" alt="{e(i.get("alt", ""))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.parentNode.remove()"></a>'
             f'<figcaption>{e(i.get("alt", ""))}（點圖可放大）</figcaption></figure>' for i in a["images"]) + "</section>"
+    previews = [f for f in a.get("files", []) if f.get("preview") and img_src(f["id"] + "-preview")]
+    if previews:
+        out += '<section class="doc-imgs">' + "".join(
+            f'<figure class="doc-img"><a href="{e(file_href(f))}" target="_blank" rel="noopener">'
+            f'<img src="{e(img_src(f["id"] + "-preview"))}" alt="{e(f["label"])}" loading="lazy"></a>'
+            f'<figcaption>{e(f["label"])}（點圖可開啟 PDF）</figcaption></figure>' for f in previews) + "</section>"
     if a.get("files"):
         out += '<section><h2>附件下載</h2><ul class="file-list">' + "".join(
             f'<li><a href="{e(file_href(f))}" download><span class="f-ext">{e(f.get("ext", "").lstrip(".").upper())}</span>{e(f["label"])}</a></li>'
@@ -578,7 +584,7 @@ def doc_extras(a):
 def page_news_detail(item):
     paras = "".join(f"<p>{e(x)}</p>" for x in item["body"])
     return page_head(item["title"], CATS[item["category"]]["name"]) + f"""
-<div class="wrap content narrow">{news_row(item)}{paras}{doc_extras(item)}
+<div class="wrap content narrow"><ul class="news-list">{news_row(item)}</ul>{paras}{doc_extras(item)}
 <p><a href="{href('news', item['category'])}">← 回到{e(CATS[item['category']]['name'])}</a></p></div>"""
 
 

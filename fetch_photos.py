@@ -7,6 +7,8 @@
 加 --force 會重新下載全部。只用標準函式庫。
 """
 import json
+import shutil
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -108,6 +110,30 @@ def main():
             print(f"! {label}: {ex}")
     print(f"完成：下載 {ok} 張，失敗 {fail} 張")
     fetch_files()
+    make_previews()
+
+
+def make_previews():
+    """files 標記 preview: true 的 PDF，把第一頁轉成 assets/img/<id>-preview.png，讓頁面直接顯示（需 pdftoppm）"""
+    if not shutil.which("pdftoppm"):
+        print("! 找不到 pdftoppm，略過 PDF 預覽圖")
+        return
+    items = json.loads((ROOT / "data/news.json").read_text(encoding="utf-8"))["items"]
+    for name in ("academic_pages", "subpages"):
+        p = ROOT / "data" / f"{name}.json"
+        if p.exists():
+            items += json.loads(p.read_text(encoding="utf-8"))["pages"]
+    for it in items:
+        for f in it.get("files", []):
+            if not f.get("preview"):
+                continue
+            pdf = ROOT / "assets/files" / (f["id"] + f.get("ext", ".pdf"))
+            out = IMG / (f["id"] + "-preview")
+            if not pdf.exists() or (IMG / (f["id"] + "-preview.png")).exists():
+                continue
+            r = subprocess.run(["pdftoppm", "-png", "-r", "120", "-f", "1", "-l", "1", "-singlefile", str(pdf), str(out)],
+                               capture_output=True, text=True)
+            print(("✓ 預覽圖 " if r.returncode == 0 else "! 預覽圖失敗 ") + f["label"])
 
 
 if __name__ == "__main__":

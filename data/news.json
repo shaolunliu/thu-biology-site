@@ -624,15 +624,15 @@
       "speaker": "鄭琬萱 博士",
       "event_date": "2026-12-23",
       "body": [
-        "本場演講由國立臺灣大學漁業科學研究所博士後研究員鄭琬萱博士主講。",
-        "演講海報請見附件。"
+        "本場演講由國立臺灣大學漁業科學研究所博士後研究員鄭琬萱博士主講。"
       ],
       "files": [
         {
           "id": "seminar-1151223",
           "label": "12/23 鄭琬萱 海報",
           "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=7f05f6964e00335b18a6435c595dc669.pdf",
-          "ext": ".pdf"
+          "ext": ".pdf",
+          "preview": true
         }
       ]
     }
