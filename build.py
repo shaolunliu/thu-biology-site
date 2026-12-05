@@ -10,6 +10,7 @@
 """
 import json
 import os
+import figgen
 import shutil
 from datetime import date
 from html import escape
@@ -272,29 +273,46 @@ def gallery_html():
     return f'<section class="wrap gallery-sec"><h2 class="section-title">系上風采</h2><div class="gallery">{figs}</div></section>'
 
 
+def fig_path(it):
+    return it.get("figure") or f"assets/figures/{it['id']}.svg"
+
+
 def highlights_html(home=True):
     H = PAGES.get("highlights")
     if not H:
         return ""
     fac = {f["slug"]: f for f in PEOPLE["faculty"]}
     groups = ""
+    show = H.get("show_per_group", 3)
     for g in PEOPLE["groups"]:
         cards = ""
-        for it in [x for x in H["items"] if x["group"] == g["id"]]:
+        gi = [x for x in H["items"] if x["group"] == g["id"]]
+        if not home:  # 研究成果頁：依師資順序列出全部
+            order = [f["slug"] for f in PEOPLE["faculty"]]
+            gi.sort(key=lambda x: order.index(x["teacher"]) if x["teacher"] in order else 99)
+        for k, it in enumerate(gi):
             t = fac[it["teacher"]]
+            hidden = " hl-off" if home and k >= show else ""
             paras = "".join(f"<p>{e(p)}</p>" for p in it["summary"])
             skills = "".join(f"<li>{e(k)}</li>" for k in it["skills"])
             pp = it["paper"]
-            cards += f"""<article class="hl-card hl-{e(g['id'])}" id="{e(it['id'])}">
-<figure><a href="{e(it['figure'])}" target="_blank" rel="noopener" title="開新視窗放大示意圖"><img src="{e(it['figure'])}" alt="{e(it['alt'])}" loading="lazy" width="640" height="360"></a><figcaption>點圖可放大</figcaption></figure>
+            cards += f"""<article class="hl-card hl-{e(g['id'])}{hidden}" id="{e(it['id'])}" data-lab="{e(it['teacher'])}">
+<figure><a href="{e(fig_path(it))}" target="_blank" rel="noopener" title="開新視窗放大示意圖"><img src="{e(fig_path(it))}" alt="{e(it['alt'])}" loading="lazy" width="640" height="360"></a><figcaption>點圖可放大</figcaption></figure>
 <div class="hl-body"><p class="hl-tags"><span class="tag">{e(it['topic'])}</span><span class="tag tag-role">{e(it['role'])}</span></p>
 <h4>{e(it['headline'])}</h4>
 <p class="hl-who"><a href="{href('faculty-' + t['slug'])}">{e(t['name'])}老師實驗室</a></p>{paras}
 <p class="hl-skill-h">在這個實驗室你會學到</p><ul class="tags">{skills}</ul>
 <p class="hl-cite"><a href="https://doi.org/{e(pp['doi'])}" target="_blank" rel="noopener">{e(pp['title'])}</a>　<em>{e(pp['journal'])}</em> {e(pp['year'])}</p></div></article>"""
         groups += f'<div class="hl-group"><h3 class="hl-gh hl-gh-{e(g["id"])}">{e(g["name"])}</h3><div class="hl-grid">{cards}</div></div>'
-    return f"""<section class="wrap highlights" id="highlights"><p class="eyebrow">Research Highlights</p><h2>{e(H['title'])}</h2>
-<p class="lead-dark">{e(H['lead'])}</p>{groups}
+    n_labs = len({x["teacher"] for x in H["items"]})
+    ctrl = (f'<div class="pub-ctrl hl-ctrl"><button type="button" class="hl-next">換一批</button>'
+            f'<button type="button" class="hl-pause" aria-pressed="false">暫停輪播</button>'
+            f'<a class="more" href="{href("research", "highlights")}">看全部 {len(H["items"])} 篇</a></div>'
+            f'<p class="pub-note">從 {n_labs} 個實驗室、{len(H["items"])} 篇論文中隨機挑選，每組 {show} 篇，每 15 秒自動更換。</p>') if home else ""
+    lead = H["lead"] if home else "各實驗室近年的代表性研究，依師資順序排列。"
+    rot = f' data-rotate="{show}"' if home else ""
+    return f"""<section class="wrap highlights" id="highlights"{rot}><p class="eyebrow">Research Highlights</p><h2>{e(H['title'])}</h2>
+<p class="lead-dark">{e(lead)}</p>{ctrl}{groups}
 <p class="note">示意圖為依論文摘要繪製的概念圖，詳細內容請見原文。</p></section>"""
 
 
@@ -856,6 +874,10 @@ if(t)location.replace("{BASE_PATH}"+t);}})();</script></body></html>""", encodin
 def build():
     css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
     js = (ROOT / "assets/site.js").read_text(encoding="utf-8")
+    # 研究亮點示意圖：依 figure_spec 產生 SVG
+    for it in PAGES.get("highlights", {}).get("items", []):
+        if it.get("figure_spec") and not it.get("figure"):
+            (ROOT / "assets/figures" / f"{it['id']}.svg").write_text(figgen.svg(it["figure_spec"], it["group"]), encoding="utf-8")
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()

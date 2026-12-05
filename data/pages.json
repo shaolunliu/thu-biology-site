@@ -242,7 +242,7 @@
   },
   "highlights": {
     "title": "研究亮點",
-    "lead": "在東海生科，大學部和研究生就能參與這樣的研究。以下是兩組老師近年的代表性論文。",
+    "lead": "在東海生科，大學部和研究生就能參與這樣的研究。這裡從各實驗室近年的論文中，每次隨機挑選幾篇介紹。",
     "items": [
       {
         "id": "hl-tsai",
@@ -365,7 +365,7 @@
           "統計分析"
         ],
         "paper": {
-          "title": "Prey bioluminescence-mediated visual luring in a sit and wait predator",
+          "title": "Prey bioluminescence‐mediated visual luring in a sit and wait predator",
           "journal": "Journal of Animal Ecology",
           "year": 2025,
           "doi": "10.1111/1365-2656.70102"
@@ -399,6 +399,982 @@
         "role": "本系主導",
         "figure": "assets/figures/hl-liu.svg",
         "alt": "流程示意圖。採集海水與沉積物、萃取 DNA、擴增四個基因標記、Nanopore 定序，最後得到紅藻組成；rpoC1 偵測到的分類單元最多。"
+      },
+      {
+        "id": "hl-tsai-2",
+        "group": "biomed",
+        "teacher": "yu-chen-tsai",
+        "topic": "發育生物學",
+        "headline": "一個小分子 RNA，如何幫果蠅眼睛「接對訊號」",
+        "summary": [
+          "果蠅眼睛發育時，Notch 訊號必須被精準控制。研究團隊發現 microRNA miR-133 會直接作用在 Synaptobrevin 這個與囊泡運輸有關的基因上。",
+          "miR-133 和 Synaptobrevin 會讓 Notch 的訊號分子 Delta 與 Serrate 更多出現在細胞膜上，進而啟動 Notch；這個過程需要 Godzilla 蛋白與 Rab11 參與的回收途徑。蔡玉真老師為通訊作者，前兩位作者來自本系。"
+        ],
+        "skills": [
+          "果蠅遺傳學",
+          "基因調控",
+          "囊泡運輸",
+          "顯微影像分析"
+        ],
+        "paper": {
+          "title": "miR‐133 activates notch signalling by repressing Synaptobrevin to control ligand localisation in Drosophila",
+          "journal": "Insect Molecular Biology",
+          "year": 2026,
+          "doi": "10.1111/imb.70036"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "miR-133 調控 Notch 訊號",
+          "steps": [
+            [
+              "miR-133",
+              "小分子 RNA"
+            ],
+            [
+              "Synaptobrevin",
+              "囊泡運輸基因"
+            ],
+            [
+              "Delta／Serrate",
+              "送到細胞膜"
+            ],
+            [
+              "Notch 啟動",
+              "眼睛正常發育"
+            ]
+          ],
+          "finding": "需要 Godzilla 與 Rab11 回收途徑參與"
+        },
+        "alt": "流程示意圖。miR-133 作用於 Synaptobrevin，讓 Delta 與 Serrate 送到細胞膜，進而啟動 Notch 訊號。"
+      },
+      {
+        "id": "hl-hsieh-2",
+        "group": "biomed",
+        "teacher": "mingli-hsieh",
+        "topic": "癌症生物學",
+        "headline": "大腸癌細胞裡，p53 和 Sp1 如何一起調控 CA8",
+        "summary": [
+          "大腸癌是全球最常見的癌症之一。研究團隊先前發現碳酸酐酶 8（CA8）與大腸癌細胞的生長和移動有關，這次進一步探討抑癌基因 p53 如何調控 CA8。",
+          "團隊用帶有野生型或突變型 p53 的大腸癌細胞株實驗，發現暫時降低 p53 或轉錄因子 Sp1，CA8 的表現都會下降，而且 p53 與 Sp1 彼此有交互作用。謝明麗老師為通訊作者，第一作者來自本系。"
+        ],
+        "skills": [
+          "細胞培養",
+          "基因表現分析",
+          "蛋白質交互作用",
+          "癌症生物學"
+        ],
+        "paper": {
+          "title": "Effects of p53 on the Regulation of Carbonic Anhydrase 8 in Human Colorectal Cancer Cells: Interaction Between p53 and Sp1",
+          "journal": "Cell Biochemistry and Function",
+          "year": 2025,
+          "doi": "10.1002/cbf.70081"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "p53 與 Sp1 共同調控 CA8",
+          "steps": [
+            [
+              "p53",
+              "抑癌蛋白"
+            ],
+            [
+              "Sp1",
+              "轉錄因子"
+            ],
+            [
+              "CA8",
+              "碳酸酐酶 8"
+            ],
+            [
+              "大腸癌細胞",
+              "生長與移動"
+            ]
+          ],
+          "finding": "降低 p53 或 Sp1，CA8 表現都會下降"
+        },
+        "alt": "流程示意圖。p53 與 Sp1 交互作用，共同影響大腸癌細胞中 CA8 的表現。"
+      },
+      {
+        "id": "hl-liuyw-1",
+        "group": "biomed",
+        "teacher": "yi-wen-liu",
+        "topic": "藥物與斑馬魚",
+        "headline": "抗血小板藥物對斑馬魚的心跳有什麼影響？",
+        "summary": [
+          "斑馬魚身體透明、發育快速，是研究藥物作用的好模式。研究團隊讓斑馬魚接觸抗血小板藥物 cilostazol，觀察牠們的外觀、心跳、類固醇分泌與免疫反應。",
+          "在 10 到 100 μM 的劑量下，斑馬魚沒有明顯外觀異常，但心跳變快，類似腎上腺的組織分泌更多類固醇；鰭部受傷後，免疫細胞的聚集只受到輕微影響。劉薏雯老師為通訊作者，多數作者來自本系。"
+        ],
+        "skills": [
+          "斑馬魚模式",
+          "藥物測試",
+          "心跳與生理量測",
+          "螢光影像"
+        ],
+        "paper": {
+          "title": "The anti-platelet drug cilostazol enhances heart rate and interrenal steroidogenesis and exerts a scant effect on innate immune responses in zebrafish",
+          "journal": "Plos One",
+          "year": 2023,
+          "doi": "10.1371/journal.pone.0292858"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "cilostazol 對斑馬魚的影響",
+          "steps": [
+            [
+              "斑馬魚",
+              "透明的模式動物"
+            ],
+            [
+              "cilostazol",
+              "10–100 μM"
+            ],
+            [
+              "量測",
+              "心跳、類固醇、免疫"
+            ]
+          ],
+          "finding": "心跳變快、類固醇增加，免疫影響輕微"
+        },
+        "alt": "流程示意圖。斑馬魚接觸 cilostazol 後，心跳變快、類固醇分泌增加，免疫反應只受輕微影響。"
+      },
+      {
+        "id": "hl-liuyw-2",
+        "group": "biomed",
+        "teacher": "yi-wen-liu",
+        "topic": "罕見疾病",
+        "headline": "從一個家族找到肌肉無力的新基因突變",
+        "summary": [
+          "Lipin 1 是調控脂質代謝的酵素。研究團隊在一個家族中找到兩個新的 LPIN1 突變，患者成年後才出現肌無力與運動神經功能異常。",
+          "研究用斑馬魚重現病況，發現缺少 lipin1 會造成肌肉、運動神經與髓鞘缺陷，魚的游泳能力變差，而且 Notch 訊號升高；用 Notch 抑制劑可以部分改善。這是跨國合作研究，劉薏雯老師是合作作者之一。"
+        ],
+        "skills": [
+          "全外顯子定序",
+          "斑馬魚疾病模式",
+          "基因剔除",
+          "神經肌肉觀察"
+        ],
+        "paper": {
+          "title": "Lipin 1 deficiency causes adult-onset myasthenia with motor neuron dysfunction in humans and neuromuscular junction defects in zebrafish",
+          "journal": "Theranostics",
+          "year": 2021,
+          "doi": "10.7150/thno.53330"
+        },
+        "role": "跨國合作",
+        "figure_spec": {
+          "title": "lipin1 缺乏與肌肉無力",
+          "steps": [
+            [
+              "家族患者",
+              "找到 LPIN1 新突變"
+            ],
+            [
+              "斑馬魚模式",
+              "降低 lipin1"
+            ],
+            [
+              "觀察",
+              "肌肉、神經、髓鞘"
+            ]
+          ],
+          "finding": "Notch 訊號升高，抑制後可部分改善"
+        },
+        "alt": "流程示意圖。從患者家族找到 LPIN1 突變，再用斑馬魚重現肌肉與神經缺陷。"
+      },
+      {
+        "id": "hl-chao-2",
+        "group": "biomed",
+        "teacher": "wei-ting-chao",
+        "topic": "細胞移動",
+        "headline": "肉瘤細胞怎麼「抓地」往前走？",
+        "summary": [
+          "細胞移動時，要靠細胞底部的焦點黏附像腳一樣抓住地面。研究團隊想知道負責細胞內物質回收的 Rab11 蛋白，是否參與這些黏附點的形成。",
+          "團隊在人類纖維肉瘤細胞中降低 Rab11，發現細胞移動被抑制、黏附點的形成也受影響，推測 Rab11 會把焦點黏附激酶 FAK 回收到細胞膜，協助建立黏附結構。兩位作者都來自本系。"
+        ],
+        "skills": [
+          "細胞培養",
+          "共軛焦顯微鏡",
+          "免疫螢光染色",
+          "細胞遷移實驗"
+        ],
+        "paper": {
+          "title": "Rab11-Mediated Focal Adhesion Turnover in Sarcoma Cell Migration",
+          "journal": "The Chinese Journal of Physiology",
+          "year": 2021,
+          "doi": "10.4103/cjp.cjp_90_20"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "Rab11 與細胞移動",
+          "steps": [
+            [
+              "Rab11",
+              "物質回收蛋白"
+            ],
+            [
+              "FAK",
+              "回收到細胞膜"
+            ],
+            [
+              "焦點黏附",
+              "細胞的「腳」"
+            ],
+            [
+              "肉瘤細胞移動",
+              "往前走"
+            ]
+          ],
+          "finding": "降低 Rab11，細胞移動被抑制"
+        },
+        "alt": "流程示意圖。Rab11 協助回收 FAK 建立焦點黏附，缺少 Rab11 時肉瘤細胞移動受抑制。"
+      },
+      {
+        "id": "hl-chen-1",
+        "group": "biomed",
+        "teacher": "ren-shiang-chen",
+        "topic": "離子通道",
+        "headline": "電腦模擬鉀離子怎麼「排隊」通過細胞膜",
+        "summary": [
+          "鉀離子通道能讓鉀離子快速通過細胞膜，同時把鈉離子擋在外面。研究團隊結合分子動力學模擬、靜電模型與動力學模型，研究鉀離子如何通過 KcsA 通道。",
+          "模擬發現通道的選擇性過濾區通常沒有水分子，而是同時容納最多四個離子，建立的模型也能重現實驗量到的電流與電導。這是本系與逢甲大學、義大利佩魯賈大學的合作研究，陳仁祥老師為第二作者。"
+        ],
+        "skills": [
+          "電生理學",
+          "分子模擬",
+          "數學模型",
+          "離子通道生物物理"
+        ],
+        "paper": {
+          "title": "A Multi-Scale Approach to Model K⁺ Permeation Through the KcsA Channel",
+          "journal": "Frontiers in Molecular Biosciences",
+          "year": 2022,
+          "doi": "10.3389/fmolb.2022.880660"
+        },
+        "role": "跨國合作",
+        "figure_spec": {
+          "title": "鉀離子通過 KcsA 通道",
+          "steps": [
+            [
+              "分子動力學模擬",
+              "原子尺度"
+            ],
+            [
+              "靜電模型",
+              "通道電場"
+            ],
+            [
+              "動力學模型",
+              "離子流"
+            ]
+          ],
+          "finding": "過濾區沒有水，最多容納四個離子"
+        },
+        "alt": "流程示意圖。結合三種尺度的模型，模擬鉀離子通過 KcsA 通道。"
+      },
+      {
+        "id": "hl-chen-2",
+        "group": "biomed",
+        "teacher": "ren-shiang-chen",
+        "topic": "結構生物學",
+        "headline": "細菌如何在缺鉀環境中「吸」進鉀離子",
+        "summary": [
+          "細菌的 KtrAB 系統負責在低鉀環境中吸收鉀離子，它的活性受核苷酸與鈉離子調控。研究團隊以冷凍電子顯微鏡解析出枯草桿菌 KtrAB 與 ATP、ADP 結合的結構。",
+          "團隊發現 ATP 與 KtrA 結合的位置還夾著一個鈉離子，鈉離子能穩定這個複合體並增加鉀離子流量。這是國內多所研究機構的合作成果，發表在 Nature Communications，陳仁祥老師為合作作者。"
+        ],
+        "skills": [
+          "冷凍電子顯微鏡",
+          "電生理量測",
+          "蛋白質結構",
+          "離子通道"
+        ],
+        "paper": {
+          "title": "Structural basis and synergism of ATP and Na+ activation in bacterial K+ uptake system KtrAB",
+          "journal": "Nature Communications",
+          "year": 2024,
+          "doi": "10.1038/s41467-024-48057-y"
+        },
+        "role": "跨院校合作",
+        "figure_spec": {
+          "title": "KtrAB 吸收鉀離子",
+          "steps": [
+            [
+              "ATP",
+              "結合 KtrA"
+            ],
+            [
+              "鈉離子",
+              "夾在結合處"
+            ],
+            [
+              "KtrAB 複合體",
+              "更穩定"
+            ],
+            [
+              "鉀離子",
+              "流量增加"
+            ]
+          ],
+          "finding": "ATP 與鈉離子協同啟動鉀離子吸收"
+        },
+        "alt": "流程示意圖。ATP 與鈉離子共同穩定 KtrAB，增加鉀離子的吸收。"
+      },
+      {
+        "id": "hl-wen-2",
+        "group": "ecology",
+        "teacher": "colin-kuo-chang-wen",
+        "topic": "海洋保育",
+        "headline": "珊瑚多的地方，魚比較不怕被抓光",
+        "summary": [
+          "東沙環礁是偏遠卻承受高度漁撈壓力的國家公園。研究團隊用海岸雷達追蹤沒有開啟船舶自動識別系統的漁船，再搭配水下魚類調查。",
+          "在珊瑚覆蓋低的地方，漁船活動越多、魚類生物量下降越明顯；珊瑚覆蓋高的地方則相對穩定，顯示複雜的珊瑚礁結構能緩衝漁撈壓力。不過大型掠食魚與草食魚在全區都偏少，代表只劃保護區不夠，還需要實際執法。溫國彰老師為第一作者。"
+        ],
+        "skills": [
+          "雷達與漁船追蹤",
+          "水下調查",
+          "統計模型",
+          "保育政策"
+        ],
+        "paper": {
+          "title": "High Coral Cover Offsets the Impacts of High Fishing Pressure on Fish Biomass in a Remote Coral Reef System",
+          "journal": "Aquatic Conservation: Marine and Freshwater Ecosystems",
+          "year": 2026,
+          "doi": "10.1002/aqc.70409"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "東沙環礁的珊瑚與漁撈",
+          "steps": [
+            [
+              "海岸雷達",
+              "追蹤漁船"
+            ],
+            [
+              "水下調查",
+              "魚類生物量"
+            ],
+            [
+              "統計模型",
+              "比較珊瑚多寡"
+            ]
+          ],
+          "finding": "珊瑚覆蓋高的區域，魚類較不受漁撈影響"
+        },
+        "alt": "流程示意圖。結合雷達追蹤漁船與水下魚類調查，發現珊瑚覆蓋高的地方魚類生物量較穩定。"
+      },
+      {
+        "id": "hl-tso-2",
+        "group": "ecology",
+        "teacher": "i-min-tso",
+        "topic": "仿生材料",
+        "headline": "住在蜘蛛網上的細菌，讓蜘蛛絲更有彈性",
+        "summary": [
+          "蜘蛛絲有機會成為醫療材料，但我們對住在蜘蛛網上的微生物所知很少。研究團隊從圓網蜘蛛的網上分離出兩種會分泌胞外多醣的細菌。",
+          "團隊先去除蛛絲表面的脂質與醣蛋白，再讓細菌接觸蛛絲，結果兩種細菌都讓蛛絲的延展性明顯提高，並在蛛絲上偵測到細菌分泌的多醣。卓逸民老師為通訊作者，作者群大多來自東海大學。"
+        ],
+        "skills": [
+          "微生物分離",
+          "材料力學測試",
+          "行為生態學",
+          "跨領域合作"
+        ],
+        "paper": {
+          "title": "Bacteria inhabiting spider webs enhance host silk extensibility",
+          "journal": "Scientific Reports",
+          "year": 2024,
+          "doi": "10.1038/s41598-024-61723-x"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "細菌改變蜘蛛絲",
+          "steps": [
+            [
+              "蜘蛛網",
+              "分離細菌"
+            ],
+            [
+              "去除表層",
+              "脂質與醣蛋白"
+            ],
+            [
+              "細菌接觸蛛絲",
+              "胞外多醣"
+            ]
+          ],
+          "finding": "蛛絲的延展性明顯提高"
+        },
+        "alt": "流程示意圖。從蜘蛛網分離細菌，讓細菌接觸處理過的蛛絲後，蛛絲延展性提高。"
+      },
+      {
+        "id": "hl-liu-2",
+        "group": "ecology",
+        "teacher": "shao-lun-liu",
+        "topic": "珊瑚礁生態",
+        "headline": "海膽和綠蠵龜，願意吃會傷害珊瑚的海藻嗎？",
+        "summary": [
+          "乳節藻 Galaxaura divaricata 是一種部分鈣化的海藻，會釋放化學物質，抑制珊瑚的新生、成長與恢復。研究團隊在東沙環礁測試海膽和綠蠵龜會不會吃它。",
+          "餵食實驗以草食動物通常喜歡的龍鬚菜做比較，海膽吃乳節藻的量比龍鬚菜少 2 到 8 倍，綠蠵龜則幾乎避開乳節藻。這表示靠草食動物啃食，恐怕不足以大規模控制這種海藻。劉少倫老師為通訊作者。"
+        ],
+        "skills": [
+          "野外餵食實驗",
+          "珊瑚礁生態",
+          "海洋保育",
+          "資料分析"
+        ],
+        "paper": {
+          "title": "Testing sea urchin and green sea turtle consumption of the allelopathic macroalga Galaxaura divaricata",
+          "journal": "Ecology and Evolution",
+          "year": 2024,
+          "doi": "10.1002/ece3.11324"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "草食動物吃不吃乳節藻",
+          "steps": [
+            [
+              "乳節藻",
+              "抑制珊瑚"
+            ],
+            [
+              "海膽",
+              "吃得少 2–8 倍"
+            ],
+            [
+              "綠蠵龜",
+              "幾乎避開"
+            ]
+          ],
+          "finding": "靠草食動物難以大規模控制這種海藻"
+        },
+        "alt": "示意圖。海膽與綠蠵龜都偏好龍鬚菜，很少吃會傷害珊瑚的乳節藻。"
+      },
+      {
+        "id": "hl-linhc-1",
+        "group": "ecology",
+        "teacher": "hui-chen-lin",
+        "topic": "行為生態",
+        "headline": "吃得好，招潮蟹的大螯就更亮",
+        "summary": [
+          "清白招潮蟹的雄蟹會揮舞大螯求偶，交配發生在地下洞穴裡。研究團隊想知道食物多寡，會不會影響雄蟹的吸引力。",
+          "實驗發現食物越多，雄蟹大螯的紫外光亮度越高、洞穴品質也越好，而大螯越亮的雄蟹求偶越成功。換句話說，食物資源會影響雄蟹在雌蟹眼中的魅力。四位作者都來自本系。"
+        ],
+        "skills": [
+          "野外與實驗室觀察",
+          "動物行為",
+          "光譜量測",
+          "統計分析"
+        ],
+        "paper": {
+          "title": "Eat Better to Look Better: The Relationship between Food Availability, UV Brightness of the Major Claw, and Mating Success of the Fiddler Crab Austruca lactea.",
+          "journal": "Zoological Studies",
+          "year": 2022,
+          "doi": "10.6620/zs.2022.61-43"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "食物、大螯亮度與求偶",
+          "steps": [
+            [
+              "食物增加",
+              "營養充足"
+            ],
+            [
+              "大螯紫外光亮度",
+              "變亮"
+            ],
+            [
+              "洞穴品質",
+              "變好"
+            ],
+            [
+              "求偶成功",
+              "提高"
+            ]
+          ],
+          "finding": "食物資源影響雄蟹的吸引力"
+        },
+        "alt": "流程示意圖。食物增加讓招潮蟹大螯更亮、洞穴更好，求偶成功率提高。"
+      },
+      {
+        "id": "hl-linhc-2",
+        "group": "ecology",
+        "teacher": "hui-chen-lin",
+        "topic": "保育遺傳",
+        "headline": "台灣特有的招潮蟹，族群還連在一起嗎？",
+        "summary": [
+          "台灣招潮蟹是台灣西海岸唯一的特有種招潮蟹，四十年來棲地與族群受到土地利用等人為活動影響。研究團隊用 TE-AFLP 與 COI 基因標記，分析各地族群的遺傳多樣性與基因交流。",
+          "結果顯示族群內的遺傳多樣性高於族群之間，各地差異很小，推測幼生隨著沿岸海流漂送，讓各地族群保持連結。不過作者提醒，族群若持續減少仍可能走向滅絕，建議長期監測。林惠真老師為最後作者。"
+        ],
+        "skills": [
+          "分子標記",
+          "族群遺傳學",
+          "野外採樣",
+          "保育生物學"
+        ],
+        "paper": {
+          "title": "Genetic Structure of the Endemic Fiddler Crab Uca (Xeruca) formosensis on the West Coast of Taiwan.",
+          "journal": "Zoological Studies",
+          "year": 2023,
+          "doi": "10.6620/zs.2023.62-24"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "台灣招潮蟹的族群遺傳",
+          "steps": [
+            [
+              "西海岸各地",
+              "採集樣本"
+            ],
+            [
+              "基因標記",
+              "TE-AFLP、COI"
+            ],
+            [
+              "分析",
+              "遺傳多樣性與交流"
+            ]
+          ],
+          "finding": "幼生隨海流漂送，各地族群仍相連"
+        },
+        "alt": "流程示意圖。分析西海岸各地台灣招潮蟹的基因，發現族群之間仍有基因交流。"
+      },
+      {
+        "id": "hl-linyc-1",
+        "group": "ecology",
+        "teacher": "yi-ching-lin",
+        "topic": "植物生態",
+        "headline": "寄生植物蛇菰的一生，原來只有一年",
+        "summary": [
+          "蛇菰是一種寄生在其他植物根部的植物，生活史一直不清楚。研究團隊回顧了 123 篇文獻，發現說法互相矛盾，而且沒有研究真正驗證過。",
+          "團隊在 2021 到 2024 年追蹤五個獨立族群，檢查個體、族群動態與地下是否有休眠組織，結果支持蛇菰是一年生、開花結果後就死亡，下一代由新發芽的幼苗長成。林宜靜老師為共同通訊作者，第一作者來自本系。"
+        ],
+        "skills": [
+          "野外長期調查",
+          "族群動態",
+          "文獻回顧",
+          "植物生態學"
+        ],
+        "paper": {
+          "title": "Quantitative Approach for Determining Reproductive Life‐History Strategies of Parasitic Plants: A Case Study in Balanophora",
+          "journal": "Ecology and Evolution",
+          "year": 2025,
+          "doi": "10.1002/ece3.70746"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "蛇菰的生活史",
+          "steps": [
+            [
+              "種子發芽",
+              "寄生在根部"
+            ],
+            [
+              "生長",
+              "12 個月內"
+            ],
+            [
+              "開花結果",
+              "繁殖一次"
+            ],
+            [
+              "死亡",
+              "由新幼苗接續"
+            ]
+          ],
+          "finding": "支持一年生、繁殖一次的生活史"
+        },
+        "alt": "流程示意圖。蛇菰在 12 個月內發芽、生長、開花結果後死亡，由新幼苗接續下一代。"
+      },
+      {
+        "id": "hl-linyc-2",
+        "group": "ecology",
+        "teacher": "yi-ching-lin",
+        "topic": "森林生態",
+        "headline": "森林裡的小樹苗，最怕身邊都是同種",
+        "summary": [
+          "研究團隊在南投蓮華池 25 公頃的亞熱帶森林樣區，追蹤 1,642 株新長出的木本幼苗兩年。",
+          "分析發現，周圍同種幼苗越擁擠，幼苗越不容易存活，而且這個效應隨著幼苗長大越來越明顯；存活率也和地形有關，台地與坡地的幼苗比谷地的好。林宜靜老師為通訊作者，第一作者來自本系。"
+        ],
+        "skills": [
+          "森林樣區調查",
+          "長期監測",
+          "混合效應模型",
+          "群聚生態學"
+        ],
+        "paper": {
+          "title": "Seedling survival simultaneously determined by conspecific, heterospecific, and phylogenetically related neighbors and habitat heterogeneity in a subtropical forest in Taiwan",
+          "journal": "Ecology and Evolution",
+          "year": 2022,
+          "doi": "10.1002/ece3.8525"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "蓮華池森林的幼苗存活",
+          "steps": [
+            [
+              "25 公頃樣區",
+              "蓮華池"
+            ],
+            [
+              "1,642 株幼苗",
+              "追蹤兩年"
+            ],
+            [
+              "統計模型",
+              "鄰居與地形"
+            ]
+          ],
+          "finding": "同種鄰居越擁擠，幼苗越難存活"
+        },
+        "alt": "流程示意圖。追蹤蓮華池森林 1,642 株幼苗，發現同種鄰居擁擠會降低存活率。"
+      },
+      {
+        "id": "hl-chiang-1",
+        "group": "ecology",
+        "teacher": "jyh-min-chiang",
+        "topic": "溪流生態",
+        "headline": "東大溪做了污水處理之後，水生昆蟲回來了嗎？",
+        "summary": [
+          "東大溪是流經台中東海大學旁的都市溪流。研究團隊比較東大溪實施污水處理前後的水生昆蟲群聚，記錄群聚組成的變化。",
+          "水生昆蟲對水質變化很敏感，常被用來評估溪流的健康狀態。江智民老師為通訊作者，五位作者都來自本系，吳立偉老師也參與研究。"
+        ],
+        "skills": [
+          "溪流採樣",
+          "水生昆蟲鑑定",
+          "群聚分析",
+          "環境監測"
+        ],
+        "paper": {
+          "title": "Community shift of aquatic insects following waste-water treatment implementation at Dongda Creek, Taichung City, Taiwan",
+          "journal": "Journal of Asia-Pacific Entomology",
+          "year": 2025,
+          "doi": "10.1016/j.aspen.2025.102432"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "東大溪的水生昆蟲",
+          "steps": [
+            [
+              "污水處理前",
+              "採集水生昆蟲"
+            ],
+            [
+              "污水處理實施",
+              "改善水質"
+            ],
+            [
+              "污水處理後",
+              "再次採集比較"
+            ]
+          ],
+          "finding": "以水生昆蟲群聚評估溪流恢復"
+        },
+        "alt": "流程示意圖。比較東大溪污水處理前後的水生昆蟲群聚。",
+        "_核對": "資料庫沒有這篇的摘要，介紹只寫題目可確認的內容；請江老師補充主要發現。"
+      },
+      {
+        "id": "hl-chiang-2",
+        "group": "ecology",
+        "teacher": "jyh-min-chiang",
+        "topic": "環境與食品安全",
+        "headline": "菲律賓市場上的海鮮，含有多少塑膠微粒？",
+        "summary": [
+          "研究團隊評估菲律賓中米沙鄢地區市售海鮮中的塑膠微粒與有機污染物，並進行食用風險評估。",
+          "這是東海大學與菲律賓、美國學者的跨國合作研究，第一作者是本系研究生，江智民老師為合作作者。"
+        ],
+        "skills": [
+          "野外與市場採樣",
+          "污染物分析",
+          "風險評估",
+          "國際合作"
+        ],
+        "paper": {
+          "title": "Microplastics and organic pollutants in marketed seafood products: a risk assessment in the Central Visayas, Philippines",
+          "journal": "Journal of Food Science and Technology",
+          "year": 2026,
+          "doi": "10.1007/s13197-025-06441-6"
+        },
+        "role": "跨國合作",
+        "figure_spec": {
+          "title": "海鮮中的塑膠微粒",
+          "steps": [
+            [
+              "市售海鮮",
+              "菲律賓中米沙鄢"
+            ],
+            [
+              "檢測",
+              "塑膠微粒與有機污染物"
+            ],
+            [
+              "風險評估",
+              "食用安全"
+            ]
+          ],
+          "finding": "評估海鮮污染對人體的風險"
+        },
+        "alt": "流程示意圖。檢測菲律賓市售海鮮中的塑膠微粒與有機污染物，評估食用風險。",
+        "_核對": "資料庫沒有這篇的摘要，介紹只寫題目可確認的內容；請江老師補充主要發現。"
+      },
+      {
+        "id": "hl-chang-1",
+        "group": "ecology",
+        "teacher": "chung-te-chang",
+        "topic": "森林水文",
+        "headline": "颱風變少了，森林溪水的化學成分會改變嗎？",
+        "summary": [
+          "研究團隊在福山試驗林的森林集水區，比較颱風頻繁的 2013–2017 年與沒有颱風的 2018–2022 年，溪水與養分進出的差異。",
+          "兩段時期的雨量相近，大多數離子的輸入量和溪水化學成分也沒有差別，只有鎂、硝酸鹽與硫酸鹽的輸入在颱風期較高。作者認為未受干擾的亞熱帶森林，對颱風頻率的改變有很高的韌性。張仲德老師為第一作者。"
+        ],
+        "skills": [
+          "長期生態監測",
+          "水化學分析",
+          "集水區研究",
+          "資料分析"
+        ],
+        "paper": {
+          "title": "The Limited Effect of Reduced Typhoon Frequency on Stream Hydrochemistry in a Subtropical Forest Watershed",
+          "journal": "Earth's Future",
+          "year": 2024,
+          "doi": "10.1029/2023ef004056"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "颱風與森林溪水",
+          "steps": [
+            [
+              "2013–2017",
+              "颱風頻繁"
+            ],
+            [
+              "2018–2022",
+              "沒有颱風"
+            ],
+            [
+              "比較溪水化學",
+              "離子輸入與輸出"
+            ]
+          ],
+          "finding": "多數成分沒有差別，森林韌性高"
+        },
+        "alt": "流程示意圖。比較福山試驗林颱風頻繁與無颱風兩個時期的溪水化學，多數成分沒有差別。"
+      },
+      {
+        "id": "hl-chang-2",
+        "group": "ecology",
+        "teacher": "chung-te-chang",
+        "topic": "遙測與物候",
+        "headline": "樹什麼時候長葉子？用相機連續拍出答案",
+        "summary": [
+          "研究團隊分析北美 PhenoCam 網路的近地面影像，包含 39 個落葉闊葉林與 13 個常綠針葉林樣點，看森林樹冠的生長季在各地有什麼差異。",
+          "結構方程模型分析顯示，溫度是決定生長季何時開始的最主要因子，緯度、海拔與離海岸的距離也有影響，降雨的影響則很小。張仲德老師為第一作者兼通訊作者，江智民老師也參與研究。"
+        ],
+        "skills": [
+          "影像分析",
+          "物候學",
+          "結構方程模型",
+          "遙測"
+        ],
+        "paper": {
+          "title": "Delineating Forest Canopy Phenology: Insights from Long-Term Phenocam Observations in North America",
+          "journal": "Remote Sensing",
+          "year": 2025,
+          "doi": "10.3390/rs17162893"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "用相機看森林物候",
+          "steps": [
+            [
+              "PhenoCam 影像",
+              "52 個樣點"
+            ],
+            [
+              "樹冠綠度",
+              "每日變化"
+            ],
+            [
+              "統計模型",
+              "氣候與地理因子"
+            ]
+          ],
+          "finding": "溫度最能決定生長季何時開始"
+        },
+        "alt": "流程示意圖。分析 52 個樣點的 PhenoCam 影像，發現溫度最能決定生長季開始的時間。"
+      },
+      {
+        "id": "hl-wu-1",
+        "group": "ecology",
+        "teacher": "li-wei-wu",
+        "topic": "保育遺傳",
+        "headline": "用博物館老標本，追查珠光鳳蝶的身世",
+        "summary": [
+          "蘭嶼的珠光鳳蝶是受保護的瀕危蝴蝶，但牠是否為獨立的演化單元一直不清楚。研究團隊以基因體掃描分析 46 個標本，其中大多來自博物館收藏。",
+          "結果顯示蘭嶼族群在遺傳上獨特，約 21 萬年前由菲律賓南部往北擴散而來；近年在台灣北部出現的珠光鳳蝶，基因與蘭嶼族群完全相同，證實是人為引入。吳立偉老師為通訊作者。"
+        ],
+        "skills": [
+          "博物館標本",
+          "基因體掃描",
+          "親緣地理學",
+          "保育遺傳學"
+        ],
+        "paper": {
+          "title": "Historical Collections Help Trace the Origin of Introduced and Native Populations of the Endangered Butterfly, Troides magellanus sonani (Lepidoptera: Papilionidae)",
+          "journal": "Journal of Zoological Systematics and Evolutionary Research",
+          "year": 2025,
+          "doi": "10.1155/jzs/9132747"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "珠光鳳蝶從哪裡來",
+          "steps": [
+            [
+              "菲律賓南部",
+              "祖先族群"
+            ],
+            [
+              "約 21 萬年前",
+              "往北擴散"
+            ],
+            [
+              "蘭嶼",
+              "獨特族群"
+            ],
+            [
+              "台灣北部",
+              "人為引入"
+            ]
+          ],
+          "finding": "北台灣族群與蘭嶼基因相同"
+        },
+        "alt": "流程示意圖。珠光鳳蝶約 21 萬年前由菲律賓南部擴散到蘭嶼，北台灣族群則是人為引入。"
+      },
+      {
+        "id": "hl-wu-2",
+        "group": "ecology",
+        "teacher": "li-wei-wu",
+        "topic": "演化與生物地理",
+        "headline": "線蛺蝶亞科的蝴蝶，五千萬年前從亞洲出發",
+        "summary": [
+          "研究團隊取樣 164 種、181 個分類群的線蛺蝶亞科蝴蝶，用宏基因體方法取得 40 個基因標記，重建這群蝴蝶的演化歷史。",
+          "結果顯示牠們約在 5,200 萬年前的始新世早期起源於東亞，始新世結束前擴散到非洲，之後到中新世仍持續在各大陸之間交流。吳立偉老師為通訊作者。"
+        ],
+        "skills": [
+          "分子親緣學",
+          "宏基因體定序",
+          "生物地理分析",
+          "標本研究"
+        ],
+        "paper": {
+          "title": "Out of Asia: Intercontinental dispersals after the Eocene-Oligocene transition shaped the zoogeography of Limenitidinae butterflies (Lepidoptera: Nymphalidae)",
+          "journal": "Molecular Phylogenetics and Evolution",
+          "year": 2022,
+          "doi": "10.1016/j.ympev.2022.107444"
+        },
+        "role": "本系主導",
+        "figure_spec": {
+          "title": "線蛺蝶的全球旅程",
+          "steps": [
+            [
+              "約 5,200 萬年前",
+              "起源於東亞"
+            ],
+            [
+              "始新世結束前",
+              "擴散到非洲"
+            ],
+            [
+              "中新世",
+              "各大陸持續交流"
+            ]
+          ],
+          "finding": "從亞洲出發，跨洲擴散"
+        },
+        "alt": "流程示意圖。線蛺蝶亞科約 5,200 萬年前起源於東亞，之後擴散到非洲並在各大陸交流。"
+      },
+      {
+        "id": "hl-hsu-1",
+        "group": "ecology",
+        "teacher": "bin-yan-hsu",
+        "topic": "鳥類生理生態",
+        "headline": "媽媽放進蛋裡的激素，和鳥類遷徙有關嗎？",
+        "summary": [
+          "鳥媽媽會把甲狀腺激素放進蛋裡，影響胚胎發育。研究團隊測量 34 種野生與飼養鳥類未孵化蛋中的甲狀腺激素，並和各物種的生活史資料比較。",
+          "結果發現會遷徙的鳥種，以及雛鳥出生時發育較成熟的鳥種，蛋中激素含量較高；但激素含量和產卵數、代謝率、壽命沒有明顯關係。徐斌彥老師為第一作者兼通訊作者，這項研究是他加入東海前在芬蘭土庫大學完成。"
+        ],
+        "skills": [
+          "激素分析",
+          "比較生物學",
+          "貝氏親緣模型",
+          "鳥類學"
+        ],
+        "paper": {
+          "title": "Maternally transferred thyroid hormones and life-history variation in birds",
+          "journal": "Journal of Animal Ecology",
+          "year": 2022,
+          "doi": "10.1111/1365-2656.13708"
+        },
+        "role": "加入東海前研究",
+        "figure_spec": {
+          "title": "蛋中的媽媽激素",
+          "steps": [
+            [
+              "34 種鳥",
+              "採集未孵化的蛋"
+            ],
+            [
+              "測量",
+              "甲狀腺激素 T3、T4"
+            ],
+            [
+              "比較",
+              "生活史特徵"
+            ]
+          ],
+          "finding": "遷徙鳥種的蛋中激素較高"
+        },
+        "alt": "流程示意圖。比較 34 種鳥蛋中的甲狀腺激素，發現遷徙鳥種較高。"
+      },
+      {
+        "id": "hl-hsu-2",
+        "group": "ecology",
+        "teacher": "bin-yan-hsu",
+        "topic": "鳥類生理生態",
+        "headline": "碘吃不夠，鴿子媽媽會少生蛋",
+        "summary": [
+          "甲狀腺激素需要碘才能合成，而碘只能從食物取得。研究團隊讓飼養的原鴿分別吃低碘或補碘的飼料，觀察母鴿放進蛋裡的激素與產卵數。",
+          "低碘飼料讓血液與蛋黃中的碘下降，但蛋黃裡的甲狀腺激素沒有減少，母鴿則產下較少的蛋，顯示缺碘會影響繁殖。這是徐斌彥老師加入東海前參與的合作研究。"
+        ],
+        "skills": [
+          "動物實驗設計",
+          "激素分析",
+          "營養生理",
+          "鳥類學"
+        ],
+        "paper": {
+          "title": "Is maternal thyroid hormone deposition subject to a trade-off between self and egg because of iodine? An experimental study in rock pigeon",
+          "journal": "Journal of Experimental Biology",
+          "year": 2021,
+          "doi": "10.1242/jeb.242203"
+        },
+        "role": "加入東海前研究",
+        "figure_spec": {
+          "title": "碘與鴿子的繁殖",
+          "steps": [
+            [
+              "低碘飼料",
+              "vs. 補碘飼料"
+            ],
+            [
+              "血液與蛋黃",
+              "碘含量下降"
+            ],
+            [
+              "產卵數",
+              "減少"
+            ]
+          ],
+          "finding": "蛋黃激素沒減少，但產卵數變少"
+        },
+        "alt": "流程示意圖。低碘飼料讓母鴿血液與蛋黃中的碘下降，產卵數減少。"
       }
     ]
   }

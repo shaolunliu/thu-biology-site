@@ -82,6 +82,42 @@
     });
   });
 
+  // 研究亮點：每組隨機挑幾篇，同一實驗室一次只出現一篇，自動輪換
+  document.querySelectorAll(".highlights[data-rotate]").forEach(function (sec) {
+    var show = +sec.dataset.rotate || 3, paused = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, hover = false, last = [];
+    var pauseBtn = sec.querySelector(".hl-pause");
+    if (paused && pauseBtn) { pauseBtn.setAttribute("aria-pressed", "true"); pauseBtn.textContent = "繼續輪播"; }
+    function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var k = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[k]; a[k] = t; } return a; }
+    function render() {
+      var now = [];
+      sec.querySelectorAll(".hl-grid").forEach(function (grid) {
+        var cards = Array.prototype.slice.call(grid.querySelectorAll(".hl-card"));
+        var fresh = cards.filter(function (c) { return last.indexOf(c.id) < 0; });
+        var pool = shuffle(fresh.length >= show ? fresh : cards), picked = [], labs = [];
+        pool.forEach(function (c) { if (picked.length < show && labs.indexOf(c.dataset.lab) < 0) { picked.push(c); labs.push(c.dataset.lab); } });
+        pool.forEach(function (c) { if (picked.length < show && picked.indexOf(c) < 0) picked.push(c); });
+        grid.classList.add("fading");
+        setTimeout(function () {
+          cards.forEach(function (c) { c.classList.toggle("hl-off", picked.indexOf(c) < 0); });
+          picked.forEach(function (c) { grid.appendChild(c); });
+          grid.classList.remove("fading");
+        }, 300);
+        now = now.concat(picked.map(function (c) { return c.id; }));
+      });
+      last = now;
+    }
+    render();
+    sec.addEventListener("mouseenter", function () { hover = true; });
+    sec.addEventListener("mouseleave", function () { hover = false; });
+    sec.addEventListener("focusin", function () { hover = true; });
+    sec.addEventListener("focusout", function () { hover = false; });
+    var nb = sec.querySelector(".hl-next"); if (nb) nb.addEventListener("click", render);
+    if (pauseBtn) pauseBtn.addEventListener("click", function () {
+      paused = !paused; pauseBtn.setAttribute("aria-pressed", paused); pauseBtn.textContent = paused ? "繼續輪播" : "暫停輪播";
+    });
+    setInterval(function () { if (!paused && !hover && !document.hidden) render(); }, 15000);
+  });
+
   // 手機選單
   document.querySelectorAll(".menu-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
