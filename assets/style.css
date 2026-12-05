@@ -345,5 +345,14 @@ ul.plain{list-style:none;padding:0;margin:0}
 .festive-bar{background:var(--tint);border-bottom:3px solid var(--ochre);color:var(--ink);font-weight:700;font-size:1rem}
 .festive-bar .wrap{display:flex;align-items:center;justify-content:center;gap:.6rem;padding-top:8px;padding-bottom:8px;text-align:center}
 .festive-bar .fb-icon{font-size:1.4rem;line-height:1}
-.festive-bar button{font:inherit;font-size:.85rem;font-weight:400;background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 10px;cursor:pointer;color:var(--muted);margin-left:.4rem}
+.festive-bar button{white-space:nowrap;flex:none;font:inherit;font-size:.85rem;font-weight:400;background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 10px;cursor:pointer;color:var(--muted);margin-left:.4rem}
 .theme-note{font-size:.85rem;opacity:.85}
+
+/* 聖誕燈串（節慶 decor: lights） */
+.xmas-lights{position:absolute;left:0;right:0;bottom:-30px;height:34px;pointer-events:none;z-index:1}
+.xmas-lights svg{position:absolute;inset:0;width:100%;height:24px}
+.xmas-lights .bulbs i{position:absolute;top:13px;width:9px;height:14px;margin-left:-4.5px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;box-shadow:0 0 8px 2px currentColor;animation:twinkle 2s ease-in-out infinite alternate}
+.xmas-lights .bulbs i::before{content:"";position:absolute;top:-4px;left:2px;width:5px;height:5px;background:#3a3a3a;border-radius:1px}
+@keyframes twinkle{from{opacity:1;filter:brightness(1.15)}to{opacity:.45;filter:brightness(.8)}}
+@media (prefers-reduced-motion:reduce){.xmas-lights .bulbs i{animation:none}}
+@media (max-width:700px){.xmas-lights .bulbs i:nth-child(even){display:none}}

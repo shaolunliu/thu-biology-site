@@ -124,7 +124,7 @@
   ],
   "gallery_note": "首頁「系上風采」相簿：把照片放進 assets/img/gallery/ 即可自動出現，檔名會當作說明文字（例如 2026-暑期田野課程.jpg）。",
   "themes": {
-    "_說明": "網站配色依台灣四季自動切換，節慶期間改用節慶配色並顯示祝賀橫幅。calendar 為 lunar（農曆，瀏覽器自動換算）或 solar（國曆）；start／end 為 [月, 日]，可跨年。網址加 ?theme=<id> 可預覽。",
+    "_說明": "網站配色依台灣四季自動切換，節慶期間改用節慶配色並顯示祝賀橫幅。calendar 為 lunar（農曆，瀏覽器自動換算）或 solar（國曆）；start／end 為 [月, 日]，可跨年。網址加 ?theme=<id> 可預覽。；calendar 也可為 date（start／end 寫 YYYY-MM-DD，用於每年日期不同的活動，留空即停用）；decor 為 lights 時頁首會掛上聖誕燈串。",
     "palettes": {
       "winter": {
         "name": "冬・相思林綠",
@@ -235,6 +235,65 @@
     ],
     "festivals": [
       {
+        "id": "xmas-lighting",
+        "calendar": "date",
+        "start": "",
+        "end": "",
+        "palette": "christmas",
+        "icon": "✨",
+        "decor": "lights",
+        "banner": "東海聖誕點燈！路思義教堂旁的聖誕樹今晚亮起來",
+        "_核對": "每年點燈日期不同（2021 年為 12/7），請填入當年日期 YYYY-MM-DD，start 與 end 同一天即可"
+      },
+      {
+        "id": "xmas-eve",
+        "calendar": "solar",
+        "start": [
+          12,
+          24
+        ],
+        "end": [
+          12,
+          24
+        ],
+        "palette": "christmas",
+        "icon": "🕯️",
+        "decor": "lights",
+        "banner": "平安夜快樂！今晚路思義教堂見，願您平安"
+      },
+      {
+        "id": "christmas",
+        "calendar": "solar",
+        "start": [
+          12,
+          25
+        ],
+        "end": [
+          12,
+          25
+        ],
+        "palette": "christmas",
+        "icon": "🎄",
+        "decor": "lights",
+        "banner": "聖誕快樂！"
+      },
+      {
+        "id": "xmas-season",
+        "calendar": "solar",
+        "start": [
+          12,
+          1
+        ],
+        "end": [
+          12,
+          23
+        ],
+        "palette": "christmas",
+        "icon": "🎄",
+        "decor": "lights",
+        "banner": "東海聖誕季開始了！平安夜歡迎來路思義教堂走走"
+      },
+      {
         "id": "lantern",
         "calendar": "lunar",
         "start": [
@@ -321,21 +380,6 @@
         ],
         "icon": "🎓",
         "banner": "畢業季到了，恭喜東海生科的畢業生！"
-      },
-      {
-        "id": "christmas",
-        "calendar": "solar",
-        "start": [
-          12,
-          15
-        ],
-        "end": [
-          12,
-          25
-        ],
-        "palette": "christmas",
-        "icon": "🎄",
-        "banner": "聖誕快樂！"
       },
       {
         "id": "gregnewyear",
