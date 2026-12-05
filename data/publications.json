@@ -1,44 +1,675 @@
 {
   "_說明": "由 update_publications.py 自動產生（每週一次）。請勿手動編輯；要排除或補論文請改 people.json 的 scholar.exclude_doi / scholar.extra。",
   "updated": "2026-12-05",
-  "source_note": "初始資料取自 OpenAlex，首次自動更新後會改以各老師 ORCID 為主。",
+  "source_note": "以各老師 ORCID 為主，無 ORCID 時使用 OpenAlex。",
   "by_teacher": {
-    "shao-lun-liu": [
-      {"year": 2026, "date": "2026-08-01", "title": "A Multilocus Nanopore eDNA Workflow for Red Algal Diversity Assessment in an Algal Reef System", "journal": "Ecology and Evolution", "doi": "10.1002/ece3.74209"},
-      {"year": 2026, "date": "2026-06-01", "title": "Sedimentation-driven environmental filtering shapes community assembly of cryptic coralline algae", "journal": "Ecosphere", "doi": "10.1002/ecs2.70686"},
-      {"year": 2026, "date": "2026-02-18", "title": "Fascinating single-cell red algae: models for evolution and adaptation", "journal": "New Phytologist", "doi": "10.1111/nph.71024"},
-      {"year": 2026, "date": "2026-02-01", "title": "Effects of the Allelopathic Macroalga Galaxaura divaricata on the Foraging Behaviors of Reef Fishes Across Herbivorous and Nonherbivorous Feeding Guilds", "journal": "Ecology and Evolution", "doi": "10.1002/ece3.73106"},
-      {"year": 2025, "date": "2025-04-22", "title": "Microbial Community Shifts and Nitrogen Utilization in Peritidal Microbialites: The Role of Salinity and pH in Microbially Induced Carbonate Precipitation", "journal": "Microbial Ecology", "doi": "10.1007/s00248-025-02532-1"},
-      {"year": 2024, "date": "2024-08-27", "title": "Virescentia asiatica sp. nov. (Batrachospermales, Rhodophyta), a New Freshwater Red Alga from East Asia", "journal": "Cryptogamie Algologie", "doi": "10.5252/cryptogamie-algologie2024v45a7"}
-    ],
-    "i-min-tso": [
-      {"year": 2026, "date": "2026-05-18", "title": "Quantitative measurement of stag beetle behaviors in low light and complex background conditions using DAMM (detect any mouse model)", "journal": "Scientific Reports", "doi": "10.1038/s41598-026-51559-y"},
-      {"year": 2025, "date": "2025-12-08", "title": "A new species of the genus Rhene Thorell 1869 (Araneae: Salticidae) in Hengchun Peninsula, Taiwan", "journal": "Acta Arachnologica", "doi": "10.2476/asjaa.74.115"},
-      {"year": 2025, "date": "2025-08-27", "title": "Prey bioluminescence-mediated visual luring in a sit and wait predator", "journal": "Journal of Animal Ecology", "doi": "10.1111/1365-2656.70102"},
-      {"year": 2025, "date": "2025-07-01", "title": "Spider predatory aggressiveness exhibits diverse personality and plasticity associations and complex neurophysiological mechanisms", "journal": "Scientific Reports", "doi": "10.1038/s41598-025-01360-0"},
-      {"year": 2024, "date": "2024-05-14", "title": "Bacteria inhabiting spider webs enhance host silk extensibility", "journal": "Scientific Reports", "doi": "10.1038/s41598-024-61723-x"}
-    ],
     "yu-chen-tsai": [
-      {"year": 2026, "date": "2026-03-26", "title": "miR-133 activates notch signalling by repressing Synaptobrevin to control ligand localisation in Drosophila", "journal": "Insect Molecular Biology", "doi": "10.1111/imb.70036"},
-      {"year": 2025, "date": "2025-07-15", "title": "Spatiotemporal dynamics of histone H3K27 demethylase during development", "journal": "Insect Biochemistry and Molecular Biology", "doi": "10.1016/j.ibmb.2025.104360"},
-      {"year": 2025, "date": "2025-06-21", "title": "Regulation of Notch signaling by miR-79 in Drosophila eye development", "journal": "Biochemical and Biophysical Research Communications", "doi": "10.1016/j.bbrc.2025.152222"},
-      {"year": 2024, "date": "2024-09-30", "title": "Expressing miR-282 mitigates Aβ42-induced neurodegeneration in Alzheimer's model in Drosophila", "journal": "Biochemical and Biophysical Research Communications", "doi": "10.1016/j.bbrc.2024.150768"}
+      {
+        "year": 2026,
+        "date": "2026-08-01",
+        "title": "miR‐133 activates notch signalling by repressing Synaptobrevin to control ligand localisation in Drosophila",
+        "journal": "Insect Molecular Biology",
+        "doi": "10.1111/imb.70036"
+      },
+      {
+        "year": 2025,
+        "date": "2025-08-01",
+        "title": "Regulation of Notch signaling by miR-79 in Drosophila eye development",
+        "journal": "Biochemical and Biophysical Research Communications",
+        "doi": "10.1016/j.bbrc.2025.152222"
+      },
+      {
+        "year": 2024,
+        "date": "2024-11-01",
+        "title": "Expressing miR-282 mitigates Aβ42-induced neurodegeneration in Alzheimer's model in Drosophila",
+        "journal": "Biochemical and Biophysical Research Communications",
+        "doi": "10.1016/j.bbrc.2024.150768"
+      },
+      {
+        "year": 2022,
+        "date": "2022-07-22",
+        "title": "Spatiotemporal gating of Stat nuclear influx by Drosophila Npas4 in collective cell migration",
+        "journal": "Science Advances",
+        "doi": "10.1126/sciadv.abm2411"
+      },
+      {
+        "year": 2021,
+        "date": "2021-06-01",
+        "title": "Loss of\n            Fis1\n            impairs proteostasis during skeletal muscle aging in\n            Drosophila",
+        "journal": "Aging Cell",
+        "doi": "10.1111/acel.13379"
+      }
     ],
     "mingli-hsieh": [
-      {"year": 2025, "date": "2025-05-01", "title": "Effects of p53 on the Regulation of Carbonic Anhydrase 8 in Human Colorectal Cancer Cells: Interaction Between p53 and Sp1", "journal": "Cell Biochemistry and Function", "doi": "10.1002/cbf.70081"},
-      {"year": 2024, "date": "2024-12-07", "title": "Erinacine A-Enriched Hericium erinaceus Mycelium Ethanol Extract Lessens Cellular Damage in Cell and Drosophila Models of Spinocerebellar Ataxia Type 3 by Improvement of Nrf2 Activation", "journal": "Antioxidants", "doi": "10.3390/antiox13121495"},
-      {"year": 2024, "date": "2024-10-29", "title": "Astragaloside IV reduces mutant Ataxin-3 levels and supports mitochondrial function in Spinocerebellar Ataxia Type 3", "journal": "Scientific Reports", "doi": "10.1038/s41598-024-77763-2"},
-      {"year": 2024, "date": "2024-04-01", "title": "Effects of down-regulated carbonic anhydrase 8 on cell survival and glucose metabolism in human colorectal cancer cell lines", "journal": "Cell Biochemistry and Function", "doi": "10.1002/cbf.4001"}
+      {
+        "year": 2025,
+        "date": "2025-05-01",
+        "title": "Effects of p53 on the Regulation of Carbonic Anhydrase 8 in Human Colorectal Cancer Cells: Interaction Between p53 and Sp1",
+        "journal": "Cell Biochemistry and Function",
+        "doi": "10.1002/cbf.70081"
+      },
+      {
+        "year": 2024,
+        "date": "2024-12-07",
+        "title": "Erinacine A-Enriched Hericium erinaceus Mycelium Ethanol Extract Lessens Cellular Damage in Cell and Drosophila Models of Spinocerebellar Ataxia Type 3 by Improvement of Nrf2 Activation",
+        "journal": "Antioxidants",
+        "doi": "10.3390/antiox13121495"
+      },
+      {
+        "year": 2024,
+        "date": "2024-10-29",
+        "title": "Astragaloside IV reduces mutant Ataxin-3 levels and supports mitochondrial function in Spinocerebellar Ataxia Type 3",
+        "journal": "Scientific Reports",
+        "doi": "10.1038/s41598-024-77763-2"
+      },
+      {
+        "year": 2024,
+        "date": "2024-05-01",
+        "title": "Dialysate cyclophilin A as a predictive marker for historical peritonitis in patients undergoing peritoneal dialysis",
+        "journal": "Heliyon",
+        "doi": "10.1016/j.heliyon.2024.e31021"
+      },
+      {
+        "year": 2024,
+        "date": "2024-04-01",
+        "title": "Effects of down‐regulated carbonic anhydrase 8 on cell survival and glucose metabolism in human colorectal cancer cell lines",
+        "journal": "Cell Biochemistry and Function",
+        "doi": "10.1002/cbf.4001"
+      },
+      {
+        "year": 2022,
+        "date": "2022-12-20",
+        "title": "The protective effect of erinacine A–enriched Hericium erinaceus mycelium ethanol extract on oxidative Stress–Induced neurotoxicity in cell and Drosophila models of spinocerebellar ataxia type 3",
+        "journal": "Free Radical Biology and Medicine",
+        "doi": "10.1016/j.freeradbiomed.2022.12.005"
+      },
+      {
+        "year": 2022,
+        "date": "2022-07-18",
+        "title": "In Vitro Efficacy and Molecular Mechanism of Curcumin Analog in Pathological Regulation of Spinocerebellar Ataxia Type 3",
+        "journal": "Antioxidants",
+        "doi": "10.3390/antiox11071389"
+      },
+      {
+        "year": 2022,
+        "date": "2022-04-30",
+        "title": "Altered glucose metabolism and its association with carbonic anhydrase 8 in Machado-Joseph Disease",
+        "journal": "Metabolic Brain Disease",
+        "doi": "10.1007/s11011-022-00994-7"
+      },
+      {
+        "year": 2022,
+        "date": "2022-04-29",
+        "title": "Carbonic Anhydrase VIII (CAVIII) Gene Mediated Colorectal Cancer Growth and Angiogenesis through Mediated miRNA 16-5p",
+        "journal": "Biomedicines",
+        "doi": "10.3390/biomedicines10051030"
+      }
+    ],
+    "seng-sheen-fan": [],
+    "yi-wen-liu": [
+      {
+        "year": 2023,
+        "date": "2023-10-30",
+        "title": "The anti-platelet drug cilostazol enhances heart rate and interrenal steroidogenesis and exerts a scant effect on innate immune responses in zebrafish",
+        "journal": "PLoS ONE",
+        "doi": "10.1371/journal.pone.0292858"
+      },
+      {
+        "year": 2021,
+        "date": "2021-01-01",
+        "title": "Lipin 1 deficiency causes adult-onset myasthenia with motor neuron dysfunction in humans and neuromuscular junction defects in zebrafish",
+        "journal": "Theranostics",
+        "doi": "10.7150/thno.53330"
+      }
+    ],
+    "wei-ting-chao": [
+      {
+        "year": 2026,
+        "date": "2026-06-01",
+        "title": "Acalabrutinib Versus Venetoclax Plus Obinutuzumab in Treatment‐Naive Chronic Lymphocytic Leukemia: A Real‐World Propensity Score‐Matched Study",
+        "journal": "Cancer Medicine",
+        "doi": "10.1002/cam4.72022"
+      },
+      {
+        "year": 2025,
+        "date": "2025-01-07",
+        "title": "RANTES is a possible marker of paradoxical psoriatic arthritis",
+        "journal": "Clinical and Experimental Rheumatology",
+        "doi": "10.55563/clinexprheumatol/ktbnx4"
+      },
+      {
+        "year": 2024,
+        "date": "2024-05-17",
+        "title": "IFN-γ, IL-17A, IL-4, and IL-13: Potential Biomarkers for Prediction of the Effectiveness of Biologics in Psoriasis Patients",
+        "journal": "Biomedicines",
+        "doi": "10.3390/biomedicines12051115"
+      },
+      {
+        "year": 2023,
+        "date": "2023-12-11",
+        "title": "Dasatinib suppresses collective cell migration through the coordination of focal adhesion and E-cadherin in colon cancer cells",
+        "journal": "Heliyon",
+        "doi": "10.1016/j.heliyon.2023.e23501"
+      },
+      {
+        "year": 2021,
+        "date": "2021-04-16",
+        "title": "Sorafenib combined with dasatinib therapy inhibits cell viability, migration, and angiogenesis synergistically in hepatocellular carcinoma",
+        "journal": "Cancer Chemotherapy and Pharmacology",
+        "doi": "10.1007/s00280-021-04272-8"
+      },
+      {
+        "year": 2021,
+        "date": "2021-01-01",
+        "title": "Rab11-Mediated Focal Adhesion Turnover in Sarcoma Cell Migration",
+        "journal": "The Chinese Journal of Physiology",
+        "doi": "10.4103/cjp.cjp_90_20"
+      }
     ],
     "ren-shiang-chen": [
-      {"year": 2024, "date": "2024-05-08", "title": "Structural basis and synergism of ATP and Na+ activation in bacterial K+ uptake system KtrAB", "journal": "Nature Communications", "doi": "10.1038/s41467-024-48057-y"},
-      {"year": 2024, "date": "2024-04-21", "title": "Effect of extruded djulis (Chenopodium formosanum) snacks on the ameliorative potential against diabetic cardiomyopathy", "journal": "Journal of Functional Foods", "doi": "10.1016/j.jff.2024.106154"},
-      {"year": 2022, "date": "2022-07-08", "title": "A Multi-Scale Approach to Model K+ Permeation Through the KcsA Channel", "journal": "Frontiers in Molecular Biosciences", "doi": "10.3389/fmolb.2022.880660"}
+      {
+        "year": 2023,
+        "date": "2023-01-01",
+        "title": "The anti-platelet drug cilostazol enhances heart rate and interrenal steroidogenesis and exerts a scant effect on innate immune responses in zebrafish",
+        "journal": "Plos One",
+        "doi": "10.1371/journal.pone.0292858"
+      },
+      {
+        "year": 2022,
+        "date": "2022-01-01",
+        "title": "A Multi-Scale Approach to Model K<SUP>+</SUP> Permeation Through the KcsA Channel",
+        "journal": "Frontiers in Molecular Biosciences",
+        "doi": "10.3389/fmolb.2022.880660"
+      }
+    ],
+    "ya-lan-chang": [
+      {
+        "year": 2023,
+        "date": "2023-10-03",
+        "title": "DHA alleviated hepatic and adipose inflammation with increased adipocyte browning in high-fat diet-induced obese mice",
+        "journal": "The Journal of Nutritional Biochemistry",
+        "doi": "10.1016/j.jnutbio.2023.109457"
+      },
+      {
+        "year": 2021,
+        "date": "2021-02-19",
+        "title": "Exosomal HMGB1 Promoted Cancer Malignancy",
+        "journal": "Cancers",
+        "doi": "10.3390/cancers13040877"
+      },
+      {
+        "year": 2021,
+        "date": "2021-01-21",
+        "title": "DHA attenuated Japanese Encephalitis virus infection-induced neuroinflammation and neuronal cell death in cultured rat Neuron/glia",
+        "journal": "Brain Behavior and Immunity",
+        "doi": "10.1016/j.bbi.2021.01.012"
+      }
+    ],
+    "hui-chen-lin": [
+      {
+        "year": 2024,
+        "date": "2024-05-24",
+        "title": "Machine learning prediction on wetland succession and the impact of artificial structures from a decade of field data",
+        "journal": "The Science of The Total Environment",
+        "doi": "10.1016/j.scitotenv.2024.173426"
+      },
+      {
+        "year": 2023,
+        "date": "2023-01-01",
+        "title": "Genetic Structure of the Endemic Fiddler Crab Uca (Xeruca) formosensis on the West Coast of Taiwan.",
+        "journal": "PubMed Central",
+        "doi": "10.6620/zs.2023.62-24"
+      },
+      {
+        "year": 2022,
+        "date": "2022-06-02",
+        "title": "A Multi-Species Comparison and Evolutionary Perspectives on Ion Regulation in the Antennal Gland of Brachyurans",
+        "journal": "Frontiers in Physiology",
+        "doi": "10.3389/fphys.2022.902937"
+      },
+      {
+        "year": 2022,
+        "date": "2022-01-01",
+        "title": "Eat Better to Look Better: The Relationship between Food Availability, UV Brightness of the Major Claw, and Mating Success of the Fiddler Crab Austruca lactea.",
+        "journal": "PubMed Central",
+        "doi": "10.6620/zs.2022.61-43"
+      },
+      {
+        "year": 2021,
+        "date": "2021-10-15",
+        "title": "Structure-Based Functional Analysis of a Hormone Belonging to an Ecdysozoan Peptide Superfamily: Revelation of a Common Molecular Architecture and Residues Possibly for Receptor Interaction",
+        "journal": "International Journal of Molecular Sciences",
+        "doi": "10.3390/ijms222011142"
+      },
+      {
+        "year": 2021,
+        "date": "2021-01-01",
+        "title": "Multiple Environmental Factors Increase the Niche Complexity and Species Diversity of Brachyuran Crabs in an Intertidal Algal Reef Ecosystem in Northwestern Taiwan.",
+        "journal": "PubMed Central",
+        "doi": "10.6620/zs.2021.60-73"
+      }
+    ],
+    "i-min-tso": [
+      {
+        "year": 2026,
+        "date": "2026-05-18",
+        "title": "Quantitative measurement of stag beetle behaviors in low light and complex background conditions using DAMM (detect any mouse model)",
+        "journal": "Scientific Reports",
+        "doi": "10.1038/s41598-026-51559-y"
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-08",
+        "title": "A new species of the genus Rhene Thorell 1869 (Araneae: Salticidae) in Hengchun Peninsula, Taiwan",
+        "journal": "Acta Arachnologica",
+        "doi": "10.2476/asjaa.74.115"
+      },
+      {
+        "year": 2025,
+        "date": "2025-08-27",
+        "title": "Prey bioluminescence‐mediated visual luring in a sit and wait predator",
+        "journal": "Journal of Animal Ecology",
+        "doi": "10.1111/1365-2656.70102"
+      },
+      {
+        "year": 2025,
+        "date": "2025-07-01",
+        "title": "Spider predatory aggressiveness exhibits diverse personality and plasticity associations and complex neurophysiological mechanisms",
+        "journal": "Scientific Reports",
+        "doi": "10.1038/s41598-025-01360-0"
+      },
+      {
+        "year": 2025,
+        "date": "2025-04-01",
+        "title": "Natural spider silk enhances mechanical performance of collagen scaffold under stretching conditions",
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "doi": "10.1101/2025.03.27.645864"
+      },
+      {
+        "year": 2024,
+        "date": "2024-05-14",
+        "title": "Bacteria inhabiting spider webs enhance host silk extensibility",
+        "journal": "Scientific Reports",
+        "doi": "10.1038/s41598-024-61723-x"
+      },
+      {
+        "year": 2023,
+        "date": "2023-08-17",
+        "title": "Alkaline water as a potential agent for biting midge control: Managing effectiveness and non-target organism impact evaluation",
+        "journal": "PLoS ONE",
+        "doi": "10.1371/journal.pone.0290262"
+      },
+      {
+        "year": 2023,
+        "date": "2023-02-01",
+        "title": "Nocturnal and diurnal predator and prey interactions with crab spider color polymorphs",
+        "journal": "Behavioral Ecology and Sociobiology",
+        "doi": "10.1007/s00265-023-03291-0"
+      },
+      {
+        "year": 2022,
+        "date": "2022-10-05",
+        "title": "Two coinhabitants visually lure prey to host territory through a shared conspicuous trait",
+        "journal": "Behavioral Ecology and Sociobiology",
+        "doi": "10.1007/s00265-022-03249-8"
+      },
+      {
+        "year": 2021,
+        "date": "2021-06-08",
+        "title": "Nanoscale Material Heterogeneity of Glowworm Capture Threads Revealed by AFM",
+        "journal": "Molecules",
+        "doi": "10.3390/molecules26123500"
+      }
     ],
     "yi-ching-lin": [
-      {"year": 2025, "date": "2025-01-01", "title": "Quantitative Approach for Determining Reproductive Life-History Strategies of Parasitic Plants: A Case Study in Balanophora", "journal": "Ecology and Evolution", "doi": "10.1002/ece3.70746"},
-      {"year": 2022, "date": "2022-05-12", "title": "Consistency of demographic trade-offs across 13 (sub)tropical forests", "journal": "Journal of Ecology", "doi": "10.1111/1365-2745.13901"},
-      {"year": 2021, "date": "2021-05-03", "title": "Consequences of spatial patterns for coexistence in species-rich plant communities", "journal": "Nature Ecology & Evolution", "doi": "10.1038/s41559-021-01440-0"}
+      {
+        "year": 2025,
+        "date": "2025-01-01",
+        "title": "Quantitative Approach for Determining Reproductive Life‐History Strategies of Parasitic Plants: A Case Study in <i>Balanophora</i>",
+        "journal": "Ecology and Evolution",
+        "doi": "10.1002/ece3.70746"
+      },
+      {
+        "year": 2022,
+        "date": "2022-01-01",
+        "title": "Seedling survival simultaneously determined by conspecific, heterospecific, and phylogenetically related neighbors and habitat heterogeneity in a subtropical forest in Taiwan",
+        "journal": "Ecology and Evolution",
+        "doi": "10.1002/ece3.8525"
+      }
+    ],
+    "jyh-min-chiang": [
+      {
+        "year": 2026,
+        "date": "2026-08-01",
+        "title": "Microplastics and organic pollutants in marketed seafood products: a risk assessment in the Central Visayas, Philippines",
+        "journal": "Journal of Food Science and Technology",
+        "doi": "10.1007/s13197-025-06441-6"
+      },
+      {
+        "year": 2025,
+        "date": "2025-09-01",
+        "title": "Community shift of aquatic insects following waste-water treatment implementation at Dongda Creek, Taichung City, Taiwan",
+        "journal": "Journal of Asia-Pacific Entomology",
+        "doi": "10.1016/j.aspen.2025.102432"
+      },
+      {
+        "year": 2023,
+        "date": "2023-10-25",
+        "title": "Remote Sensing of Climate-Vegetation Dynamics and Their Effects on Ecosystems",
+        "journal": "Remote Sensing",
+        "doi": "10.3390/rs15215097"
+      }
+    ],
+    "shao-lun-liu": [
+      {
+        "year": 2026,
+        "date": "2026-08-01",
+        "title": "A Multilocus Nanopore eDNA Workflow for Red Algal Diversity Assessment in an Algal Reef System",
+        "journal": "Ecology and Evolution",
+        "doi": "10.1002/ece3.74209"
+      },
+      {
+        "year": 2026,
+        "date": "2026-06-01",
+        "title": "Sedimentation‐driven environmental filtering shapes community assembly of cryptic coralline algae",
+        "journal": "Ecosphere",
+        "doi": "10.1002/ecs2.70686"
+      },
+      {
+        "year": 2026,
+        "date": "2026-05-01",
+        "title": "Fascinating single‐cell red algae: models for evolution and adaptation",
+        "journal": "New Phytologist",
+        "doi": "10.1111/nph.71024"
+      },
+      {
+        "year": 2026,
+        "date": "2026-02-01",
+        "title": "Effects of the Allelopathic Macroalga Galaxaura divaricata on the Foraging Behaviors of Reef Fishes Across Herbivorous and Nonherbivorous Feeding Guilds",
+        "journal": "Ecology and Evolution",
+        "doi": "10.1002/ece3.73106"
+      },
+      {
+        "year": 2024,
+        "date": "2024-04-01",
+        "title": "Testing sea urchin and green sea turtle consumption of the allelopathic macroalga Galaxaura divaricata",
+        "journal": "Ecology and Evolution",
+        "doi": "10.1002/ece3.11324"
+      },
+      {
+        "year": 2024,
+        "date": "2024-03-03",
+        "title": "Diversity in Cyanidiophyceae: Cyanidiofrigus pintoensis gen. et sp. nov . within polyextremophilic red algae (Rhodophyta)",
+        "journal": "Phycologia",
+        "doi": "10.1080/00318884.2024.2324424"
+      },
+      {
+        "year": 2024,
+        "date": "2024-01-01",
+        "title": "Water depth outweighs reef condition in shaping non-geniculate coralline algae-associated microbial communities in coral reefs: A case study from Thailand",
+        "journal": "Heliyon",
+        "doi": "10.1016/j.heliyon.2024.e25486"
+      },
+      {
+        "year": 2023,
+        "date": "2023-06-01",
+        "title": "Revised classification of the Cyanidiophyceae based on plastid genome data with descriptions of the Cavernulicolales ord. nov. and Galdieriales ord. nov. (Rhodophyta)",
+        "journal": "Journal of Phycology",
+        "doi": "10.1111/jpy.13322"
+      },
+      {
+        "year": 2023,
+        "date": "2023-04-01",
+        "title": "Species diversity and distribution of the calcareous green macroalgae Halimeda in Taiwan, Spratly Island, and Dongsha Atoll, with the proposal of Halimeda taiwanensis sp. nov.",
+        "journal": "Phycological Research",
+        "doi": "10.1111/pre.12516"
+      },
+      {
+        "year": 2023,
+        "date": "2023-01-01",
+        "title": "Dances with wolves: The demographic consequence of asymmetric competition and intraguild predation in a native-invasive skink system",
+        "journal": "Functional Ecology",
+        "doi": "10.1111/1365-2435.14276"
+      }
+    ],
+    "colin-kuo-chang-wen": [
+      {
+        "year": 2026,
+        "date": "2026-08-01",
+        "title": "Status, habitat use, and gear-specific conservation of threatened seahorses: The first integrated assessment in Taiwan",
+        "journal": "Biological Conservation",
+        "doi": "10.1016/j.biocon.2026.111933"
+      },
+      {
+        "year": 2026,
+        "date": "2026-07-01",
+        "title": "High Coral Cover Offsets the Impacts of High Fishing Pressure on Fish Biomass in a Remote Coral Reef System",
+        "journal": "Aquatic Conservation: Marine and Freshwater Ecosystems",
+        "doi": "10.1002/aqc.70409"
+      },
+      {
+        "year": 2026,
+        "date": "2026-06-15",
+        "title": "Spatially explicit conservation planning for reef fish: mapping ontogenetic habitat hotspots to guide reserve design in the southern Penghu Islands",
+        "journal": "Pacific Conservation Biology",
+        "doi": "10.1071/pc25076"
+      },
+      {
+        "year": 2026,
+        "date": "2026-02-01",
+        "title": "Does fishery management for groupers (Teleostei: Epinephelidae) protect them effectively? Context from the IUCN's Red list of threatened species",
+        "journal": "Ocean & Coastal Management",
+        "doi": "10.1016/j.ocecoaman.2025.108065"
+      },
+      {
+        "year": 2026,
+        "date": "2026-01-26",
+        "title": "Assessing How Suspended Sediment from Coastal Construction Alters Reef Fish Behaviour on the Taoyuan Algal Reef (Taiwan)",
+        "journal": "Journal of Coastal Research",
+        "doi": ""
+      },
+      {
+        "year": 2026,
+        "date": "2026-01-01",
+        "title": "Reef fish assemblages show limited response to giant clam density and restocking",
+        "journal": "Regional Studies in Marine Science",
+        "doi": "10.1016/j.rsma.2025.104720"
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-01",
+        "title": "New fish records from shallow and mesophotic coral ecosystems of Green Island, Taiwan",
+        "journal": "Platax",
+        "doi": "10.29926/platax.202512_22.0002"
+      },
+      {
+        "year": 2024,
+        "date": "2024-07-17",
+        "title": "Cheilinus undulatus",
+        "journal": "IUCN Red List of Threatened Species",
+        "doi": "10.2305/iucn.uk.2025-2.rlts.t4592a264488576.en"
+      },
+      {
+        "year": 2024,
+        "date": "2024-05-20",
+        "title": "Directed conservation of the world’s reef sharks and rays",
+        "journal": "Nature Ecology &amp; Evolution",
+        "doi": "10.1038/s41559-024-02386-9"
+      },
+      {
+        "year": 2023,
+        "date": "2023-08-01",
+        "title": "Acute noise is harmful on the anti-predator behaviour of commercially important juvenile coral reef fishes",
+        "journal": "Behavioural Processes",
+        "doi": "10.1016/j.beproc.2023.104908"
+      }
+    ],
+    "chung-te-chang": [
+      {
+        "year": 2026,
+        "date": "2026-01-01",
+        "title": "Divergent contributions of acidic and neutralization potential to precipitation acidity across Islet, Urban and Forest sites, northern Taiwan",
+        "journal": "Environmental Pollution",
+        "doi": "10.1016/j.envpol.2026.128630"
+      },
+      {
+        "year": 2025,
+        "date": "2025-08-01",
+        "title": "Delineating Forest Canopy Phenology: Insights from Long-Term Phenocam Observations in North America",
+        "journal": "Remote Sensing",
+        "doi": "10.3390/rs17162893"
+      },
+      {
+        "year": 2025,
+        "date": "2025-01-01",
+        "title": "Comparison of climate-phenology-hydrology associations at two long-term studied forest watersheds in subtropical mountainous Taiwan",
+        "journal": "Ecological Informatics",
+        "doi": "10.1016/j.ecoinf.2025.103257"
+      },
+      {
+        "year": 2024,
+        "date": "2024-01-01",
+        "title": "Divergent effect of landscape patterns on stream water chemistry and seasonal variations across mountainous watersheds in a Northwest Pacific island",
+        "journal": "Ecological Indicators",
+        "doi": "10.1016/j.ecolind.2024.111581"
+      },
+      {
+        "year": 2024,
+        "date": "2024-01-01",
+        "title": "The Limited Effect of Reduced Typhoon Frequency on Stream Hydrochemistry in a Subtropical Forest Watershed",
+        "journal": "Earth's Future",
+        "doi": "10.1029/2023ef004056"
+      },
+      {
+        "year": 2023,
+        "date": "2023-10-01",
+        "title": "Remote Sensing of Climate-Vegetation Dynamics and Their Effects on Ecosystems",
+        "journal": "Remote Sensing",
+        "doi": "10.3390/rs15215097"
+      },
+      {
+        "year": 2023,
+        "date": "2023-08-12",
+        "title": "Fog and rain water chemistry in a tea plantation of northern Taiwan",
+        "journal": "Environmental Science and Pollution Research",
+        "doi": "10.1007/s11356-023-29263-5"
+      },
+      {
+        "year": 2023,
+        "date": "2023-04-01",
+        "title": "The Contribution of Epigenetics to Evolutionary Adaptation in <i>Zingiber kawagoii</i> Hayata (Zingiberaceae) Endemic to Taiwan",
+        "journal": "Plants",
+        "doi": "10.3390/plants12071558"
+      },
+      {
+        "year": 2023,
+        "date": "2023-02-01",
+        "title": "Wet depositions of cations in forests across NADP, EMEP, and EANET monitoring networks over the last two decades",
+        "journal": "Environmental Science and Pollution Research",
+        "doi": "10.1007/s11356-022-24129-8"
+      },
+      {
+        "year": 2022,
+        "date": "2022-09-01",
+        "title": "On the seasonality of long-range transport of acidic pollutants in East Asia",
+        "journal": "Environmental Research Letters",
+        "doi": "10.1088/1748-9326/ac8b99"
+      }
+    ],
+    "li-wei-wu": [
+      {
+        "year": 2025,
+        "date": "2025-12-01",
+        "title": "Integrating Wing Morphometrics and Mitogenomic Sequences Supports Species-level Distinction between Papilio maraho and Papilio elwesi (Lepidoptera: Papilionidae)",
+        "journal": "Zoological Studies",
+        "doi": "10.6620/zs.2025.64-63"
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-01",
+        "title": "Historical Collections Help Trace the Origin of Introduced and Native Populations of the Endangered Butterfly,\n                    <i>Troides magellanus sonani</i>\n                    (Lepidoptera: Papilionidae)",
+        "journal": "Journal of Zoological Systematics and Evolutionary Research",
+        "doi": "10.1155/jzs/9132747"
+      },
+      {
+        "year": 2025,
+        "date": "2025-09-01",
+        "title": "Community shift of aquatic insects following waste-water treatment implementation at Dongda Creek, Taichung City, Taiwan",
+        "journal": "Journal of Asia-Pacific Entomology",
+        "doi": "10.1016/j.aspen.2025.102432"
+      },
+      {
+        "year": 2025,
+        "date": "2025-04-01",
+        "title": "Genome skimming for improved phylogenetics of Taiwanese phasmids (Insecta: Phasmatodea)",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "doi": "10.1016/j.ympev.2025.108292"
+      },
+      {
+        "year": 2024,
+        "date": "2024-09-01",
+        "title": "Molecular phylogeny of Hesperiidae (Lepidoptera) with an emphasis on Asian and African genera",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "doi": "10.1016/j.ympev.2024.108119"
+      },
+      {
+        "year": 2022,
+        "date": "2022-08-03",
+        "title": "Phylogenetic position and morphological polymorphism of the chafer, <i>Clinterocera nigra</i> (Coleoptera: Scarabaeidae: Cetoniinae) from Taiwan",
+        "journal": "Mitochondrial DNA Part B",
+        "doi": "10.1080/23802359.2022.2109438"
+      },
+      {
+        "year": 2022,
+        "date": "2022-05-01",
+        "title": "Out of Asia: Intercontinental dispersals after the Eocene-Oligocene transition shaped the zoogeography of Limenitidinae butterflies (Lepidoptera: Nymphalidae)",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "doi": "10.1016/j.ympev.2022.107444"
+      },
+      {
+        "year": 2022,
+        "date": "2022-02-10",
+        "title": "The biogeographic pattern of microbial communities inhabiting terrestrial mud volcanoes across the Eurasian continent",
+        "journal": "Biogeosciences",
+        "doi": "10.5194/bg-19-831-2022"
+      },
+      {
+        "year": 2021,
+        "date": "2021-08-03",
+        "title": "Two mitochondrial genomes of Taiwanese rhinoceros beetles, <i>Oryctes rhinoceros</i> and <i>Eophileurus chinensis</i> (Coleoptera: Scarabaeidae)",
+        "journal": "Mitochondrial DNA Part B",
+        "doi": "10.1080/23802359.2021.1948364"
+      },
+      {
+        "year": 2021,
+        "date": "2021-04-03",
+        "title": "Two complete mitochondrial genomes of <i>Papilio</i> butterflies obtained from historical specimens (Lepidoptera: Papilionidae)",
+        "journal": "Mitochondrial DNA Part B",
+        "doi": "10.1080/23802359.2021.1909443"
+      }
+    ],
+    "bin-yan-hsu": [
+      {
+        "year": 2022,
+        "date": "2022-11-01",
+        "title": "Altricial Bird Early-Stage Embryos Express the Molecular \"Machinery\" to Respond to and Modulate Maternal Thyroid Hormone Cues",
+        "journal": "",
+        "doi": "10.1086/721556"
+      },
+      {
+        "year": 2022,
+        "date": "2022-05-07",
+        "title": "Maternally transferred thyroid hormones and life-history variation in birds",
+        "journal": "",
+        "doi": "10.1111/1365-2656.13708"
+      },
+      {
+        "year": 2021,
+        "date": "2021-10-01",
+        "title": "Is maternal thyroid hormone deposition subject to a trade-off between self and egg because of iodine? An experimental study in rock pigeon",
+        "journal": "",
+        "doi": "10.1242/jeb.242203"
+      }
     ]
   }
 }
