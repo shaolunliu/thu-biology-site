@@ -12,6 +12,7 @@
 
 用法：python3 update_publications.py   （只用標準函式庫）
 """
+import html
 import json
 import time
 import urllib.parse
@@ -104,7 +105,14 @@ def from_openalex(sch, name_en, since):
 
 
 # ---------------------------------------------------------------- main
+def tidy(t):
+    """去掉多餘空白、換行與 HTML 符號（&amp; 等）"""
+    return html.unescape(" ".join(str(t or "").split()))
+
+
 def clean(items, sch):
+    for it in items:
+        it["title"], it["journal"] = tidy(it.get("title")), tidy(it.get("journal"))
     excl = {norm_doi(d) for d in sch.get("exclude_doi", [])}
     seen, out = set(), []
     for it in items + sch.get("extra", []):
