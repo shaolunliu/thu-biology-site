@@ -74,7 +74,7 @@ NAV = [
     ("news", "最新消息", [(c["id"], c["name"]) for c in NEWS["categories"]]),
     ("academics", "課程與修業", [(s["id"], s["title"]) for s in PAGES["academics"]["sections"]]),
     ("admissions", "招生資訊", [(s["id"], s["title"]) for s in PAGES["admissions"]["sections"]]),
-    ("research", "研究成果", []),
+    ("research", "研究成果", [("highlights", "研究亮點"), ("by-faculty", "各實驗室論文"), ("outputs", "學術成果")]),
     ("careers", "實習與就業", []),
     ("contact", "聯絡我們", []),
 ]
@@ -240,6 +240,32 @@ def gallery_html():
     return f'<section class="wrap gallery-sec"><h2 class="section-title">系上風采</h2><div class="gallery">{figs}</div></section>'
 
 
+def highlights_html(home=True):
+    H = PAGES.get("highlights")
+    if not H:
+        return ""
+    fac = {f["slug"]: f for f in PEOPLE["faculty"]}
+    groups = ""
+    for g in PEOPLE["groups"]:
+        cards = ""
+        for it in [x for x in H["items"] if x["group"] == g["id"]]:
+            t = fac[it["teacher"]]
+            paras = "".join(f"<p>{e(p)}</p>" for p in it["summary"])
+            skills = "".join(f"<li>{e(k)}</li>" for k in it["skills"])
+            pp = it["paper"]
+            cards += f"""<article class="hl-card hl-{e(g['id'])}" id="{e(it['id'])}">
+<figure><a href="{e(it['figure'])}" target="_blank" rel="noopener" title="開新視窗放大示意圖"><img src="{e(it['figure'])}" alt="{e(it['alt'])}" loading="lazy" width="640" height="360"></a><figcaption>點圖可放大</figcaption></figure>
+<div class="hl-body"><p class="hl-tags"><span class="tag">{e(it['topic'])}</span><span class="tag tag-role">{e(it['role'])}</span></p>
+<h4>{e(it['headline'])}</h4>
+<p class="hl-who"><a href="{href('faculty-' + t['slug'])}">{e(t['name'])}老師實驗室</a></p>{paras}
+<p class="hl-skill-h">在這個實驗室你會學到</p><ul class="tags">{skills}</ul>
+<p class="hl-cite"><a href="https://doi.org/{e(pp['doi'])}" target="_blank" rel="noopener">{e(pp['title'])}</a>　<em>{e(pp['journal'])}</em> {e(pp['year'])}</p></div></article>"""
+        groups += f'<div class="hl-group"><h3 class="hl-gh hl-gh-{e(g["id"])}">{e(g["name"])}</h3><div class="hl-grid">{cards}</div></div>'
+    return f"""<section class="wrap highlights" id="highlights"><p class="eyebrow">Research Highlights</p><h2>{e(H['title'])}</h2>
+<p class="lead-dark">{e(H['lead'])}</p>{groups}
+<p class="note">示意圖為依論文摘要繪製的概念圖，詳細內容請見原文。</p></section>"""
+
+
 def page_index():
     quick = "".join(
         f'<li><a class="quick" href="{href(q["page"], q.get("anchor", "")) if q.get("page") else e(q["url"])}"'
@@ -276,6 +302,7 @@ def page_index():
 {gallery_html()}
 <section class="band"><div class="wrap">
   <h2 class="section-title">兩組專業，一個生命科學</h2><div class="div-grid">{divs}</div></div></section>
+{highlights_html()}
 <section class="wrap chair-teaser">
   <div><p class="eyebrow">系主任的話</p><h2>{e(chair['name'])} {e(chair['title'])}</h2>
   <p>{e(chair['paragraphs'][0])}</p><a href="{href('about', 'chair')}">閱讀全文</a></div>
@@ -457,7 +484,7 @@ def research_by_faculty():
 
 def page_research():
     base = page_sections("research")
-    return base[:-6] + research_by_faculty() + "</div>" if base.endswith("</div>") else base
+    return base[:-6] + research_by_faculty() + "</div>" + highlights_html(False)
 
 
 def all_pages():

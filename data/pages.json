@@ -356,5 +356,167 @@
         ]
       }
     ]
+  },
+  "highlights": {
+    "title": "研究亮點",
+    "lead": "在東海生科，大學部和研究生就能參與這樣的研究。以下是兩組老師近年的代表性論文。",
+    "items": [
+      {
+        "id": "hl-tsai",
+        "group": "biomed",
+        "teacher": "yu-chen-tsai",
+        "topic": "神經退化疾病",
+        "headline": "用果蠅找出對抗阿茲海默症的小分子 RNA",
+        "summary": [
+          "阿茲海默症患者的腦中會堆積類澱粉蛋白 Aβ42。研究團隊讓果蠅眼睛的神經細胞表現人類 Aβ42，果蠅的複眼因此受損，再從眾多 microRNA 中篩選，找到能減輕這種神經退化的 miR-282。",
+          "團隊進一步用 RNA 干擾降低 miR-282 預測調控的下游基因 calpain-B、knot 與 scabrous，同樣能減少損傷，顯示 miR-282 有機會成為未來診斷或治療的研究方向。整篇研究在東海完成，第一作者是本系學生。"
+        ],
+        "skills": [
+          "果蠅遺傳學",
+          "遺傳篩選",
+          "RNA 干擾",
+          "顯微影像分析"
+        ],
+        "paper": {
+          "title": "Expressing miR-282 mitigates Aβ42-induced neurodegeneration in Alzheimer's model in Drosophila",
+          "journal": "Biochemical and Biophysical Research Communications",
+          "year": 2024,
+          "doi": "10.1016/j.bbrc.2024.150768"
+        },
+        "role": "本系主導",
+        "figure": "assets/figures/hl-tsai.svg",
+        "alt": "示意圖。正常果蠅複眼排列整齊；表現人類 Aβ42 後複眼受損變粗糙；同時表現 miR-282 後損傷減輕。"
+      },
+      {
+        "id": "hl-chao",
+        "group": "biomed",
+        "teacher": "wei-ting-chao",
+        "topic": "癌症轉移",
+        "headline": "癌細胞「成群移動」，抗癌藥怎麼踩煞車",
+        "summary": [
+          "癌症轉移時，癌細胞常常不是單獨行動，而是彼此連結、成群移動，這種集體遷移仰賴細胞之間的 E-cadherin 連結。團隊以共軛焦顯微鏡、電子顯微鏡和穿膜遷移實驗觀察大腸癌 HT-29 細胞。",
+          "結果發現臨床藥物 dasatinib（一種 Src 抑制劑）對細胞的毒性不高，卻會讓細胞聚在一起，明顯抑制集體移動，顯示焦點黏附與 E-cadherin 會協同調控癌細胞之間的接觸。作者群全部來自本系。"
+        ],
+        "skills": [
+          "細胞培養",
+          "共軛焦與電子顯微鏡",
+          "免疫螢光染色",
+          "細胞遷移實驗"
+        ],
+        "paper": {
+          "title": "Dasatinib suppresses collective cell migration through the coordination of focal adhesion and E-cadherin in colon cancer cells",
+          "journal": "Heliyon",
+          "year": 2023,
+          "doi": "10.1016/j.heliyon.2023.e23501"
+        },
+        "role": "本系主導",
+        "figure": "assets/figures/hl-chao.svg",
+        "alt": "示意圖。左邊未處理的大腸癌細胞彼此連結、成群往前移動；右邊加入 dasatinib 後細胞聚成一團，移動被抑制。"
+      },
+      {
+        "id": "hl-hsieh",
+        "group": "biomed",
+        "teacher": "mingli-hsieh",
+        "topic": "罕見疾病與天然物",
+        "headline": "猴頭菇萃取物能減輕小腦萎縮症的病變嗎？",
+        "summary": [
+          "第三型脊髓小腦萎縮症（SCA3）是遺傳性的神經退化疾病，突變的 ataxin-3 蛋白會在神經細胞裡聚集。這項跨院校合作研究以果蠅和人類神經細胞株做為疾病模式，測試富含 erinacine A 的猴頭菇菌絲體萃取物。",
+          "萃取物能延長果蠅壽命、改善運動能力，並減少突變蛋白的量與聚集，效果和提升細胞自噬、啟動 Nrf2 抗氧化路徑有關。謝明麗老師是合作作者之一。"
+        ],
+        "skills": [
+          "果蠅疾病模式",
+          "細胞模式",
+          "蛋白質聚集分析",
+          "訊息路徑研究"
+        ],
+        "paper": {
+          "title": "Erinacine A-Enriched Hericium erinaceus Mycelium Ethanol Extract Lessens Cellular Damage in Cell and Drosophila Models of Spinocerebellar Ataxia Type 3 by Improvement of Nrf2 Activation",
+          "journal": "Antioxidants",
+          "year": 2024,
+          "doi": "10.3390/antiox13121495"
+        },
+        "role": "跨院校合作",
+        "figure": "assets/figures/hl-hsieh.svg",
+        "alt": "示意圖。猴頭菇萃取物提升細胞自噬並啟動 Nrf2 抗氧化路徑，使突變 ataxin-3 蛋白聚集減少，果蠅壽命與運動能力改善。"
+      },
+      {
+        "id": "hl-wen",
+        "group": "ecology",
+        "teacher": "colin-kuo-chang-wen",
+        "topic": "海洋保育",
+        "headline": "替澎湖的石斑與鸚哥魚找到「育嬰房」",
+        "summary": [
+          "團隊在澎湖南方四島以水下影像調查石斑、鸚哥魚和笛鯛，用貝氏模型分析幼魚與成魚各自偏好的棲地，再結合衛星底質圖建立棲地適合度指標。",
+          "2013 到 2015 年間魚類密度大約減半，幼魚主要待在藻類為主的區域，而許多重要的育幼棲地並不在現有的禁漁區內。研究建議擴大保護區，並依不同生活史階段劃設範圍。第一作者是溫國彰老師，多位作者來自本系。"
+        ],
+        "skills": [
+          "水下調查",
+          "貝氏統計模型",
+          "遙測與 GIS",
+          "保育規劃"
+        ],
+        "paper": {
+          "title": "Spatially explicit conservation planning for reef fish: mapping ontogenetic habitat hotspots to guide reserve design in the southern Penghu Islands",
+          "journal": "Pacific Conservation Biology",
+          "year": 2026,
+          "doi": "10.1071/pc25076"
+        },
+        "role": "本系主導",
+        "figure": "assets/figures/hl-wen.svg",
+        "alt": "示意圖。幼魚多在藻類區、成魚多在礁區；現有禁漁區只涵蓋部分礁區，許多育幼棲地落在禁漁區外。"
+      },
+      {
+        "id": "hl-tso",
+        "group": "ecology",
+        "teacher": "i-min-tso",
+        "topic": "行為生態",
+        "headline": "把螢火蟲當誘餌的蜘蛛",
+        "summary": [
+          "多數蜘蛛抓到獵物會馬上處理，但片網蜘蛛 Psechrus clavis 會讓網上的雄螢火蟲繼續活著發光。研究團隊在野外把模擬螢火蟲光的 LED 放進蛛網，並用紅外線攝影記錄其他昆蟲的反應。",
+          "模擬的螢光明顯吸引更多昆蟲靠近，也提高蜘蛛的捕獲率。作者認為蜘蛛借用獵物的光來引誘下一個獵物，或許能省下製造醒目體色的能量。第一作者來自本系，卓逸民老師為通訊作者。"
+        ],
+        "skills": [
+          "野外實驗設計",
+          "紅外線影像記錄",
+          "行為生態學",
+          "統計分析"
+        ],
+        "paper": {
+          "title": "Prey bioluminescence-mediated visual luring in a sit and wait predator",
+          "journal": "Journal of Animal Ecology",
+          "year": 2025,
+          "doi": "10.1111/1365-2656.70102"
+        },
+        "role": "本系主導",
+        "figure": "assets/figures/hl-tso.svg",
+        "alt": "示意圖。蛛網上放置模擬螢火蟲光的 LED，吸引的昆蟲數量與被捕獲數量都比不發光的對照組多。"
+      },
+      {
+        "id": "hl-liu",
+        "group": "ecology",
+        "teacher": "shao-lun-liu",
+        "topic": "分子生態與藻礁",
+        "headline": "從一瓶海水與沙，讀出藻礁的紅藻多樣性",
+        "summary": [
+          "團隊在台灣西北部兩種海岸棲地採集海水與沉積物，一處以殼狀珊瑚藻為主，一處以沙地為主。他們同時擴增 rbcL、rpoC1、psbA、COI-5P 四個基因標記，以 Nanopore 長讀序定序建立紅藻的環境DNA多源條碼分析流程。",
+          "rpoC1 偵測到最多分類操作單元（OTU），要涵蓋完整類群需要多個標記並用，COI-5P 則不適用。讀序大多來自草皮型與葉狀藻類，而不是殼狀珊瑚藻，可能反映不同生長型釋放 DNA 的差異。作者群全部來自本系。"
+        ],
+        "skills": [
+          "野外採樣",
+          "分子實驗",
+          "Nanopore 定序",
+          "生物資訊與程式分析"
+        ],
+        "paper": {
+          "title": "A Multilocus Nanopore eDNA Workflow for Red Algal Diversity Assessment in an Algal Reef System",
+          "journal": "Ecology and Evolution",
+          "year": 2026,
+          "doi": "10.1002/ece3.74209"
+        },
+        "role": "本系主導",
+        "figure": "assets/figures/hl-liu.svg",
+        "alt": "流程示意圖。採集海水與沉積物、萃取 DNA、擴增四個基因標記、Nanopore 定序，最後得到紅藻組成；rpoC1 偵測到的分類單元最多。"
+      }
+    ]
   }
 }

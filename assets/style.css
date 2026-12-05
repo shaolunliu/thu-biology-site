@@ -263,3 +263,30 @@ ul.plain{list-style:none;padding:0;margin:0}
 .latest-pubs .pub-list.fading{opacity:0}
 .p-group{font-weight:400;color:var(--muted);font-size:.85rem}
 @media (max-width:760px){.latest-pubs .box-head{flex-direction:column;align-items:flex-start;gap:6px}}
+
+/* 研究亮點 */
+.highlights{padding-top:40px;padding-bottom:20px}
+.highlights>h2{margin-top:0}
+.lead-dark{font-size:1.08rem;color:var(--muted);max-width:46em}
+.hl-group{margin-top:28px}
+.hl-gh{font-size:1.35rem;padding-left:12px;border-left:7px solid}
+.hl-gh-biomed{border-color:var(--biomed)}
+.hl-gh-ecology{border-color:var(--ecology)}
+.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.hl-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.hl-biomed{border-top:5px solid var(--biomed)}
+.hl-ecology{border-top:5px solid var(--ecology)}
+.hl-card figure{margin:0;background:#fbfaf6;border-bottom:1px solid var(--line)}
+.hl-card figure img{display:block;width:100%;height:auto}
+.hl-body{padding:16px 20px 20px}
+.hl-body h4{font-family:var(--serif);font-size:1.2rem;color:var(--green);margin:.3rem 0;line-height:1.45}
+.hl-body p{margin:.5rem 0;font-size:.98rem}
+.hl-tags{display:flex;gap:6px;flex-wrap:wrap;margin:0}
+.tag-role{background:#f1eee5;color:var(--ink)}
+.hl-who{font-weight:700}
+.hl-skill-h{font-weight:700;color:var(--green);margin-top:.9rem!important}
+.hl-cite{font-size:.88rem!important;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem}
+.hl-cite a{color:var(--ink)}
+@media (max-width:1080px){.hl-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.hl-grid{grid-template-columns:1fr}}
+.hl-card figcaption{font-size:.8rem;color:var(--muted);text-align:right;padding:2px 10px 4px}
