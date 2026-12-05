@@ -387,17 +387,36 @@ def pub_li(i, who=None):
     return f'<li class="pub">{w}<span class="p-title">{t}</span><span class="p-meta"><em>{e(i.get("journal", ""))}</em> {e(i.get("year", ""))}</span></li>'
 
 
-def latest_pubs_html(n=6):
-    allp = []
+def latest_pubs_html(n=6, recent_years=3):
+    """各實驗室近 recent_years 年的論文組成候選池；頁面先放每個實驗室最新一篇（給搜尋引擎與不支援 JS 時），
+    瀏覽器端再隨機混合、每次每個實驗室最多一篇，並自動輪換。"""
+    cutoff = date.today().year - recent_years
+    pool, first = [], []
     for f in PEOPLE["faculty"]:
-        for i in PUBS.get(f["slug"], []):
-            allp.append((i.get("date") or str(i.get("year")), f, i))
-    allp.sort(key=lambda x: x[0], reverse=True)
-    if not allp:
+        items = PUBS.get(f["slug"], [])
+        recent = [i for i in items if (i.get("year") or 0) >= cutoff] or items[:1]
+        for k, i in enumerate(recent[:5]):
+            rec = {"t": i["title"], "j": i.get("journal", ""), "y": i.get("year", ""), "d": i.get("doi", ""),
+                   "n": f["name"], "g": GROUPS[f["group"]]["name"], "u": href("faculty-" + f["slug"])}
+            pool.append(rec)
+            if k == 0:
+                first.append((i.get("date") or str(i.get("year")), rec))
+    if not pool:
         return ""
-    lis = "".join(pub_li(i, f'<a href="{href("faculty-" + f["slug"])}">{e(f["name"])}</a>') for _, f, i in allp[:n])
-    return f"""<section class="wrap latest-pubs"><div class="box-head"><h2>最新研究發表</h2>
-<a class="more" href="{href('research', 'by-faculty')}">各實驗室論文</a></div><ul class="pub-list">{lis}</ul></section>"""
+    first.sort(key=lambda x: x[0], reverse=True)
+
+    def li(r):
+        t = (f'<a href="https://doi.org/{e(r["d"])}" target="_blank" rel="noopener">{e(r["t"])}</a>' if r["d"] else e(r["t"]))
+        return (f'<li class="pub"><span class="p-who"><a href="{e(r["u"])}">{e(r["n"])}</a>'
+                f'<span class="p-group">｜{e(r["g"])}</span></span><span class="p-title">{t}</span>'
+                f'<span class="p-meta"><em>{e(r["j"])}</em> {e(r["y"])}</span></li>')
+    lis = "".join(li(r) for _, r in first[:n])
+    data = json.dumps(pool, ensure_ascii=False).replace("</", "<\\/")
+    return f"""<section class="wrap latest-pubs" data-show="{n}"><div class="box-head"><h2>最新研究發表</h2>
+<span class="pub-ctrl"><button type="button" class="pub-next">換一批</button><button type="button" class="pub-pause" aria-pressed="false">暫停輪播</button>
+<a class="more" href="{href('research', 'by-faculty')}">各實驗室論文</a></span></div>
+<p class="pub-note">從 {len({r["n"] for r in pool})} 個實驗室近 {recent_years} 年的論文中隨機挑選，每 12 秒自動更換。</p>
+<ul class="pub-list">{lis}</ul><script type="application/json" class="pub-pool">{data}</script></section>"""
 
 
 def page_faculty_detail(p):

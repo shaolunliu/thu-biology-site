@@ -253,3 +253,13 @@ ul.plain{list-style:none;padding:0;margin:0}
 .mem-card .avatar-init{background:#7a7a72}
 .mem-years{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-weight:400;margin-left:.3em}
 .mem-tribute{font-size:.92rem;color:var(--muted);margin:.4rem 0 0}
+
+/* 最新研究發表輪播 */
+.pub-ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pub-ctrl button{font:inherit;font-size:.88rem;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:2px 12px;cursor:pointer;color:var(--green)}
+.pub-ctrl button:hover{border-color:var(--ochre)}
+.pub-note{font-size:.88rem;color:var(--muted);margin:.5rem 0 0}
+.latest-pubs .pub-list{transition:opacity .3s}
+.latest-pubs .pub-list.fading{opacity:0}
+.p-group{font-weight:400;color:var(--muted);font-size:.85rem}
+@media (max-width:760px){.latest-pubs .box-head{flex-direction:column;align-items:flex-start;gap:6px}}

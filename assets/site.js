@@ -26,6 +26,49 @@
     }, 6000);
   });
 
+  // 最新研究發表：各實驗室隨機混合、每個實驗室一次最多一篇，自動輪換
+  document.querySelectorAll(".latest-pubs").forEach(function (box) {
+    var poolEl = box.querySelector(".pub-pool"); if (!poolEl) return;
+    var pool = JSON.parse(poolEl.textContent), n = +box.dataset.show || 6;
+    var list = box.querySelector(".pub-list"), pauseBtn = box.querySelector(".pub-pause");
+    var paused = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, hover = false, last = [];
+    if (paused && pauseBtn) { pauseBtn.setAttribute("aria-pressed", "true"); pauseBtn.textContent = "繼續輪播"; }
+    function esc(s) { var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+    function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var k = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[k]; a[k] = t; } return a; }
+    function pick() {
+      // 依實驗室分組，隨機選實驗室，再從每個實驗室隨機挑一篇；盡量避開上一輪出現過的論文
+      var byLab = {}; pool.forEach(function (p) { (byLab[p.n] = byLab[p.n] || []).push(p); });
+      var labs = shuffle(Object.keys(byLab)).slice(0, n);
+      return labs.map(function (lab) {
+        var c = byLab[lab].filter(function (p) { return last.indexOf(p.t) < 0; });
+        c = c.length ? c : byLab[lab];
+        return c[Math.floor(Math.random() * c.length)];
+      });
+    }
+    function render() {
+      var picks = pick(); last = picks.map(function (p) { return p.t; });
+      list.classList.add("fading");
+      setTimeout(function () {
+        list.innerHTML = picks.map(function (p) {
+          var t = p.d ? '<a href="https://doi.org/' + esc(p.d) + '" target="_blank" rel="noopener">' + esc(p.t) + "</a>" : esc(p.t);
+          return '<li class="pub"><span class="p-who"><a href="' + esc(p.u) + '">' + esc(p.n) + '</a><span class="p-group">｜' + esc(p.g) +
+            '</span></span><span class="p-title">' + t + '</span><span class="p-meta"><em>' + esc(p.j) + "</em> " + esc(p.y) + "</span></li>";
+        }).join("");
+        list.classList.remove("fading");
+      }, 300);
+    }
+    render();
+    box.addEventListener("mouseenter", function () { hover = true; });
+    box.addEventListener("mouseleave", function () { hover = false; });
+    box.addEventListener("focusin", function () { hover = true; });
+    box.addEventListener("focusout", function () { hover = false; });
+    box.querySelector(".pub-next").addEventListener("click", render);
+    if (pauseBtn) pauseBtn.addEventListener("click", function () {
+      paused = !paused; pauseBtn.setAttribute("aria-pressed", paused); pauseBtn.textContent = paused ? "繼續輪播" : "暫停輪播";
+    });
+    setInterval(function () { if (!paused && !hover && !document.hidden) render(); }, 12000);
+  });
+
   // 手機選單
   document.querySelectorAll(".menu-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
