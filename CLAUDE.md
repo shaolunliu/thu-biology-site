@@ -12,6 +12,7 @@
 | 系主任的話、兩組介紹、捐款說明 | `data/pages.json` → `about` |
 | 課程、招生、研究成果、實習連結 | `data/pages.json` 對應區塊的 `sections` |
 | 電話、地址、社群、首頁標語與快捷入口 | `data/site.json` |
+| 四季／節慶配色、祝賀橫幅 | `data/site.json` → `themes`（配色 `palettes`、季節 `seasons`、節慶 `festivals`；農曆節日由瀏覽器自動換算）；網址加 `?theme=newyear` 等可預覽；新增配色前先確認文字對比度 ≥ 4.5 |
 | 顏色、字級 | `assets/style.css` 最上方 `:root` |
 | 某老師的論文清單有誤收／漏收 | `data/people.json` 該老師的 `scholar.exclude_doi`／`scholar.extra`，再跑 `python3 update_publications.py` |
 | 師長過世 | 從 `retired` 移到 `memorial`（id 改為 memorial-NN），可填 `years`、`tribute` |

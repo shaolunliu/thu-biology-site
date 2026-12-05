@@ -122,5 +122,235 @@
       "image_source": "https://biology.thu.edu.tw/files/banner_pic/ec025d486c2387271f5cda3102c43150.jpg"
     }
   ],
-  "gallery_note": "首頁「系上風采」相簿：把照片放進 assets/img/gallery/ 即可自動出現，檔名會當作說明文字（例如 2026-暑期田野課程.jpg）。"
+  "gallery_note": "首頁「系上風采」相簿：把照片放進 assets/img/gallery/ 即可自動出現，檔名會當作說明文字（例如 2026-暑期田野課程.jpg）。",
+  "themes": {
+    "_說明": "網站配色依台灣四季自動切換，節慶期間改用節慶配色並顯示祝賀橫幅。calendar 為 lunar（農曆，瀏覽器自動換算）或 solar（國曆）；start／end 為 [月, 日]，可跨年。網址加 ?theme=<id> 可預覽。",
+    "palettes": {
+      "winter": {
+        "name": "冬・相思林綠",
+        "green": "#1f4d3a",
+        "green-2": "#2f6b52",
+        "green-dark": "#173b2c",
+        "ochre": "#8a6418",
+        "paper": "#f7f4ec",
+        "tint": "#eef3ef"
+      },
+      "spring": {
+        "name": "春・新芽與櫻花",
+        "green": "#2d5233",
+        "green-2": "#3f7046",
+        "green-dark": "#1f3b24",
+        "ochre": "#a8325e",
+        "paper": "#fbf6f5",
+        "tint": "#f3eef0"
+      },
+      "summer": {
+        "name": "夏・海洋與鳳凰花",
+        "green": "#0d4a63",
+        "green-2": "#18677f",
+        "green-dark": "#083447",
+        "ochre": "#b8400b",
+        "paper": "#f3f8f9",
+        "tint": "#e8f1f4"
+      },
+      "autumn": {
+        "name": "秋・楓紅與稻穗",
+        "green": "#5a3418",
+        "green-2": "#7a4a24",
+        "green-dark": "#3f2410",
+        "ochre": "#a64b14",
+        "paper": "#faf5ec",
+        "tint": "#f4ece1"
+      },
+      "newyear": {
+        "name": "新春紅",
+        "green": "#8a1c1c",
+        "green-2": "#a52a2a",
+        "green-dark": "#5e1010",
+        "ochre": "#8a6418",
+        "paper": "#fdf6ee",
+        "tint": "#f8ebe6"
+      },
+      "dragonboat": {
+        "name": "端午粽葉綠",
+        "green": "#2f5a26",
+        "green-2": "#43773a",
+        "green-dark": "#1f3d18",
+        "ochre": "#8a6418",
+        "paper": "#f7f6ec",
+        "tint": "#eef2e6"
+      },
+      "midautumn": {
+        "name": "中秋月夜藍",
+        "green": "#1e2f55",
+        "green-2": "#2e4677",
+        "green-dark": "#121e3a",
+        "ochre": "#8a6418",
+        "paper": "#f6f5f0",
+        "tint": "#eceef4"
+      },
+      "christmas": {
+        "name": "聖誕紅綠",
+        "green": "#7a1f2b",
+        "green-2": "#1f6b45",
+        "green-dark": "#4e121b",
+        "ochre": "#8a6418",
+        "paper": "#fbf6f2",
+        "tint": "#f5ebe9"
+      }
+    },
+    "seasons": [
+      {
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "palette": "spring"
+      },
+      {
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "palette": "summer"
+      },
+      {
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "palette": "autumn"
+      },
+      {
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "palette": "winter"
+      }
+    ],
+    "festivals": [
+      {
+        "id": "lantern",
+        "calendar": "lunar",
+        "start": [
+          1,
+          15
+        ],
+        "end": [
+          1,
+          15
+        ],
+        "palette": "newyear",
+        "icon": "🏮",
+        "banner": "元宵節快樂！"
+      },
+      {
+        "id": "newyear",
+        "calendar": "lunar",
+        "start": [
+          12,
+          20
+        ],
+        "end": [
+          1,
+          14
+        ],
+        "palette": "newyear",
+        "icon": "🧧",
+        "banner": "新春快樂！東海生科祝大家{zodiac}年行大運"
+      },
+      {
+        "id": "dragonboat",
+        "calendar": "lunar",
+        "start": [
+          5,
+          1
+        ],
+        "end": [
+          5,
+          5
+        ],
+        "palette": "dragonboat",
+        "icon": "🎋",
+        "banner": "端午節快樂！"
+      },
+      {
+        "id": "midautumn",
+        "calendar": "lunar",
+        "start": [
+          8,
+          8
+        ],
+        "end": [
+          8,
+          15
+        ],
+        "palette": "midautumn",
+        "icon": "🌕",
+        "banner": "中秋節快樂，月圓人團圓"
+      },
+      {
+        "id": "teachers",
+        "calendar": "solar",
+        "start": [
+          9,
+          22
+        ],
+        "end": [
+          9,
+          28
+        ],
+        "icon": "🍎",
+        "banner": "9 月 28 日教師節，謝謝每一位老師"
+      },
+      {
+        "id": "graduation",
+        "calendar": "solar",
+        "start": [
+          6,
+          1
+        ],
+        "end": [
+          6,
+          20
+        ],
+        "icon": "🎓",
+        "banner": "畢業季到了，恭喜東海生科的畢業生！"
+      },
+      {
+        "id": "christmas",
+        "calendar": "solar",
+        "start": [
+          12,
+          15
+        ],
+        "end": [
+          12,
+          25
+        ],
+        "palette": "christmas",
+        "icon": "🎄",
+        "banner": "聖誕快樂！"
+      },
+      {
+        "id": "gregnewyear",
+        "calendar": "solar",
+        "start": [
+          12,
+          30
+        ],
+        "end": [
+          1,
+          2
+        ],
+        "icon": "🎉",
+        "banner": "{year} 新年快樂！"
+      }
+    ]
+  }
 }

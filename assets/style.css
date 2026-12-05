@@ -2,8 +2,11 @@
 :root{
   --green:#1f4d3a;      /* 主色：相思林綠 */
   --green-2:#2f6b52;
-  --ochre:#b8862b;      /* 點綴：琉璃瓦土黃 */
+  --ochre:#8a6418;      /* 點綴：琉璃瓦土黃 */
   --paper:#f7f4ec;      /* 背景：米白 */
+  --green-dark:#173b2c;
+  --tint:#eef3ef;       /* 淺底色（標籤、表頭） */
+  /* 四季與節慶配色見 data/site.json 的 themes，由 assets/theme.js 依日期覆寫 */
   --card:#ffffff;
   --ink:#1d2320;
   --muted:#52605a;
@@ -46,16 +49,16 @@ ul.plain{list-style:none;padding:0;margin:0}
 .main-nav>ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
 .main-nav li{position:relative}
 .main-nav>ul>li>a{display:block;padding:10px 11px;text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem;border-radius:8px}
-.main-nav>ul>li>a:hover,.main-nav a[aria-current]{background:#eef3ef;color:var(--green)}
+.main-nav>ul>li>a:hover,.main-nav a[aria-current]{background:var(--tint);color:var(--green)}
 .main-nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--ochre)}
 .sub{display:none;position:absolute;top:100%;left:0;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.08);list-style:none;margin:0;padding:6px}
 .sub a{display:block;padding:8px 12px;text-decoration:none;color:var(--ink);border-radius:6px;font-size:.95rem}
-.sub a:hover{background:#eef3ef}
+.sub a:hover{background:var(--tint)}
 .has-sub:hover>.sub,.has-sub:focus-within>.sub{display:block}
 .menu-btn{display:none;font:inherit;background:var(--green);color:#fff;border:0;border-radius:8px;padding:8px 16px}
 
 /* 首頁 hero */
-.hero{background:linear-gradient(120deg,var(--green) 0%,#173b2c 100%);color:#f2f5ef;position:relative;overflow:hidden}
+.hero{background:linear-gradient(120deg,var(--green) 0%,var(--green-dark) 100%);color:#f2f5ef;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;
   background:radial-gradient(circle,rgba(184,134,43,.35),transparent 65%)}
 .hero-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center;padding:72px 22px;position:relative;z-index:1}
@@ -90,7 +93,7 @@ ul.plain{list-style:none;padding:0;margin:0}
 .news-title a{color:var(--ink);text-decoration:none;font-weight:500}
 .news-title a:hover{color:var(--green-2);text-decoration:underline}
 .speaker{display:inline-block;font-weight:700;color:var(--green);margin-right:.5em}
-.tag{background:#eef3ef;color:var(--green);border-radius:6px;padding:0 8px;font-size:.8rem;font-weight:700}
+.tag{background:var(--tint);color:var(--green);border-radius:6px;padding:0 8px;font-size:.8rem;font-weight:700}
 .tag-pin{background:var(--ochre);color:#fff}
 .deadline,.status{border:1px solid currentColor;border-radius:6px;padding:0 6px;font-size:.8rem}
 .deadline{color:#8a4b00}
@@ -226,6 +229,7 @@ ul.plain{list-style:none;padding:0;margin:0}
 .hero-bg .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
 .hero-bg .slide.on{opacity:1}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,59,44,.96) 0%,rgba(23,59,44,.88) 45%,rgba(23,59,44,.45) 100%)}
+@supports (background:color-mix(in srgb,red 50%,transparent)){.hero-bg::after{background:linear-gradient(90deg,color-mix(in srgb,var(--green-dark) 96%,transparent) 0%,color-mix(in srgb,var(--green-dark) 88%,transparent) 45%,color-mix(in srgb,var(--green-dark) 45%,transparent) 100%)}}
 .hero-grid{z-index:2}
 .quick{padding:0 0 14px;overflow:hidden}
 .quick .q-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:10px;background:#e9e4d6}
@@ -297,7 +301,7 @@ ul.plain{list-style:none;padding:0;margin:0}
 .credit-table caption{text-align:left;font-weight:700;color:var(--green);padding:0 0 .5rem}
 .credit-table th,.credit-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}
 .credit-table td{text-align:center;font-size:1.15rem;font-weight:700;width:90px}
-.credit-table thead th{background:#eef3ef;color:var(--green)}
+.credit-table thead th{background:var(--tint);color:var(--green)}
 .credit-table th small{display:block;font-weight:400;color:var(--muted);font-size:.85rem;line-height:1.5;margin-top:2px}
 .credit-table tfoot th,.credit-table tfoot td{background:#f1eee5}
 .cm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
@@ -336,3 +340,10 @@ ul.plain{list-style:none;padding:0;margin:0}
 .hl-grid{transition:opacity .3s}
 .hl-grid.fading{opacity:0}
 .hl-ctrl{margin:.6rem 0 0}
+
+/* 節慶橫幅 */
+.festive-bar{background:var(--tint);border-bottom:3px solid var(--ochre);color:var(--ink);font-weight:700;font-size:1rem}
+.festive-bar .wrap{display:flex;align-items:center;justify-content:center;gap:.6rem;padding-top:8px;padding-bottom:8px;text-align:center}
+.festive-bar .fb-icon{font-size:1.4rem;line-height:1}
+.festive-bar button{font:inherit;font-size:.85rem;font-weight:400;background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 10px;cursor:pointer;color:var(--muted);margin-left:.4rem}
+.theme-note{font-size:.85rem;opacity:.85}

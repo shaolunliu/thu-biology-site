@@ -1,0 +1,54 @@
+/* 依台灣日期套用四季／節慶配色；設定在 data/site.json 的 themes。網址加 ?theme=<id> 可預覽。 */
+(function () {
+  var T = window.SITE_THEMES; if (!T) return;
+  var now = new Date(), q = "";
+  try { q = new URLSearchParams(location.search).get("theme") || ""; } catch (e) {}
+  function parts(cal) {
+    var opt = { timeZone: "Asia/Taipei", month: "numeric", day: "numeric", year: "numeric" };
+    var fmt = new Intl.DateTimeFormat(cal === "lunar" ? "en-u-ca-chinese" : "en-US", opt), o = {};
+    fmt.formatToParts(now).forEach(function (p) { o[p.type] = p.value; });
+    return { m: parseInt(o.month, 10), d: parseInt(o.day, 10), y: parseInt(o.relatedYear || o.year, 10), leap: /bis|閏/.test(o.month || "") };
+  }
+  function inRange(p, s, e) {
+    var v = p.m * 100 + p.d, a = s[0] * 100 + s[1], b = e[0] * 100 + e[1];
+    return a <= b ? (v >= a && v <= b) : (v >= a || v <= b);
+  }
+  var solar = parts("solar"), lunar = null;
+  try { lunar = parts("lunar"); if (isNaN(lunar.m) || lunar.leap) lunar = null; } catch (e) {}
+  var season = null;
+  (T.seasons || []).forEach(function (s) { if (s.months.indexOf(solar.m) >= 0) season = s; });
+  var fest = null;
+  (T.festivals || []).forEach(function (f) {
+    if (fest) return;
+    if (q ? f.id === q : (f.calendar === "lunar" ? (lunar && inRange(lunar, f.start, f.end)) : inRange(solar, f.start, f.end))) fest = f;
+  });
+  var pid = (fest && fest.palette) || (q && T.palettes[q] ? q : null) || (season && season.palette);
+  var pal = T.palettes[pid];
+  if (pal) {
+    var r = document.documentElement.style;
+    Object.keys(pal).forEach(function (k) { if (k !== "name") r.setProperty("--" + k, pal[k]); });
+    document.documentElement.setAttribute("data-theme", pid);
+  }
+  var ZOD = "鼠牛虎兔龍蛇馬羊猴雞狗豬";
+  document.addEventListener("DOMContentLoaded", function () {
+    var note = document.querySelector(".theme-note");
+    if (note && pal) note.textContent = "　目前配色：" + pal.name;
+    if (!fest || !fest.banner) return;
+    var key = "fb-" + fest.id + "-" + solar.y, closed = false;
+    try { closed = sessionStorage.getItem(key) === "1"; } catch (e) {}
+    if (closed && !q) return;
+    var ly = lunar ? (lunar.m === 12 ? lunar.y + 1 : lunar.y) : solar.y;
+    var gy = solar.m === 12 ? solar.y + 1 : solar.y;
+    var text = fest.banner.replace("{zodiac}", ZOD.charAt(((ly - 4) % 12 + 12) % 12)).replace("{year}", gy);
+    var bar = document.createElement("div");
+    bar.className = "festive-bar"; bar.setAttribute("role", "note");
+    bar.innerHTML = '<div class="wrap"><span class="fb-icon" aria-hidden="true"></span><span class="fb-text"></span><button type="button">關閉</button></div>';
+    bar.querySelector(".fb-icon").textContent = fest.icon || "";
+    bar.querySelector(".fb-text").textContent = text;
+    bar.querySelector("button").addEventListener("click", function () {
+      bar.remove(); try { sessionStorage.setItem(key, "1"); } catch (e) {}
+    });
+    var hdr = document.querySelector(".site-header") || document.body.firstChild;
+    hdr.parentNode.insertBefore(bar, hdr);
+  });
+})();

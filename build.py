@@ -162,7 +162,7 @@ def footer():
     <li><a href="{href('academics')}">課程與修業</a></li>
     <li><a href="{href('about', 'giving')}">基金捐款</a></li>
     <li><a href="{href('contact')}">聯絡我們</a></li></ul></div>
-</div><div class="wrap copyright">© {date.today().year} {e(SITE['name'])}</div></footer>"""
+</div><div class="wrap copyright">© {date.today().year} {e(SITE["name"])}<span class="theme-note"></span></div></footer>"""
 
 
 def page_head(title, inner):
@@ -784,6 +784,15 @@ def description_for(pid):
     return SITE["seo"]["descriptions"]["index"]
 
 
+def theme_script():
+    T = SITE.get("themes")
+    if not T:
+        return ""
+    data = json.dumps({k: v for k, v in T.items() if not k.startswith("_")}, ensure_ascii=False, separators=(",", ":"))
+    js = (ROOT / "assets/theme.js").read_text(encoding="utf-8")
+    return f"<script>window.SITE_THEMES={data};{js}</script>"
+
+
 def head(title, css, pid="index", preview=False):
     t = SITE["seo"]["home_title"] if pid == "index" else f"{title}｜{SITE['name']}"
     desc = description_for(pid)
@@ -802,7 +811,7 @@ def head(title, css, pid="index", preview=False):
 <meta name="description" content="{e(desc)}">{'<meta name="robots" content="noindex, nofollow">' if STAGING else ''}{seo}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-{css}</head>"""
+{css}{theme_script()}</head>"""
 
 
 # 舊站網址 → 新頁面（給 404.html 與 .htaccess 用）
