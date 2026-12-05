@@ -30,7 +30,7 @@ jobs:
           python3 fetch_photos.py
           git config user.name "thu-biology-bot"
           git config user.email "biology@thu.edu.tw"
-          git add data/publications.json publications_report.md assets/img
+          git add data/publications.json publications_report.md assets/img assets/files
           if ! git diff --cached --quiet; then git commit -m "Weekly publication update" && git push; fi
       - run: python3 fetch_photos.py
       - name: Build site

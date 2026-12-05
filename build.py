@@ -33,6 +33,7 @@ PEOPLE = load("people")
 NEWS = load("news")
 PAGES = load("pages")
 PUBS = load("publications")["by_teacher"]
+COURSES = load("courses") if (DATA / "courses.json").exists() else None
 GROUPS = {g["id"]: g for g in PEOPLE["groups"]}
 CATS = {c["id"]: c for c in NEWS["categories"]}
 
@@ -266,6 +267,48 @@ def highlights_html(home=True):
 <p class="note">示意圖為依論文摘要繪製的概念圖，詳細內容請見原文。</p></section>"""
 
 
+def file_href(f):
+    for ext in (f.get("ext", ""), ".pdf", ".doc", ".docx"):
+        if ext and (ROOT / "assets/files" / (f["id"] + ext)).exists():
+            return f"assets/files/{f['id']}{ext}"
+    return f.get("file_source", "")
+
+
+def course_map_html():
+    C = COURSES
+    if not C:
+        return ""
+    cols = {c["id"]: c["name"] for c in C["columns"]}
+    rows = "".join(f'<tr><th scope="row">{e(r["name"])}{f"<small>{e(r[chr(110)+chr(111)+chr(116)+chr(101)])}</small>" if r.get("note") else ""}</th>'
+                   f'<td>{r["biomed"]}</td><td>{r["ecology"]}</td></tr>' for r in C["credits"]["rows"])
+    tb = sum(r["biomed"] for r in C["credits"]["rows"]); te = sum(r["ecology"] for r in C["credits"]["rows"])
+    table = f"""<div class="table-wrap"><table class="credit-table"><caption>各類必修與選修學分</caption>
+<thead><tr><th scope="col">類別</th><th scope="col">生醫組</th><th scope="col">生態組</th></tr></thead><tbody>{rows}</tbody>
+<tfoot><tr><th scope="row">合計</th><td>{tb}</td><td>{te}</td></tr></tfoot></table></div>"""
+
+    def term_card(t):
+        blocks = ""
+        for cid in ("core", "basic", "biomed", "ecology", "general"):
+            items = t.get(cid) or []
+            if not items:
+                continue
+            chips = "".join(f"<li>{e(x)}</li>" for x in items)
+            blocks += f'<div class="cm-block cm-{cid}" data-col="{cid}"><p class="cm-label"><span class="cm-mark" aria-hidden="true"></span>{e(cols[cid])}</p><ul class="cm-chips">{chips}</ul></div>'
+        return f'<article class="cm-term"><h4>{e(t["term"])}</h4>{blocks}</article>'
+    ug = "".join(term_card(t) for t in C["semesters"] if t.get("level") != "grad")
+    gr = "".join(term_card(t) for t in C["semesters"] if t.get("level") == "grad")
+    careers = "".join(f"<li>{e(x)}</li>" for x in C.get("careers", []))
+    files = "".join(f'<li><a href="{e(file_href(f))}">{e(f["label"])}</a></li>' for f in C.get("files", []))
+    return f"""<p>依學期列出兩組建議修習的課程。同一門課出現在不同學年，代表可依興趣與時程安排修習；實際開課以當學期課表為準。</p>
+{table}
+<div class="cm-filter filter" role="group" aria-label="依組別顯示"><button type="button" data-cm="all" aria-pressed="true">兩組都顯示</button><button type="button" data-cm="biomed" aria-pressed="false">只看生醫組</button><button type="button" data-cm="ecology" aria-pressed="false">只看生態組</button></div>
+<h3>大學部</h3><div class="cm-grid">{ug}</div>
+<h3>碩士班</h3><div class="cm-grid">{gr}</div>
+<h3>畢業出路</h3><ul class="plain-list">{careers}</ul>
+{f'<h3>相關辦法</h3><ul class="plain-list">{files}</ul>' if files else ''}
+<p class="note">課程資料最後核對日期 {e(C.get('source_checked', ''))}。</p>"""
+
+
 def page_index():
     quick = "".join(
         f'<li><a class="quick" href="{href(q["page"], q.get("anchor", "")) if q.get("page") else e(q["url"])}"'
@@ -377,6 +420,9 @@ def page_sections(key):
     toc = "".join(f'<li><a href="{href(key, s["id"])}">{e(s["title"])}</a></li>' for s in p["sections"]) if len(p["sections"]) > 1 else ""
     secs = ""
     for s in p["sections"]:
+        if s.get("builtin") == "coursemap":
+            secs += f'<section id="{s["id"]}"><h2>{e(s["title"])}</h2>{course_map_html()}</section>'
+            continue
         paras = "".join(f"<p>{e(x)}</p>" for x in s.get("paragraphs", []))
         links = link_list(s["links"]) if s.get("links") else ""
         secs += f'<section id="{s["id"]}"><h2>{e(s["title"])}</h2>{paras}{links}</section>'

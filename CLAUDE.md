@@ -17,6 +17,7 @@
 | 師長過世 | 從 `retired` 移到 `memorial`（id 改為 memorial-NN），可填 `years`、`tribute` |
 | 新老師到職 | `people.json` 新增一筆（含 `name_en`、`slug`、`scholar.orcid`），個人頁會自動產生 |
 | 搜尋結果摘要文字、首頁標題 | `data/site.json` 的 `seo` |
+| 課程地圖（各學期課程、學分結構、畢業出路） | `data/courses.json` |
 | 招生常見問題 | `data/pages.json` → `admissions.faq` |
 
 ## 照片總覽

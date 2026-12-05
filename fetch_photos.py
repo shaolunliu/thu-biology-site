@@ -38,6 +38,30 @@ def existing(key):
     return [p for p in IMG.glob(key + ".*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".gif")]
 
 
+def fetch_files():
+    """courses.json 的 files：下載到 assets/files/<id><ext>"""
+    p = ROOT / "data/courses.json"
+    if not p.exists():
+        return
+    d = ROOT / "assets/files"
+    d.mkdir(parents=True, exist_ok=True)
+    for f in json.loads(p.read_text(encoding="utf-8")).get("files", []):
+        out = d / (f["id"] + f.get("ext", ".pdf"))
+        if out.exists() or not f.get("file_source"):
+            continue
+        try:
+            req = urllib.request.Request(f["file_source"], headers={"User-Agent": "THU-Biology-site"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = r.read()
+            if len(data) < 1000 or data[:15].lower().startswith(b"<!doctype") or data[:6].lower() == b"<html>":
+                print(f"! {f['label']}: 下載內容不是檔案")
+                continue
+            out.write_bytes(data)
+            print(f"✓ {f['label']} → {out.relative_to(ROOT)}")
+        except Exception as ex:
+            print(f"! {f['label']}: {ex}")
+
+
 def main():
     force = "--force" in sys.argv
     IMG.mkdir(parents=True, exist_ok=True)
@@ -62,6 +86,7 @@ def main():
             fail += 1
             print(f"! {label}: {ex}")
     print(f"完成：下載 {ok} 張，失敗 {fail} 張")
+    fetch_files()
 
 
 if __name__ == "__main__":

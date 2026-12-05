@@ -69,6 +69,19 @@
     setInterval(function () { if (!paused && !hover && !document.hidden) render(); }, 12000);
   });
 
+  // 課程地圖：依組別篩選
+  document.querySelectorAll(".cm-filter").forEach(function (bar) {
+    bar.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"); if (!b) return;
+      bar.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      var f = b.dataset.cm, root = bar.parentElement;
+      root.querySelectorAll(".cm-block").forEach(function (blk) {
+        var c = blk.dataset.col;
+        blk.hidden = (f === "biomed" && c === "ecology") || (f === "ecology" && c === "biomed");
+      });
+    });
+  });
+
   // 手機選單
   document.querySelectorAll(".menu-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {

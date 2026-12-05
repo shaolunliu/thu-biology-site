@@ -51,12 +51,7 @@
       {
         "id": "map",
         "title": "課程地圖",
-        "links": [
-          {
-            "label": "課程地圖",
-            "url": "http://biology.thu.edu.tw/en/front/test/coursemap.php?ID=dGh1X2Jpb2xvZ3lfZW4mdGVzdA=="
-          }
-        ]
+        "builtin": "coursemap"
       },
       {
         "id": "undergrad",
