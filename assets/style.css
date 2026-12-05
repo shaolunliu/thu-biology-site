@@ -1,0 +1,255 @@
+/* 東海生科系網樣式 — 顏色與字級集中在 :root，改這裡即可換整站風格 */
+:root{
+  --green:#1f4d3a;      /* 主色：相思林綠 */
+  --green-2:#2f6b52;
+  --ochre:#b8862b;      /* 點綴：琉璃瓦土黃 */
+  --paper:#f7f4ec;      /* 背景：米白 */
+  --card:#ffffff;
+  --ink:#1d2320;
+  --muted:#52605a;
+  --line:#ddd6c6;
+  --biomed:#1f5f99;     /* 生醫組（藍）——一律搭配文字標籤，不只靠顏色 */
+  --ecology:#7a5a12;    /* 生態組（褐） */
+  --radius:14px;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --serif:"Noto Serif TC","Songti TC",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-size:18px;line-height:1.75;color:var(--ink);background:var(--paper)}
+a{color:var(--green-2);text-underline-offset:3px}
+a:hover{color:var(--ochre)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ochre);outline-offset:2px;border-radius:4px}
+img{max-width:100%}
+h1,h2,h3{font-family:var(--serif);line-height:1.35;color:var(--green)}
+h2{font-size:1.6rem;margin:2.2rem 0 1rem}
+h3{font-size:1.2rem;margin:0 0 .4rem}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-999px;top:0;background:var(--ochre);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+.ext{font-size:.8em;margin-left:.2em}
+.eyebrow{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin:0 0 .4rem}
+ul.plain{list-style:none;padding:0;margin:0}
+
+/* 頂部 */
+.utility{background:var(--green);color:#e8efe9;font-size:.85rem}
+.utility .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+.utility a{color:#e8efe9;margin-left:14px;text-decoration:none}
+.utility a:hover{color:#fff;text-decoration:underline}
+.site-header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.header-row{display:flex;align-items:center;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand strong{display:block;font-family:var(--serif);font-size:1.25rem;color:var(--green);line-height:1.2}
+.brand small{display:block;font-size:.72rem;color:var(--muted);line-height:1.3}
+.logo{width:46px;height:46px;flex:none}
+.main-nav>ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+.main-nav li{position:relative}
+.main-nav>ul>li>a{display:block;padding:10px 11px;text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem;border-radius:8px}
+.main-nav>ul>li>a:hover,.main-nav a[aria-current]{background:#eef3ef;color:var(--green)}
+.main-nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--ochre)}
+.sub{display:none;position:absolute;top:100%;left:0;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.08);list-style:none;margin:0;padding:6px}
+.sub a{display:block;padding:8px 12px;text-decoration:none;color:var(--ink);border-radius:6px;font-size:.95rem}
+.sub a:hover{background:#eef3ef}
+.has-sub:hover>.sub,.has-sub:focus-within>.sub{display:block}
+.menu-btn{display:none;font:inherit;background:var(--green);color:#fff;border:0;border-radius:8px;padding:8px 16px}
+
+/* 首頁 hero */
+.hero{background:linear-gradient(120deg,var(--green) 0%,#173b2c 100%);color:#f2f5ef;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(184,134,43,.35),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center;padding:72px 22px;position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(1.9rem,3.6vw,2.9rem);margin:.2em 0 .5em}
+.hero .eyebrow{color:#e6c98d}
+.hero-text{font-size:1.1rem;max-width:40em;color:#dfe8e1}
+.btn{display:inline-block;background:var(--ochre);color:#fff;text-decoration:none;padding:11px 22px;border-radius:999px;font-weight:700;margin:6px 10px 0 0}
+.btn:hover{background:#9c7020;color:#fff}
+.btn-ghost{background:transparent;border:2px solid #e6c98d;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.stats{display:grid;gap:14px;margin:0}
+.stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:16px 20px}
+.stats dt{font-size:.9rem;color:#cfdcd2}
+.stats dd{margin:0;font-family:var(--serif);font-size:2rem;color:#fff;line-height:1.2}
+
+.quick-grid{list-style:none;padding:0;margin:-36px 0 0;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;position:relative;z-index:2}
+.quick{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-decoration:none;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.06);transition:transform .15s}
+.quick:hover{transform:translateY(-3px);color:var(--ink);border-color:var(--ochre)}
+.quick strong{display:block;color:var(--green);font-size:1.05rem}
+.quick span{font-size:.85rem;color:var(--muted);line-height:1.5;display:block}
+
+/* 消息 */
+.news-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.news-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 24px 16px}
+.box-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--green);margin-bottom:4px}
+.box-head h2{margin:14px 0 10px;font-size:1.3rem}
+.more{font-size:.9rem;white-space:nowrap}
+.news-list{list-style:none;padding:0;margin:0}
+.news-row{padding:12px 0;border-bottom:1px dashed var(--line)}
+.news-row:last-child{border-bottom:0}
+.news-row .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.85rem;color:var(--muted)}
+.news-title a{color:var(--ink);text-decoration:none;font-weight:500}
+.news-title a:hover{color:var(--green-2);text-decoration:underline}
+.speaker{display:inline-block;font-weight:700;color:var(--green);margin-right:.5em}
+.tag{background:#eef3ef;color:var(--green);border-radius:6px;padding:0 8px;font-size:.8rem;font-weight:700}
+.tag-pin{background:var(--ochre);color:#fff}
+.deadline,.status{border:1px solid currentColor;border-radius:6px;padding:0 6px;font-size:.8rem}
+.deadline{color:#8a4b00}
+.deadline.closed,.status.past{color:#6b6b6b;text-decoration:line-through}
+.status.upcoming{color:var(--green);font-weight:700;text-decoration:none}
+
+/* 兩組 */
+.band{background:#ebe6d8;margin-top:56px;padding:10px 0 50px}
+.section-title{text-align:center}
+.div-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.div-card{background:var(--card);border-radius:var(--radius);padding:26px 28px;border-top:6px solid}
+.div-biomed{border-color:var(--biomed)}
+.div-ecology{border-color:var(--ecology)}
+.div-card .eyebrow{color:var(--muted)}
+
+.chair-teaser{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;padding-top:30px;padding-bottom:60px}
+.chair-teaser h2{margin-top:0}
+.hl-grid{display:grid;gap:14px}
+.hl{background:var(--card);border-left:5px solid var(--ochre);border-radius:10px;padding:14px 18px}
+.hl p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* 內頁 */
+.page-head{background:var(--green);color:#fff;padding:44px 0 34px}
+.page-head h1{color:#fff;margin:0;font-size:clamp(1.8rem,3vw,2.4rem)}
+.page-head .lead{color:#dfe8e1;margin:.4rem 0 0;font-size:1.1rem}
+.content{padding-bottom:60px}
+.content section{scroll-margin-top:96px}
+.narrow{max-width:820px}
+.byline{color:var(--muted);font-weight:700}
+.toc{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:24px 0 0;margin:0}
+.toc a{display:block;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;text-decoration:none}
+.link-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.link-list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;text-decoration:none;color:var(--ink);font-weight:500}
+.link-list a:hover{border-color:var(--ochre);color:var(--green)}
+.note{color:var(--muted);font-size:.95rem}
+
+/* 師資 */
+.filter{display:flex;flex-wrap:wrap;gap:8px;padding-top:24px}
+.filter button{font:inherit;font-size:.95rem;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer;color:var(--ink)}
+.filter button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.content h2 small{font-family:var(--sans);font-size:.9rem;color:var(--muted);font-weight:400;margin-left:.4em}
+.f-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.f-card{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.avatar{width:88px;height:88px;border-radius:50%;flex:none;position:relative;overflow:hidden;background:#e9e4d6;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--line)}
+.avatar-init{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:2rem;color:#fff}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.avatar-biomed{background:var(--biomed)}
+.avatar-ecology{background:var(--ecology)}
+.f-title{margin:0;color:var(--muted);font-size:.95rem}
+.f-group{font-size:.85rem}
+.tags{list-style:none;padding:0;margin:10px 0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{background:#f1eee5;border-radius:6px;padding:1px 9px;font-size:.85rem}
+.f-contact{font-size:.92rem;margin:0;word-break:break-all}
+.f-web{margin:.3rem 0 0;font-size:.92rem}
+.staff-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.staff{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin-bottom:12px}
+.staff p{margin:.2rem 0}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.kv{display:grid;grid-template-columns:5em 1fr;gap:10px 14px}
+.kv dt{font-weight:700;color:var(--green)}
+.kv dd{margin:0}
+
+/* 頁尾 */
+.site-footer{background:#14301f;color:#d6e0d8;padding:44px 0 18px;font-size:.95rem}
+.site-footer a{color:#f0d9a6}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+.foot-name{font-family:var(--serif);font-size:1.2rem;color:#fff;margin-top:0}
+.foot-h{color:#fff;font-weight:700;margin-top:0}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:26px;padding-top:14px;font-size:.85rem;color:#9fb2a5}
+
+/* 手機 */
+@media (max-width:1080px){
+  .menu-btn{display:block}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}
+  .main-nav.open{display:block}
+  .main-nav>ul{flex-direction:column;padding:8px 16px}
+  .sub{display:block;position:static;box-shadow:none;border:0;padding:0 0 6px 14px}
+  .sub a{font-size:.9rem;padding:4px 10px;color:var(--muted)}
+  .quick-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-grid,.news-grid,.div-grid,.chair-teaser,.contact-grid,.staff-grid,.foot-grid{grid-template-columns:1fr}
+  .hero-grid{padding:48px 22px 64px}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats div{padding:10px 12px}
+  .stats dd{font-size:1.3rem}
+  .quick-grid{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr}
+  .u-left{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.utility,.site-header,.site-footer,.filter{display:none}}
+@media (max-width:760px){
+  .utility{display:none}
+  .menu-btn{white-space:nowrap}
+  .brand small{display:none}
+  .brand strong{font-size:1.1rem}
+  .stats dd{font-size:1.1rem;white-space:nowrap}
+}
+
+/* 標題、論文、FAQ、個人頁 */
+.hero h1 .h1-sub{display:block;font-size:.55em;color:#e6c98d;margin-top:.35em;font-weight:600}
+.f-body h3 a{color:var(--green);text-decoration:none}
+.f-body h3 a:hover{text-decoration:underline}
+.f-en,.h1-en{font-family:var(--sans);font-size:.8rem;color:var(--muted);font-weight:400}
+.h1-en{font-size:.5em;color:#cfdcd2;margin-left:.3em}
+.f-more{margin:.5rem 0 0;font-size:.95rem;font-weight:700}
+.latest-pubs{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 24px 14px;margin-top:22px}
+.pub-list{list-style:none;padding:0;margin:0}
+.pub{padding:12px 0;border-bottom:1px dashed var(--line);display:flex;flex-direction:column;gap:2px}
+.pub:last-child{border-bottom:0}
+.p-who{font-weight:700;font-size:.9rem}
+.p-who a{color:var(--green);text-decoration:none}
+.p-title a{color:var(--ink);text-decoration:none;font-weight:500}
+.p-title a:hover{color:var(--green-2);text-decoration:underline}
+.p-meta{font-size:.88rem;color:var(--muted)}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--green)}
+.faq p{margin:.6rem 0 0}
+.crumb{margin:0 0 .4rem;font-size:.95rem}
+.crumb a{color:#e6c98d}
+.prof{display:flex;gap:24px;align-items:flex-start;padding-top:24px}
+.prof h2{margin-top:0}
+.avatar-lg{width:160px;height:160px}
+.avatar-lg .avatar-init{font-size:3.4rem}
+.by-fac li{margin:.3rem 0}
+@media (max-width:760px){.prof{flex-direction:column}}
+
+/* 照片：輪播、快捷入口、消息縮圖、兼任／榮譽／退休、相簿 */
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.hero-bg .slide.on{opacity:1}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,59,44,.96) 0%,rgba(23,59,44,.88) 45%,rgba(23,59,44,.45) 100%)}
+.hero-grid{z-index:2}
+.quick{padding:0 0 14px;overflow:hidden}
+.quick .q-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:10px;background:#e9e4d6}
+.quick strong,.quick span{padding:0 14px}
+.news-row.has-thumb{display:flex;gap:14px;align-items:flex-start}
+.n-thumb{width:120px;aspect-ratio:16/10;object-fit:cover;border-radius:8px;flex:none;background:#e9e4d6}
+.m-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.m-card{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.m-card h3{font-size:1.1rem;margin:0}
+.avatar-md{width:72px;height:72px}
+.avatar-md .avatar-init{font-size:1.6rem}
+.avatar-other{background:#5d6b64}
+.staff-p{display:flex;gap:16px;align-items:flex-start}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.gallery figure{margin:0;background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery figcaption{padding:8px 12px;font-size:.92rem;color:var(--muted)}
+@media (max-width:760px){.n-thumb{width:96px}}
+
+/* 懷念師長：素雅、不用強烈色彩 */
+.memorial{border-top:1px solid var(--line);margin-top:2.5rem}
+.mem-intro{color:var(--muted)}
+.mem-card{background:#fbfaf6}
+.mem-card .avatar img{filter:grayscale(1)}
+.mem-card .avatar-init{background:#7a7a72}
+.mem-years{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-weight:400;margin-left:.3em}
+.mem-tribute{font-size:.92rem;color:var(--muted);margin:.4rem 0 0}

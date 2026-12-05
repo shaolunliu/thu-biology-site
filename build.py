@@ -1,0 +1,630 @@
+#!/usr/bin/env python3
+"""東海大學生命科學系 系網產生器
+
+讀取 data/*.json，產生：
+  dist/            正式網站（多頁靜態 HTML，可放 GitHub Pages 或學校主機）
+  dist/preview.html 單一檔案預覽版（所有頁面合成一頁，方便手機或寄送檢視）
+
+用法：python3 build.py
+只用 Python 標準函式庫，不需安裝任何套件。
+"""
+import json
+import os
+import shutil
+from datetime import date
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data"
+DIST = ROOT / "dist"
+# 測試站：SITE_STAGING=1 時全站加 noindex，避免 Google 收錄測試網址而和正式站搶排名
+STAGING = os.environ.get("SITE_STAGING") == "1"
+# 網站所在路徑：GitHub Pages 專案網址為 /<repo名稱>/，正式網域為 /
+BASE_PATH = "/" + os.environ.get("BASE_PATH", "").strip("/") + "/" if os.environ.get("BASE_PATH", "").strip("/") else "/"
+
+
+def load(name):
+    return json.loads((DATA / f"{name}.json").read_text(encoding="utf-8"))
+
+
+SITE = load("site")
+PEOPLE = load("people")
+NEWS = load("news")
+PAGES = load("pages")
+PUBS = load("publications")["by_teacher"]
+GROUPS = {g["id"]: g for g in PEOPLE["groups"]}
+CATS = {c["id"]: c for c in NEWS["categories"]}
+
+e = lambda s: escape(str(s or ""), quote=True)
+
+# ---------------------------------------------------------------- links
+MODE = {"preview": False}
+
+
+def href(page, anchor=""):
+    """站內連結：正式版為 page.html#anchor，預覽版為 #/page/anchor"""
+    if MODE["preview"]:
+        return f"#/{page}" + (f"/{anchor}" if anchor else "")
+    file = "index.html" if page == "index" else f"{page}.html"
+    return file + (f"#{anchor}" if anchor else "")
+
+
+def ext_link(url, label, cls=""):
+    is_ext = url.startswith("http")
+    attrs = ' target="_blank" rel="noopener"' if is_ext else ""
+    c = f' class="{cls}"' if cls else ""
+    icon = '<span class="ext" aria-hidden="true">↗</span>' if is_ext else ""
+    sr = '<span class="sr">（另開新視窗）</span>' if is_ext else ""
+    return f'<a href="{e(url)}"{c}{attrs}>{e(label)}{icon}{sr}</a>'
+
+
+def item_link(item, inner=None):
+    label = inner if inner is not None else e(item["title"])
+    if item.get("body"):
+        return f'<a href="{href("news-" + item["id"])}">{label}</a>'
+    return f'<a href="{e(item.get("url", "#"))}" target="_blank" rel="noopener">{label}</a>'
+
+
+# ---------------------------------------------------------------- nav
+NAV = [
+    ("index", "首頁", []),
+    ("about", "關於本系", [("chair", "系主任的話"), ("divisions", "兩組特色"), ("giving", "基金捐款")]),
+    ("faculty", "師資陣容", [("biomed", "生物醫學組"), ("ecology", "生態暨生物多樣性組"), ("adjunct", "兼任教師"), ("honorary", "榮譽講座教授"), ("retired", "退休教師"), ("memorial", "懷念師長"), ("staff", "行政人員")]),
+    ("news", "最新消息", [(c["id"], c["name"]) for c in NEWS["categories"]]),
+    ("academics", "課程與修業", [(s["id"], s["title"]) for s in PAGES["academics"]["sections"]]),
+    ("admissions", "招生資訊", [(s["id"], s["title"]) for s in PAGES["admissions"]["sections"]]),
+    ("research", "研究成果", []),
+    ("careers", "實習與就業", []),
+    ("contact", "聯絡我們", []),
+]
+
+LOGO = """<svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+<circle cx="24" cy="24" r="23" fill="var(--green)"/>
+<path d="M24 9c-8 6-11 14-9 22 2 6 6 9 9 9s7-3 9-9c2-8-1-16-9-22z" fill="var(--paper)" opacity=".95"/>
+<path d="M24 14v24M24 22l-5-4M24 28l6-5M24 33l-4-3" stroke="var(--green)" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>"""
+
+
+def nav_html(current):
+    lis = []
+    for pid, label, subs in NAV:
+        cur = ' aria-current="page"' if pid == current else ""
+        sub = ""
+        if subs:
+            sub = '<ul class="sub">' + "".join(
+                f'<li><a href="{href(pid, a)}">{e(l)}</a></li>' for a, l in subs) + "</ul>"
+        cls = ' class="has-sub"' if subs else ""
+        lis.append(f'<li{cls}><a href="{href(pid)}"{cur}>{e(label)}</a>{sub}</li>')
+    return "".join(lis)
+
+
+def header(current):
+    social = "".join(ext_link(s["url"], s["label"]) for s in SITE["social"])
+    return f"""
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="utility"><div class="wrap">
+  <span class="u-left">{e(SITE['name_en'])}</span>
+  <span class="u-right">{social}</span>
+</div></div>
+<header class="site-header"><div class="wrap header-row">
+  <a class="brand" href="{href('index')}">{LOGO}
+    <span><strong>{e(SITE['name'])}</strong><small>{e(SITE['name_en'])}</small></span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav-{current}">選單</button>
+  <nav id="nav-{current}" class="main-nav" aria-label="主選單"><ul>{nav_html(current)}</ul></nav>
+</div></header>"""
+
+
+def footer():
+    social = "".join(f"<li>{ext_link(s['url'], s['label'])}</li>" for s in SITE["social"])
+    return f"""
+<footer class="site-footer"><div class="wrap foot-grid">
+  <div><p class="foot-name">{e(SITE['name'])}</p>
+    <p>{e(SITE['address'])}</p>
+    <p>電話 {e(SITE['phone'])}<br>傳真 {e(SITE['fax'])}<br>
+    Email <a href="mailto:{e(SITE['email'])}">{e(SITE['email'])}</a></p></div>
+  <div><p class="foot-h">社群</p><ul class="plain">{social}</ul></div>
+  <div><p class="foot-h">快速連結</p><ul class="plain">
+    <li><a href="{href('admissions')}">招生資訊</a></li>
+    <li><a href="{href('academics')}">課程與修業</a></li>
+    <li><a href="{href('about', 'giving')}">基金捐款</a></li>
+    <li>{ext_link(SITE['old_site'], '舊版系網')}</li></ul></div>
+</div><div class="wrap copyright">© {date.today().year} {e(SITE['name'])}</div></footer>"""
+
+
+def page_head(title, inner):
+    return f"""<div class="page-head"><div class="wrap"><h1>{e(title)}</h1>{f'<p class="lead">{e(inner)}</p>' if inner else ''}</div></div>"""
+
+
+# ---------------------------------------------------------------- pieces
+def fmt_date(d):
+    if not d:
+        return ""
+    y, m, dd = d.split("-")
+    return f"{y}.{m}.{dd}"
+
+
+def news_row(item, show_cat=False):
+    meta = []
+    if show_cat:
+        meta.append(f'<span class="tag">{e(CATS[item["category"]]["name"])}</span>')
+    if item.get("pinned"):
+        meta.append('<span class="tag tag-pin">置頂</span>')
+    if item.get("event_date"):
+        meta.append(f'<time class="when" datetime="{e(item["event_date"])}" data-event="{e(item["event_date"])}">{fmt_date(item["event_date"])}</time>')
+    elif item.get("date"):
+        meta.append(f'<time class="when" datetime="{e(item["date"])}">{fmt_date(item["date"])}</time>')
+    if item.get("deadline"):
+        meta.append(f'<span class="deadline" data-deadline="{e(item["deadline"])}">截止 {fmt_date(item["deadline"])}</span>')
+    speaker = f'<span class="speaker">{e(item["speaker"])}</span>' if item.get("speaker") else ""
+    src = img_src("news-" + item["id"], item.get("image_source"))
+    if src:
+        thumb = f'<img class="n-thumb" src="{e(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+        return (f'<li class="news-row has-thumb">{thumb}<div><div class="meta">{"".join(meta)}</div>'
+                f'<div class="news-title">{speaker}{item_link(item)}</div></div></li>')
+    return f'<li class="news-row"><div class="meta">{"".join(meta)}</div><div class="news-title">{speaker}{item_link(item)}</div></li>'
+
+
+def items_of(cat):
+    its = [i for i in NEWS["items"] if i["category"] == cat]
+    if cat == "seminar":
+        its.sort(key=lambda i: i.get("event_date", ""), reverse=True)
+    its.sort(key=lambda i: not i.get("pinned"))
+    return its
+
+
+def link_list(links):
+    return '<ul class="link-list">' + "".join(f"<li>{ext_link(l['url'], l['label'])}</li>" for l in links) + "</ul>"
+
+
+IMG_EXT = (".jpg", ".jpeg", ".png", ".webp", ".gif")
+
+
+def img_src(key, source=""):
+    """本機照片優先（assets/img/<key>.*），沒有就用原始網址"""
+    for ext in IMG_EXT:
+        if (ROOT / "assets/img" / (key + ext)).exists():
+            return f"assets/img/{key}{ext}"
+    return source or ""
+
+
+def photo_url(p):
+    return img_src(p.get("slug") or p["id"], p.get("photo") or p.get("photo_source"))
+
+
+def gallery_files():
+    d = ROOT / "assets/img/gallery"
+    return sorted((x for x in d.iterdir() if x.suffix.lower() in IMG_EXT), reverse=True) if d.exists() else []
+
+
+def avatar(p, cls=""):
+    """照片載入失敗時自動退回姓氏圓章"""
+    init = f'<span class="avatar-init avatar-{e(p.get("group", "other"))}" aria-hidden="true">{e(p["name"][:1])}</span>'
+    url = photo_url(p)
+    img = (f'<img src="{e(url)}" alt="{e(p["name"])}老師照片" loading="lazy" decoding="async" '
+           f'referrerpolicy="no-referrer" onerror="this.remove()">' if url else "")
+    return f'<div class="avatar {cls}">{init}{img}</div>'
+
+
+def faculty_card(p):
+    g = GROUPS[p["group"]]
+    tags = "".join(f"<li>{e(t)}</li>" for t in p.get("expertise", []))
+    site = f'<p class="f-web">{ext_link(p["website"], "實驗室網站")}</p>' if p.get("website") else ""
+    photo = avatar(p)
+    return f"""<article class="f-card">
+  {photo}
+  <div class="f-body"><h3><a href="{href('faculty-' + p['slug'])}">{e(p['name'])}</a> <span class="f-en" lang="en">{e(p['name_en'])}</span></h3>
+  <p class="f-title">{e(p['title'])}<span class="f-group">｜{e(g['name'])}</span></p>
+  <ul class="tags">{tags}</ul>
+  <p class="f-contact"><a href="mailto:{e(p['email'])}">{e(p['email'])}</a><br>分機 {e(p['ext'])}</p>{site}
+  <p class="f-more"><a href="{href('faculty-' + p['slug'])}">研究與近期論文{f"（{len(PUBS.get(p['slug'], []))} 篇）" if PUBS.get(p['slug']) else ""}</a></p></div>
+</article>"""
+
+
+# ---------------------------------------------------------------- pages
+def hero_slides():
+    sl = [x for x in SITE.get("hero_slides", []) if img_src(x["id"], x.get("image_source"))]
+    if not sl:
+        return ""
+    imgs = "".join(f'<img class="slide{" on" if i == 0 else ""}" src="{e(img_src(x["id"], x.get("image_source")))}" alt="{e(x["caption"])}" '
+                   f'referrerpolicy="no-referrer" onerror="this.remove()">' for i, x in enumerate(sl))
+    return f'<div class="hero-bg" aria-hidden="false">{imgs}</div>'
+
+
+def gallery_html():
+    files = gallery_files()
+    if not files:
+        return ""
+    figs = "".join(f'<figure><img src="assets/img/gallery/{e(f.name)}" alt="{e(f.stem)}" loading="lazy"><figcaption>{e(f.stem)}</figcaption></figure>'
+                   for f in files[:12])
+    return f'<section class="wrap gallery-sec"><h2 class="section-title">系上風采</h2><div class="gallery">{figs}</div></section>'
+
+
+def page_index():
+    quick = "".join(
+        f'<li><a class="quick" href="{href(q["page"], q.get("anchor", "")) if q.get("page") else e(q["url"])}"'
+        f'{"" if q.get("page") else " target=_blank rel=noopener"}>'
+        + (f'<img class="q-img" src="{e(img_src(q["id"], q.get("image_source")))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if q.get("image_source") or img_src(q.get("id", "")) else "")
+        + f'<strong>{e(q["label"])}</strong><span>{e(q["desc"])}</span></a></li>'
+        for q in SITE["quick_links"])
+    hl = "".join(
+        f'<article class="hl"><h3>{ext_link(h["url"], h["title"])}</h3><p>{e(h["text"])}</p></article>'
+        for h in SITE["highlights"])
+
+    def box(cat, n):
+        rows = "".join(news_row(i) for i in items_of(cat)[:n])
+        return f"""<section class="news-box"><div class="box-head"><h2>{e(CATS[cat]['name'])}</h2>
+<a class="more" href="{href('news', cat)}">更多{e(CATS[cat]['name'])}</a></div><ul class="news-list">{rows}</ul></section>"""
+
+    chair = PAGES["about"]["chair"]
+    divs = "".join(
+        f'<article class="div-card div-{d["group"]}"><p class="eyebrow">{e(GROUPS[d["group"]]["name_en"])}</p><h3>{e(d["name"])}</h3><p>{e(d["text"])}</p>'
+        f'<a href="{href("faculty", d["group"])}">認識{e(d["name"])}老師</a></article>'
+        for d in PAGES["about"]["divisions"])
+    n_fac = len(PEOPLE["faculty"])
+    return f"""
+<section class="hero">{hero_slides()}<div class="wrap hero-grid">
+  <div><p class="eyebrow">Department of Life Science · Tunghai University</p>
+  <h1>{e(SITE['hero_title'])}<span class="h1-sub">{e(SITE['tagline'])}</span></h1><p class="hero-text">{e(SITE['hero_intro'])}</p>
+  <p class="hero-cta"><a class="btn" href="{href('admissions')}">招生資訊</a>
+  <a class="btn btn-ghost" href="{e(SITE['quick_links'][1]['url'])}" target="_blank" rel="noopener">線上參觀系館</a></p></div>
+  <dl class="stats"><div><dt>專任教師</dt><dd>{n_fac}</dd></div><div><dt>專業分組</dt><dd>2</dd></div><div><dt>學制</dt><dd>學・碩・博</dd></div></dl>
+</div></section>
+<section class="wrap"><h2 class="sr">快速入口</h2><ul class="quick-grid">{quick}</ul></section>
+<section class="wrap news-grid">{box('announce', 6)}{box('course', 5)}{box('seminar', 5)}{box('feature', 3)}</section>
+{latest_pubs_html()}
+{gallery_html()}
+<section class="band"><div class="wrap">
+  <h2 class="section-title">兩組專業，一個生命科學</h2><div class="div-grid">{divs}</div></div></section>
+<section class="wrap chair-teaser">
+  <div><p class="eyebrow">系主任的話</p><h2>{e(chair['name'])} {e(chair['title'])}</h2>
+  <p>{e(chair['paragraphs'][0])}</p><a href="{href('about', 'chair')}">閱讀全文</a></div>
+  <div class="hl-grid">{hl}</div>
+</section>"""
+
+
+def page_about():
+    a = PAGES["about"]
+    c = a["chair"]
+    paras = "".join(f"<p>{e(p)}</p>" for p in c["paragraphs"])
+    divs = "".join(
+        f'<article class="div-card div-{d["group"]}"><h3>{e(d["name"])}</h3><p>{e(d["text"])}</p></article>'
+        for d in a["divisions"])
+    return page_head(a["title"], a["lead"]) + f"""
+<div class="wrap content">
+<section id="chair"><h2>系主任的話</h2><p class="byline">{e(c['name'])}｜{e(c['title'])}</p>{paras}</section>
+<section id="divisions"><h2>兩組特色</h2><div class="div-grid">{divs}</div></section>
+<section id="giving"><h2>基金捐款</h2><p>{e(a['giving']['text'])}</p>{link_list(a['giving']['links'])}</section>
+</div>"""
+
+
+def page_faculty():
+    secs = []
+    for g in PEOPLE["groups"]:
+        cards = "".join(faculty_card(p) for p in PEOPLE["faculty"] if p["group"] == g["id"])
+        secs.append(f'<section id="{g["id"]}"><h2>{e(g["name"])} <small>{e(g["name_en"])}</small></h2><div class="f-grid">{cards}</div></section>')
+    staff = "".join(
+        f'<article class="staff staff-p">{avatar(s)}<div><h3>{e(s["name"])}</h3><p class="f-title">{e(s["title"])}</p><p>{e(s["duties"])}</p></div></article>'
+        for s in PEOPLE["staff"])
+
+    def mini(lst):
+        return '<div class="m-grid">' + "".join(
+            f'<article class="m-card">{avatar(x, "avatar-md")}<div><h3>{e(x["name"])}</h3>'
+            f'<p class="f-title">{e("｜".join(v for v in [x.get("title"), x.get("affiliation")] if v))}</p>'
+            f'<ul class="tags">{"".join(f"<li>{e(t)}</li>" for t in x.get("expertise", []))}</ul></div></article>'
+            for x in lst) + "</div>"
+    extra_secs = (f'<section id="adjunct"><h2>兼任教師</h2>{mini(PEOPLE.get("adjunct", []))}</section>'
+                  f'<section id="honorary"><h2>榮譽講座教授</h2>{mini(PEOPLE.get("honorary", []))}</section>'
+                  f'<section id="retired"><h2>退休教師</h2>{mini(PEOPLE.get("retired", []))}</section>'
+                  + (f'<section id="memorial" class="memorial"><h2>懷念師長</h2><p class="mem-intro">{e(PEOPLE.get("memorial_intro", ""))}</p>'
+                     + '<div class="m-grid">' + "".join(
+                         f'<article class="m-card mem-card">{avatar(x, "avatar-md")}<div><h3>{e(x["name"])}'
+                         f'{f" <span class=mem-years>{e(x["years"])}</span>" if x.get("years") else ""}</h3>'
+                         f'<p class="f-title">{e(x.get("title", ""))}</p>'
+                         f'<ul class="tags">{"".join(f"<li>{e(t)}</li>" for t in x.get("expertise", []))}</ul>'
+                         f'{f"<p class=mem-tribute>{e(x["tribute"])}</p>" if x.get("tribute") else ""}</div></article>'
+                         for x in PEOPLE["memorial"]) + "</div></section>" if PEOPLE.get("memorial") else ""))
+    filt = "".join(f'<button type="button" data-filter="{g["id"]}">{e(g["name"])}</button>' for g in PEOPLE["groups"])
+    return page_head("師資陣容", "依研究領域分為生物醫學組與生態暨生物多樣性組。") + f"""
+<div class="wrap content">
+<div class="filter" role="group" aria-label="依組別篩選"><button type="button" data-filter="all" aria-pressed="true">全部</button>{filt}</div>
+{''.join(secs)}
+<section id="staff"><h2>行政人員</h2><p>系辦電話 {e(SITE['phone'])}，Email <a href="mailto:{e(SITE['email'])}">{e(SITE['email'])}</a></p><div class="staff-grid">{staff}</div></section>
+{extra_secs}
+<section id="others"><h2>其他名單</h2>{link_list(PEOPLE['other_lists'])}</section>
+</div>"""
+
+
+def page_news():
+    secs = "".join(
+        f'<section id="{c["id"]}"><h2>{e(c["name"])}</h2><ul class="news-list">{"".join(news_row(i) for i in items_of(c["id"]))}</ul></section>'
+        for c in NEWS["categories"])
+    toc = "".join(f'<li><a href="{href("news", c["id"])}">{e(c["name"])}</a></li>' for c in NEWS["categories"])
+    return page_head("最新消息", "公告、課務實習、專題演講與專題報導。") + f"""
+<div class="wrap content"><ul class="toc">{toc}</ul>{secs}
+<p class="note">更早的消息請見 {ext_link(SITE['old_site'], '舊版系網')}。</p></div>"""
+
+
+def page_sections(key):
+    p = PAGES[key]
+    toc = "".join(f'<li><a href="{href(key, s["id"])}">{e(s["title"])}</a></li>' for s in p["sections"]) if len(p["sections"]) > 1 else ""
+    secs = ""
+    for s in p["sections"]:
+        paras = "".join(f"<p>{e(x)}</p>" for x in s.get("paragraphs", []))
+        links = link_list(s["links"]) if s.get("links") else ""
+        secs += f'<section id="{s["id"]}"><h2>{e(s["title"])}</h2>{paras}{links}</section>'
+    if p.get("faq"):
+        qa = "".join(f'<details class="faq"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>' for f in p["faq"])
+        secs += f'<section id="faq"><h2>常見問題</h2>{qa}</section>'
+    return page_head(p["title"], p["lead"]) + f'<div class="wrap content">{f"<ul class=toc>{toc}</ul>" if toc else ""}{secs}</div>'
+
+
+def page_contact():
+    return page_head("聯絡我們", "") + f"""
+<div class="wrap content contact-grid">
+<section><h2>系辦公室</h2><dl class="kv">
+<dt>地址</dt><dd>{e(SITE['address'])}</dd>
+<dt>電話</dt><dd>{e(SITE['phone'])}<br><small>{e(SITE['phone_intl'])}</small></dd>
+<dt>傳真</dt><dd>{e(SITE['fax'])}</dd>
+<dt>Email</dt><dd><a href="mailto:{e(SITE['email'])}">{e(SITE['email'])}</a></dd></dl>
+<p>{ext_link(SITE['map_url'], '在 Google 地圖開啟', 'btn')}</p></section>
+<section><h2>業務窗口</h2>{''.join(f'<article class="staff"><h3>{e(s["name"])}｜{e(s["title"])}</h3><p>{e(s["duties"])}</p></article>' for s in PEOPLE['staff'])}</section>
+</div>"""
+
+
+def page_news_detail(item):
+    paras = "".join(f"<p>{e(x)}</p>" for x in item["body"])
+    links = link_list(item["links"]) if item.get("links") else ""
+    return page_head(item["title"], CATS[item["category"]]["name"]) + f"""
+<div class="wrap content narrow">{news_row(item)}{paras}{links}
+<p><a href="{href('news', item['category'])}">← 回到{e(CATS[item['category']]['name'])}</a></p></div>"""
+
+
+def pub_li(i, who=None):
+    doi = i.get("doi")
+    t = (f'<a href="https://doi.org/{e(doi)}" target="_blank" rel="noopener">{e(i["title"])}</a>' if doi else e(i["title"]))
+    w = f'<span class="p-who">{who}</span>' if who else ""
+    return f'<li class="pub">{w}<span class="p-title">{t}</span><span class="p-meta"><em>{e(i.get("journal", ""))}</em> {e(i.get("year", ""))}</span></li>'
+
+
+def latest_pubs_html(n=6):
+    allp = []
+    for f in PEOPLE["faculty"]:
+        for i in PUBS.get(f["slug"], []):
+            allp.append((i.get("date") or str(i.get("year")), f, i))
+    allp.sort(key=lambda x: x[0], reverse=True)
+    if not allp:
+        return ""
+    lis = "".join(pub_li(i, f'<a href="{href("faculty-" + f["slug"])}">{e(f["name"])}</a>') for _, f, i in allp[:n])
+    return f"""<section class="wrap latest-pubs"><div class="box-head"><h2>最新研究發表</h2>
+<a class="more" href="{href('research', 'by-faculty')}">各實驗室論文</a></div><ul class="pub-list">{lis}</ul></section>"""
+
+
+def page_faculty_detail(p):
+    g = GROUPS[p["group"]]
+    sch = p.get("scholar", {})
+    pubs = PUBS.get(p["slug"], [])
+    plist = (f'<ul class="pub-list">{"".join(pub_li(i) for i in pubs)}</ul>' if pubs
+             else '<p class="note">論文清單將於下次自動更新後顯示。</p>')
+    links = []
+    if p.get("website"):
+        links.append({"label": "實驗室網站", "url": p["website"]})
+    if sch.get("orcid"):
+        links.append({"label": "ORCID", "url": f"https://orcid.org/{sch['orcid']}"})
+    links.append({"label": "Google Scholar 搜尋", "url": "https://scholar.google.com/scholar?q=" + p["name_en"].replace(" ", "+") + "+Tunghai"})
+    tags = "".join(f"<li>{e(t)}</li>" for t in p.get("expertise", []))
+    photo = avatar(p, "avatar-lg")
+    return f"""<div class="page-head"><div class="wrap"><p class="crumb"><a href="{href('faculty')}">師資陣容</a> ／ {e(g['name'])}</p>
+<h1>{e(p['name'])} <span class="h1-en" lang="en">{e(p['name_en'])}</span></h1><p class="lead">{e(p['title'])}｜東海大學生命科學系 {e(g['name'])}</p></div></div>
+<div class="wrap content narrow">
+<section class="prof">{photo}<div><h2>研究專長</h2><ul class="tags">{tags}</ul>
+<p>Email <a href="mailto:{e(p['email'])}">{e(p['email'])}</a>　分機 {e(p['ext'])}</p></div></section>
+<section id="publications"><h2>近期論文</h2>{plist}
+<p class="note">資料來源：ORCID／OpenAlex，每週自動更新（最近更新 {e(load('publications').get('updated', ''))}）。</p></section>
+<section><h2>相關連結</h2>{link_list(links)}</section>
+<p><a href="{href('faculty', p['group'])}">← 回到{e(g['name'])}師資</a></p></div>"""
+
+
+def research_by_faculty():
+    rows = ""
+    for g in PEOPLE["groups"]:
+        lis = "".join(
+            f'<li><a href="{href("faculty-" + f["slug"])}">{e(f["name"])}</a>：{e("、".join(f["expertise"][:3]))}'
+            f'{f"（近期論文 {len(PUBS.get(f["slug"], []))} 篇）" if PUBS.get(f["slug"]) else ""}</li>'
+            for f in PEOPLE["faculty"] if f["group"] == g["id"])
+        rows += f'<h3>{e(g["name"])}</h3><ul class="by-fac">{lis}</ul>'
+    return f'<section id="by-faculty"><h2>各實驗室研究與論文</h2>{rows}</section>'
+
+
+def page_research():
+    base = page_sections("research")
+    return base[:-6] + research_by_faculty() + "</div>" if base.endswith("</div>") else base
+
+
+def all_pages():
+    pages = {
+        "index": ("首頁", page_index()),
+        "about": ("關於本系", page_about()),
+        "faculty": ("師資陣容", page_faculty()),
+        "news": ("最新消息", page_news()),
+        "academics": ("課程與修業", page_sections("academics")),
+        "admissions": ("招生資訊", page_sections("admissions")),
+        "research": ("研究成果", page_research()),
+        "careers": ("實習與就業", page_sections("careers")),
+        "contact": ("聯絡我們", page_contact()),
+    }
+    for f in PEOPLE["faculty"]:
+        pages["faculty-" + f["slug"]] = (f"{f['name']} {f['name_en']}｜{f['title']}", page_faculty_detail(f))
+    for it in NEWS["items"]:
+        if it.get("body"):
+            pages["news-" + it["id"]] = (it["title"], page_news_detail(it))
+    return pages
+
+
+# ---------------------------------------------------------------- output
+# ---------------------------------------------------------------- SEO
+def page_url(pid):
+    return SITE["site_url"].rstrip("/") + "/" + ("" if pid == "index" else f"{pid}.html")
+
+
+def ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+ORG = {
+    "@context": "https://schema.org", "@type": "CollegeOrUniversity", "@id": SITE["site_url"] + "#org",
+    "name": SITE["name"], "alternateName": [SITE["name_en"], "東海生科", "東海大學生科系", "Tunghai University Department of Life Science"],
+    "url": SITE["site_url"], "logo": SITE["site_url"] + "assets/og.png", "email": SITE["email"],
+    "telephone": "+886-4-23590121", "faxNumber": SITE["fax"],
+    "address": {"@type": "PostalAddress", "streetAddress": "臺灣大道四段 1727 號", "addressLocality": "西屯區",
+                "addressRegion": "台中市", "postalCode": "407", "addressCountry": "TW"},
+    "parentOrganization": {"@type": "CollegeOrUniversity", "name": "東海大學 Tunghai University", "url": "https://www.thu.edu.tw/"},
+    "sameAs": [s["url"] for s in SITE["social"]],
+}
+
+
+def jsonld_for(pid, title):
+    out = []
+    if pid == "index":
+        out.append(ORG)
+        out.append({"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["site_url"], "inLanguage": "zh-Hant-TW"})
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "首頁", "item": page_url("index")}]
+    if pid != "index":
+        if pid.startswith("faculty-"):
+            crumbs.append({"@type": "ListItem", "position": 2, "name": "師資陣容", "item": page_url("faculty")})
+        crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title, "item": page_url(pid)})
+        out.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
+    if pid.startswith("faculty-"):
+        f = next(x for x in PEOPLE["faculty"] if "faculty-" + x["slug"] == pid)
+        same = [u for u in [f.get("website"), ("https://orcid.org/" + f["scholar"]["orcid"]) if f.get("scholar", {}).get("orcid") else ""] if u]
+        out.append({"@context": "https://schema.org", "@type": "Person", "name": f["name"], "alternateName": f["name_en"],
+                    "jobTitle": f["title"], "email": f["email"],
+                    **({"image": (photo_url(f) if photo_url(f).startswith("http") else SITE["site_url"] + photo_url(f))} if photo_url(f) else {}), "url": page_url(pid), "knowsAbout": f["expertise"],
+                    "worksFor": {"@id": SITE["site_url"] + "#org"}, "sameAs": same,
+                    "subjectOf": [{"@type": "ScholarlyArticle", "headline": i["title"], "datePublished": i.get("date") or str(i.get("year")),
+                                   **({"sameAs": "https://doi.org/" + i["doi"]} if i.get("doi") else {})} for i in PUBS.get(f["slug"], [])]})
+    if pid == "news":
+        for i in NEWS["items"]:
+            if i["category"] == "seminar" and i.get("event_date"):
+                out.append({"@context": "https://schema.org", "@type": "Event", "name": f'{i["speaker"]}：{i["title"]}',
+                            "startDate": i["event_date"], "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                            "location": {"@type": "Place", "name": "東海大學生命科學系", "address": SITE["address"]},
+                            "organizer": {"@id": SITE["site_url"] + "#org"}, "url": i.get("url", page_url("news"))})
+    if pid == "admissions" and PAGES["admissions"].get("faq"):
+        out.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in PAGES["admissions"]["faq"]]})
+    return "".join(ld(o) for o in out)
+
+
+def description_for(pid):
+    d = SITE["seo"]["descriptions"]
+    if pid in d:
+        return d[pid]
+    if pid.startswith("faculty-"):
+        f = next(x for x in PEOPLE["faculty"] if "faculty-" + x["slug"] == pid)
+        return (f"{f['name']}（{f['name_en']}），東海大學生命科學系{f['title']}，研究專長："
+                f"{'、'.join(f['expertise'])}。實驗室介紹、聯絡方式與近期發表論文。")
+    return SITE["seo"]["descriptions"]["index"]
+
+
+def head(title, css, pid="index", preview=False):
+    t = SITE["seo"]["home_title"] if pid == "index" else f"{title}｜{SITE['name']}"
+    desc = description_for(pid)
+    seo = "" if preview else f"""
+<link rel="canonical" href="{e(page_url(pid))}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{e(SITE['name'])}">
+<meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{e(page_url(pid))}"><meta property="og:image" content="{e(SITE['site_url'])}assets/og.png">
+<meta property="og:locale" content="zh_TW"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+{jsonld_for(pid, title)}"""
+    return f"""<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(t)}</title>
+<meta name="description" content="{e(desc)}">{'<meta name="robots" content="noindex, nofollow">' if STAGING else ''}{seo}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+{css}</head>"""
+
+
+# 舊站網址 → 新頁面（給 404.html 與 .htaccess 用）
+OLD_MAP = [
+    ("999", "about.html#chair"), ("deve", "about.html#giving"), ("Regulation", "about.html#giving"), ("About3", "about.html#giving"),
+    ("news1", "news.html#announce"), ("news3", "news.html#feature"), ("news4", "news.html#seminar"), ("news5", "news.html#course"),
+    ("enrollnews", "admissions.html#undergrad"), ("Admission", "admissions.html"), ("page", "admissions.html#international"),
+    ("highschool", "admissions.html#highschool"), ("scholarship", "admissions.html#scholarship"), ("student", "admissions.html"),
+    ("course1", "academics.html#undergrad"), ("Course1", "academics.html#undergrad"), ("dualdegree", "academics.html#undergrad"),
+    ("course2", "academics.html#master"), ("course3", "academics.html#phd"), ("course4", "academics.html#programs"),
+    ("course5", "academics.html#resources"), ("practical", "careers.html"), ("Internship", "careers.html"),
+    ("intern-company", "careers.html"), ("Methods", "careers.html"), ("THU-resource", "careers.html"),
+    ("per", "research.html"), ("writingjournal", "research.html"), ("Seminarpaper", "research.html"), ("Selectedbook", "research.html"),
+    ("Patent", "research.html"), ("Honor", "research.html"), ("others", "research.html"), ("contact", "contact.html"),
+]
+
+
+def write_seo_files(page_ids):
+    base = SITE["site_url"].rstrip("/")
+    today = date.today().isoformat()
+    urls = "".join(f"<url><loc>{e(page_url(p))}</loc><lastmod>{today}</lastmod>"
+                   f"<priority>{'1.0' if p == 'index' else '0.8' if not p.startswith(('faculty-', 'news-')) else '0.6'}</priority></url>"
+                   for p in page_ids)
+    (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding="utf-8")
+    robots = ("User-agent: *\nDisallow: /\n" if STAGING
+              else f"User-agent: *\nAllow: /\nDisallow: /preview.html\nSitemap: {base}/sitemap.xml\n")
+    (DIST / "robots.txt").write_text(robots, encoding="utf-8")
+    # 404.html：靜態主機（GitHub Pages）以 JS 轉址舊網址
+    js_map = json.dumps(OLD_MAP, ensure_ascii=False)
+    (DIST / "404.html").write_text(f"""<!DOCTYPE html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><title>頁面已搬移｜{e(SITE['name'])}</title>
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="{BASE_PATH}assets/style.css"></head>
+<body><main class="wrap content"><h1>頁面已搬移</h1><p>系網已改版，正在帶您前往新頁面……</p><p><a href="{BASE_PATH}">回到首頁</a></p></main>
+<script>(function(){{var m={js_map};var q=new URLSearchParams(location.search),id=q.get("ID")||"",p=location.pathname,t="";
+if(/member/i.test(p))t="faculty.html";else if(/coursemap/i.test(p))t="academics.html#map";else if(/contact/i.test(p))t="contact.html";
+else if(id){{for(var i=0;i<m.length;i++){{if(id===m[i][0]||id.indexOf(m[i][0])===0){{t=m[i][1];break;}}}}}}
+if(t)location.replace("{BASE_PATH}"+t);}})();</script></body></html>""", encoding="utf-8")
+    # .htaccess：若放在學校 Apache 主機，提供真正的 301 轉址（對 Google 排名最好）
+    rules = "".join(f"RewriteCond %{{QUERY_STRING}} (^|&)ID={k}[^&]*(&|$) [NC]\nRewriteRule ^redirect\\.php$ /{v.split('#')[0]}? [R=301,L]\n"
+                    for k, v in OLD_MAP)
+    (DIST / ".htaccess").write_text("RewriteEngine On\n" + rules
+                                    + "RewriteRule ^(en/)?front/member/ /faculty.html? [R=301,L,NC]\n"
+                                    + "RewriteRule ^(en/)?front/test/coursemap /academics.html? [R=301,L,NC]\n"
+                                    + "ErrorDocument 404 /404.html\n", encoding="utf-8")
+
+
+def build():
+    css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
+    js = (ROOT / "assets/site.js").read_text(encoding="utf-8")
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir()
+    shutil.copytree(ROOT / "assets", DIST / "assets")
+
+    def cur_of(pid):
+        return "news" if pid.startswith("news-") else "faculty" if pid.startswith("faculty-") else pid
+
+    # 正式版：多頁
+    MODE["preview"] = False
+    pages = all_pages()
+    for pid, (title, body) in pages.items():
+        html = (head(title, '<link rel="stylesheet" href="assets/style.css">', pid)
+                + f"<body>{header(cur_of(pid))}<main id=\"main\">{body}</main>{footer()}"
+                + '<script src="assets/site.js"></script></body></html>')
+        (DIST / ("index.html" if pid == "index" else f"{pid}.html")).write_text(html, encoding="utf-8")
+    write_seo_files(pages.keys())
+
+    # 預覽版：單一檔案
+    MODE["preview"] = True
+    pages = all_pages()
+    secs = "".join(
+        f'<div class="pv-page" data-page="{pid}"{" hidden" if pid != "index" else ""}>'
+        f'{header(cur_of(pid))}<main id="main-{pid}">{body}</main></div>'
+        for pid, (title, body) in pages.items())
+    html = (head("首頁", f"<style>{css}</style>", "index", preview=True)
+            + f'<body class="preview">{secs}{footer()}<script>window.PREVIEW=true;{js}</script></body></html>')
+    (DIST / "preview.html").write_text(html, encoding="utf-8")
+    print(f"完成：{len(pages)} 頁 → {DIST}/（另有 preview.html、sitemap.xml、robots.txt、404.html、.htaccess）")
+
+
+if __name__ == "__main__":
+    build()

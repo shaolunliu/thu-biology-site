@@ -1,0 +1,44 @@
+{
+  "_說明": "由 update_publications.py 自動產生（每週一次）。請勿手動編輯；要排除或補論文請改 people.json 的 scholar.exclude_doi / scholar.extra。",
+  "updated": "2026-12-05",
+  "source_note": "初始資料取自 OpenAlex，首次自動更新後會改以各老師 ORCID 為主。",
+  "by_teacher": {
+    "shao-lun-liu": [
+      {"year": 2026, "date": "2026-08-01", "title": "A Multilocus Nanopore eDNA Workflow for Red Algal Diversity Assessment in an Algal Reef System", "journal": "Ecology and Evolution", "doi": "10.1002/ece3.74209"},
+      {"year": 2026, "date": "2026-06-01", "title": "Sedimentation-driven environmental filtering shapes community assembly of cryptic coralline algae", "journal": "Ecosphere", "doi": "10.1002/ecs2.70686"},
+      {"year": 2026, "date": "2026-02-18", "title": "Fascinating single-cell red algae: models for evolution and adaptation", "journal": "New Phytologist", "doi": "10.1111/nph.71024"},
+      {"year": 2026, "date": "2026-02-01", "title": "Effects of the Allelopathic Macroalga Galaxaura divaricata on the Foraging Behaviors of Reef Fishes Across Herbivorous and Nonherbivorous Feeding Guilds", "journal": "Ecology and Evolution", "doi": "10.1002/ece3.73106"},
+      {"year": 2025, "date": "2025-04-22", "title": "Microbial Community Shifts and Nitrogen Utilization in Peritidal Microbialites: The Role of Salinity and pH in Microbially Induced Carbonate Precipitation", "journal": "Microbial Ecology", "doi": "10.1007/s00248-025-02532-1"},
+      {"year": 2024, "date": "2024-08-27", "title": "Virescentia asiatica sp. nov. (Batrachospermales, Rhodophyta), a New Freshwater Red Alga from East Asia", "journal": "Cryptogamie Algologie", "doi": "10.5252/cryptogamie-algologie2024v45a7"}
+    ],
+    "i-min-tso": [
+      {"year": 2026, "date": "2026-05-18", "title": "Quantitative measurement of stag beetle behaviors in low light and complex background conditions using DAMM (detect any mouse model)", "journal": "Scientific Reports", "doi": "10.1038/s41598-026-51559-y"},
+      {"year": 2025, "date": "2025-12-08", "title": "A new species of the genus Rhene Thorell 1869 (Araneae: Salticidae) in Hengchun Peninsula, Taiwan", "journal": "Acta Arachnologica", "doi": "10.2476/asjaa.74.115"},
+      {"year": 2025, "date": "2025-08-27", "title": "Prey bioluminescence-mediated visual luring in a sit and wait predator", "journal": "Journal of Animal Ecology", "doi": "10.1111/1365-2656.70102"},
+      {"year": 2025, "date": "2025-07-01", "title": "Spider predatory aggressiveness exhibits diverse personality and plasticity associations and complex neurophysiological mechanisms", "journal": "Scientific Reports", "doi": "10.1038/s41598-025-01360-0"},
+      {"year": 2024, "date": "2024-05-14", "title": "Bacteria inhabiting spider webs enhance host silk extensibility", "journal": "Scientific Reports", "doi": "10.1038/s41598-024-61723-x"}
+    ],
+    "yu-chen-tsai": [
+      {"year": 2026, "date": "2026-03-26", "title": "miR-133 activates notch signalling by repressing Synaptobrevin to control ligand localisation in Drosophila", "journal": "Insect Molecular Biology", "doi": "10.1111/imb.70036"},
+      {"year": 2025, "date": "2025-07-15", "title": "Spatiotemporal dynamics of histone H3K27 demethylase during development", "journal": "Insect Biochemistry and Molecular Biology", "doi": "10.1016/j.ibmb.2025.104360"},
+      {"year": 2025, "date": "2025-06-21", "title": "Regulation of Notch signaling by miR-79 in Drosophila eye development", "journal": "Biochemical and Biophysical Research Communications", "doi": "10.1016/j.bbrc.2025.152222"},
+      {"year": 2024, "date": "2024-09-30", "title": "Expressing miR-282 mitigates Aβ42-induced neurodegeneration in Alzheimer's model in Drosophila", "journal": "Biochemical and Biophysical Research Communications", "doi": "10.1016/j.bbrc.2024.150768"}
+    ],
+    "mingli-hsieh": [
+      {"year": 2025, "date": "2025-05-01", "title": "Effects of p53 on the Regulation of Carbonic Anhydrase 8 in Human Colorectal Cancer Cells: Interaction Between p53 and Sp1", "journal": "Cell Biochemistry and Function", "doi": "10.1002/cbf.70081"},
+      {"year": 2024, "date": "2024-12-07", "title": "Erinacine A-Enriched Hericium erinaceus Mycelium Ethanol Extract Lessens Cellular Damage in Cell and Drosophila Models of Spinocerebellar Ataxia Type 3 by Improvement of Nrf2 Activation", "journal": "Antioxidants", "doi": "10.3390/antiox13121495"},
+      {"year": 2024, "date": "2024-10-29", "title": "Astragaloside IV reduces mutant Ataxin-3 levels and supports mitochondrial function in Spinocerebellar Ataxia Type 3", "journal": "Scientific Reports", "doi": "10.1038/s41598-024-77763-2"},
+      {"year": 2024, "date": "2024-04-01", "title": "Effects of down-regulated carbonic anhydrase 8 on cell survival and glucose metabolism in human colorectal cancer cell lines", "journal": "Cell Biochemistry and Function", "doi": "10.1002/cbf.4001"}
+    ],
+    "ren-shiang-chen": [
+      {"year": 2024, "date": "2024-05-08", "title": "Structural basis and synergism of ATP and Na+ activation in bacterial K+ uptake system KtrAB", "journal": "Nature Communications", "doi": "10.1038/s41467-024-48057-y"},
+      {"year": 2024, "date": "2024-04-21", "title": "Effect of extruded djulis (Chenopodium formosanum) snacks on the ameliorative potential against diabetic cardiomyopathy", "journal": "Journal of Functional Foods", "doi": "10.1016/j.jff.2024.106154"},
+      {"year": 2022, "date": "2022-07-08", "title": "A Multi-Scale Approach to Model K+ Permeation Through the KcsA Channel", "journal": "Frontiers in Molecular Biosciences", "doi": "10.3389/fmolb.2022.880660"}
+    ],
+    "yi-ching-lin": [
+      {"year": 2025, "date": "2025-01-01", "title": "Quantitative Approach for Determining Reproductive Life-History Strategies of Parasitic Plants: A Case Study in Balanophora", "journal": "Ecology and Evolution", "doi": "10.1002/ece3.70746"},
+      {"year": 2022, "date": "2022-05-12", "title": "Consistency of demographic trade-offs across 13 (sub)tropical forests", "journal": "Journal of Ecology", "doi": "10.1111/1365-2745.13901"},
+      {"year": 2021, "date": "2021-05-03", "title": "Consequences of spatial patterns for coexistence in species-rich plant communities", "journal": "Nature Ecology & Evolution", "doi": "10.1038/s41559-021-01440-0"}
+    ]
+  }
+}

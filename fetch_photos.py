@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""把資料檔中所有照片的原始網址下載到 assets/img/<編號>.<副檔名>
+
+涵蓋：專任教師（photo_source，檔名用 slug）、兼任／榮譽講座／退休教師、行政人員（檔名用 id）、
+首頁輪播 hero_slides、快捷入口 quick_links、消息 image_source（檔名 news-<id>）。
+已存在的照片不會覆蓋；要換照片時直接用新檔覆蓋 assets/img/<編號>.jpg 即可。
+加 --force 會重新下載全部。只用標準函式庫。
+"""
+import json
+import sys
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+IMG = ROOT / "assets/img"
+TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif"}
+
+
+def load(name):
+    return json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def targets():
+    people, site, news = load("people"), load("site"), load("news")
+    for f in people["faculty"]:
+        yield f["slug"], f.get("photo_source"), f["name"]
+    for key in ("adjunct", "honorary", "retired", "memorial", "staff"):
+        for x in people.get(key, []):
+            yield x["id"], x.get("photo_source"), x["name"]
+    for x in site.get("hero_slides", []) + site.get("quick_links", []):
+        if x.get("id"):
+            yield x["id"], x.get("image_source"), x.get("caption") or x.get("label")
+    for x in news["items"]:
+        yield "news-" + x["id"], x.get("image_source"), x["title"]
+
+
+def existing(key):
+    return [p for p in IMG.glob(key + ".*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".gif")]
+
+
+def main():
+    force = "--force" in sys.argv
+    IMG.mkdir(parents=True, exist_ok=True)
+    ok = fail = 0
+    for key, url, label in targets():
+        if not url or (existing(key) and not force):
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "THU-Biology-site"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                ctype, data = r.headers.get_content_type(), r.read()
+            if ctype not in TYPES or len(data) < 1500:
+                print(f"! {label}: 不是有效圖片（{ctype}, {len(data)} bytes）")
+                fail += 1
+                continue
+            for old in existing(key):
+                old.unlink()
+            (IMG / (key + TYPES[ctype])).write_bytes(data)
+            ok += 1
+            print(f"✓ {label} → assets/img/{key}{TYPES[ctype]}")
+        except Exception as ex:
+            fail += 1
+            print(f"! {label}: {ex}")
+    print(f"完成：下載 {ok} 張，失敗 {fail} 張")
+
+
+if __name__ == "__main__":
+    main()

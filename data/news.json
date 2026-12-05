@@ -1,0 +1,160 @@
+{
+  "_說明": "每一類由新到舊排列，新消息加在最上面。有 body 就會產生站內內頁；沒有 body 則連到 url（舊站原文）。deadline 填 YYYY-MM-DD，網頁會自動標示「已截止」。",
+  "categories": [
+    {
+      "id": "announce",
+      "name": "公告訊息"
+    },
+    {
+      "id": "course",
+      "name": "課務／實習"
+    },
+    {
+      "id": "seminar",
+      "name": "專題演講"
+    },
+    {
+      "id": "feature",
+      "name": "專題報導"
+    }
+  ],
+  "items": [
+    {
+      "id": "2094",
+      "category": "announce",
+      "title": "116 學年度特殊選才招生考試面試注意事項",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2094"
+    },
+    {
+      "id": "2092",
+      "category": "announce",
+      "title": "116 學年度碩士班甄試入學第 1 梯次錄取名單",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2092"
+    },
+    {
+      "id": "2096",
+      "category": "announce",
+      "title": "2026 ICDL 資訊安全能力競賽",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2096"
+    },
+    {
+      "id": "2095",
+      "category": "announce",
+      "title": "2027 台積電生物多樣性獎學金暨提案獎勵計畫",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2095"
+    },
+    {
+      "id": "2075",
+      "category": "announce",
+      "title": "恭賀本系二位傑出系友榮獲東海大學榮譽講座",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2075"
+    },
+    {
+      "id": "2049",
+      "category": "announce",
+      "title": "生命科學系（生醫組）誠徵專任教師",
+      "deadline": "2027-02-28",
+      "pinned": true,
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2049"
+    },
+    {
+      "id": "1917",
+      "category": "course",
+      "title": "115 學年度上學期 Seminar 專題討論時間表",
+      "date": "2026-11-25",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=1917"
+    },
+    {
+      "id": "2090",
+      "category": "course",
+      "title": "啟新生技 × 台美檢驗 實習招募",
+      "deadline": "2026-12-07",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2090"
+    },
+    {
+      "id": "2091",
+      "category": "course",
+      "title": "臺北捷運 116 年大專院校學生實習計畫",
+      "deadline": "2026-12-18",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2091"
+    },
+    {
+      "id": "2089",
+      "category": "course",
+      "title": "台灣高鐵 116 年全年實習方案",
+      "deadline": "2026-12-31",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2089"
+    },
+    {
+      "id": "2076",
+      "category": "course",
+      "title": "衛武營 116 年第一梯次領航就業實習計畫",
+      "deadline": "2026-11-30",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2076"
+    },
+    {
+      "id": "2085",
+      "category": "seminar",
+      "title": "Evolutionary and behavioral ecology of anurans…",
+      "speaker": "鄭元誠 博士",
+      "event_date": "2026-12-09",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2085"
+    },
+    {
+      "id": "2087",
+      "category": "seminar",
+      "title": "Plant Biodiversity",
+      "speaker": "陳綺娟 博士",
+      "event_date": "2026-12-04",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2087"
+    },
+    {
+      "id": "2084",
+      "category": "seminar",
+      "title": "Why Do Species Stop Where They Do?…",
+      "speaker": "詹仕凡 博士",
+      "event_date": "2026-12-02",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2084"
+    },
+    {
+      "id": "2083",
+      "category": "seminar",
+      "title": "Exploring dynamic ecosystems…",
+      "speaker": "曾廣瑜 博士",
+      "event_date": "2026-11-25",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2083"
+    },
+    {
+      "id": "2082",
+      "category": "seminar",
+      "title": "影像之路分享",
+      "speaker": "陳小樺 導演",
+      "event_date": "2026-10-28",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2082"
+    },
+    {
+      "id": "2033",
+      "category": "feature",
+      "title": "澎湖南方四島魚類研究成果",
+      "date": "2026-04-16",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news3&Sn=2033",
+      "image_source": "https://biology.thu.edu.tw/files/news/acc78bd460069331d151bc638597232d.jpg"
+    },
+    {
+      "id": "1604",
+      "category": "feature",
+      "title": "系友施明哲、唐堂榮膺中研院第 33 屆院士",
+      "date": "2022-07-10",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news3&Sn=1604",
+      "image_source": "https://biology.thu.edu.tw/files/news/cache.ef8fac8d5728fc71610a5955964ba319.jpg.w500_h268.jpg"
+    },
+    {
+      "id": "60th",
+      "category": "feature",
+      "title": "《生生不息》東海大學生物系／生命科學系 60 週年特輯",
+      "date": "2020-02-27",
+      "image_source": "https://biology.thu.edu.tw/files/news/066da210f0dfa442390ba8ae30eddc58.jpg",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=news3"
+    }
+  ]
+}

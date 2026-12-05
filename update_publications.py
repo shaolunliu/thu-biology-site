@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""自動更新每位老師的近期論文 → data/publications.json
+
+資料來源優先順序：
+  1. ORCID 公開 API（老師本人維護的著作清單，最準確）
+  2. OpenAlex 作者編號（可限定作者單位為東海大學）
+  3. OpenAlex 姓名＋東海大學單位搜尋（沒有任何編號時的備案）
+
+每位老師保留近 YEARS 年內最新 MAX_ITEMS 篇；排除 people.json 中 scholar.exclude_doi 的 DOI，
+並合併 scholar.extra 手動補充的論文。抓取失敗時保留舊資料，不會把清單清空。
+同時輸出 publications_report.md，列出本次新增的論文供系辦檢查。
+
+用法：python3 update_publications.py   （只用標準函式庫）
+"""
+import json
+import time
+import urllib.parse
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+PEOPLE = ROOT / "data/people.json"
+OUT = ROOT / "data/publications.json"
+REPORT = ROOT / "publications_report.md"
+
+TUNGHAI = "I169090423"          # OpenAlex 東海大學機構編號
+YEARS = 5
+MAX_ITEMS = 10
+MAILTO = "biology@thu.edu.tw"   # OpenAlex 禮貌池
+SKIP_TYPES = {"editorial", "erratum", "paratext", "dataset", "letter", "peer-review",
+              "conference-abstract", "retraction", "other", "supplementary-materials"}
+
+
+def get_json(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": f"THU-Biology-site ({MAILTO})", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def norm_doi(d):
+    d = (d or "").strip().lower()
+    for p in ("https://doi.org/", "http://doi.org/", "doi:"):
+        if d.startswith(p):
+            d = d[len(p):]
+    return d
+
+
+# ---------------------------------------------------------------- ORCID
+def from_orcid(orcid, since):
+    data = get_json(f"https://pub.orcid.org/v3.0/{orcid}/works", {"Accept": "application/json"})
+    out = []
+    for g in data.get("group", []):
+        s = g["work-summary"][0]
+        wtype = (s.get("type") or "").lower()
+        if wtype not in ("journal-article", "review", "preprint", "book", "book-chapter", ""):
+            continue
+        pd = s.get("publication-date") or {}
+        y = int((pd.get("year") or {}).get("value") or 0)
+        if y < since:
+            continue
+        m = (pd.get("month") or {}).get("value") or "01"
+        dd = (pd.get("day") or {}).get("value") or "01"
+        doi = ""
+        for eid in (s.get("external-ids") or {}).get("external-id", []):
+            if eid.get("external-id-type") == "doi":
+                doi = norm_doi(eid.get("external-id-value"))
+                break
+        title = ((s.get("title") or {}).get("title") or {}).get("value", "").strip()
+        if not title:
+            continue
+        out.append({"year": y, "date": f"{y}-{m}-{dd}", "title": title,
+                    "journal": ((s.get("journal-title") or {}) or {}).get("value", "") if s.get("journal-title") else "",
+                    "doi": doi})
+    return out
+
+
+# ---------------------------------------------------------------- OpenAlex
+def oa_query(filters):
+    q = urllib.parse.urlencode({
+        "filter": ",".join(filters), "sort": "publication_date:desc", "per_page": 50,
+        "select": "title,publication_date,publication_year,doi,primary_location,type", "mailto": MAILTO})
+    res = get_json("https://api.openalex.org/works?" + q)
+    out = []
+    for w in res.get("results", []):
+        if w.get("type") in SKIP_TYPES or not w.get("title"):
+            continue
+        src = ((w.get("primary_location") or {}).get("source") or {}).get("display_name", "")
+        out.append({"year": w.get("publication_year"), "date": w.get("publication_date", ""),
+                    "title": w["title"].strip(), "journal": src, "doi": norm_doi(w.get("doi"))})
+    return out
+
+
+def from_openalex(sch, name_en, since):
+    today = date.today().isoformat()
+    base = [f"from_publication_date:{since}-01-01", f"to_publication_date:{today}"]
+    if sch.get("openalex"):
+        f = base + ["author.id:" + "|".join(sch["openalex"])]
+    else:
+        f = base + [f"raw_author_name.search:{name_en}"]
+    if sch.get("tunghai_only", True) or not sch.get("openalex"):
+        f.append(f"authorships.institutions.lineage:{TUNGHAI}")
+    return oa_query(f)
+
+
+# ---------------------------------------------------------------- main
+def clean(items, sch):
+    excl = {norm_doi(d) for d in sch.get("exclude_doi", [])}
+    seen, out = set(), []
+    for it in items + sch.get("extra", []):
+        key = norm_doi(it.get("doi")) or it["title"].lower()
+        if key in seen or (it.get("doi") and norm_doi(it["doi"]) in excl):
+            continue
+        seen.add(key)
+        out.append(it)
+    out.sort(key=lambda i: (i.get("date") or str(i.get("year") or "")), reverse=True)
+    return out[:MAX_ITEMS]
+
+
+def main():
+    people = json.loads(PEOPLE.read_text(encoding="utf-8"))
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"by_teacher": {}}
+    since = date.today().year - YEARS
+    result, report = {}, []
+    for f in people["faculty"]:
+        sch = f.get("scholar", {})
+        slug, items, src = f["slug"], [], ""
+        try:
+            if sch.get("orcid"):
+                items, src = from_orcid(sch["orcid"], since), "ORCID"
+            if not items:
+                items, src = from_openalex(sch, f["name_en"], since), "OpenAlex"
+        except Exception as ex:  # 網路錯誤：沿用舊資料
+            print(f"! {f['name']}: {ex}；沿用舊資料")
+            result[slug] = old["by_teacher"].get(slug, [])
+            continue
+        items = clean(items, sch)
+        if not items and old["by_teacher"].get(slug):
+            items = old["by_teacher"][slug]  # 新來源查無資料時不清空
+        old_keys = {norm_doi(i.get("doi")) or i["title"].lower() for i in old["by_teacher"].get(slug, [])}
+        new = [i for i in items if (norm_doi(i.get("doi")) or i["title"].lower()) not in old_keys]
+        for i in new:
+            report.append(f"- **{f['name']}**（{src}）{i.get('year')}：{i['title']} — {i.get('journal','')} {('https://doi.org/' + i['doi']) if i.get('doi') else ''}")
+        result[slug] = items
+        print(f"✓ {f['name']}: {len(items)} 篇（{src}，新增 {len(new)}）")
+        time.sleep(0.3)
+    OUT.write_text(json.dumps({
+        "_說明": old.get("_說明", "由 update_publications.py 自動產生"),
+        "updated": date.today().isoformat(),
+        "source_note": "以各老師 ORCID 為主，無 ORCID 時使用 OpenAlex。",
+        "by_teacher": result}, ensure_ascii=False, indent=2), encoding="utf-8")
+    REPORT.write_text(f"# 論文更新報告 {date.today().isoformat()}\n\n"
+                      + ("\n".join(report) if report else "本次沒有新增論文。")
+                      + "\n\n若有誤收的論文，請把 DOI 加到 data/people.json 該老師的 scholar.exclude_doi。\n",
+                      encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

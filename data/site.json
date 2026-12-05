@@ -1,0 +1,126 @@
+{
+  "name": "東海大學 生命科學系",
+  "name_short": "東海生科",
+  "name_en": "Department of Life Science, Tunghai University",
+  "tagline": "從分子到生態系，探索生命的每一個尺度",
+  "hero_intro": "東海生科分為生物醫學組與生態暨生物多樣性組，自 115 學年度起採「招生分組、學籍不分組」，在保有兩組專業特色的同時，讓學生更有彈性地選課與跨領域學習。",
+  "address": "407-99 台中市西屯區臺灣大道四段 1727 號",
+  "phone": "04-2359-0121 轉 32400",
+  "phone_intl": "+886-4-23590121 ext. 32400",
+  "fax": "+886-4-23590296",
+  "email": "biology@thu.edu.tw",
+  "map_url": "https://www.google.com/maps/search/?api=1&query=東海大學生命科學系",
+  "social": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/thubiology"
+    },
+    {
+      "label": "Instagram（生醫組）",
+      "url": "https://www.instagram.com/tunghai_biomed/"
+    },
+    {
+      "label": "Instagram（生態組）",
+      "url": "https://www.instagram.com/thu.ecology/"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/Thubiology1955"
+    }
+  ],
+  "quick_links": [
+    {
+      "id": "ql-admission",
+      "label": "招生資訊",
+      "page": "admissions",
+      "desc": "大學部、碩博士班與國際學生",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/2112b8994d7afd1c95784b823458f6d2.jpg"
+    },
+    {
+      "id": "ql-tour",
+      "label": "線上參觀系館",
+      "url": "https://www.youtube.com/watch?v=Bw2QEaj1qu4",
+      "desc": "生科系線上導覽影片",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/7bf3675010c3b7f28b7b35a657111ec4.jpg"
+    },
+    {
+      "id": "ql-biomed",
+      "label": "生醫組申請入學",
+      "page": "admissions",
+      "anchor": "undergrad",
+      "desc": "生物醫學組招生",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/40d85309ebec684bd2908bb72e37e35a.jpg"
+    },
+    {
+      "id": "ql-ecology",
+      "label": "生態組申請入學",
+      "page": "admissions",
+      "anchor": "undergrad",
+      "desc": "生態暨生物多樣性組招生",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/28dc5490d02fb7147e34eaae386689d1.jpg"
+    },
+    {
+      "id": "ql-intl",
+      "label": "國際交流",
+      "page": "admissions",
+      "anchor": "international",
+      "desc": "雙聯學位與國際學生",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/92e75bfbe9c70a739fc80c2aa7495c36.jpg"
+    },
+    {
+      "id": "ql-student",
+      "label": "系學會",
+      "url": "https://biology.thu.edu.tw/redirect.php?ID=student",
+      "desc": "學生活動與系學會",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/41b2117d1637368c25166fa8e4040514.jpg"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "暑期田野課程",
+      "text": "走出教室，在野外學習生態調查與資料蒐集。",
+      "url": "https://biology.thu.edu.tw/en/app/news.php?Sn=1726"
+    },
+    {
+      "title": "珊瑚礁生態調查研習",
+      "text": "珊瑚礁生物多樣性與水下生態調查技術研習會。",
+      "url": "http://biology.thu.edu.tw/app/news.php?Sn=1303"
+    },
+    {
+      "title": "AI 與生醫跨域學習",
+      "text": "結合人工智慧與生物醫學的跨域學習計畫。",
+      "url": "https://www.facebook.com/THUAIbiomedicine"
+    }
+  ],
+  "old_site": "https://biology.thu.edu.tw/",
+  "site_url": "https://biology.thu.edu.tw/",
+  "seo": {
+    "keywords_note": "各頁 description 會出現在 Google 搜尋結果摘要，建議 80–120 字，自然寫入「東海大學、生命科學系、台中、生科系」等關鍵字。",
+    "home_title": "東海大學生命科學系｜台中生科系・生物醫學組與生態暨生物多樣性組",
+    "descriptions": {
+      "index": "東海大學生命科學系（台中）設有生物醫學組與生態暨生物多樣性組，提供學士、碩士、博士學位。認識東海生科的師資、課程、招生資訊與最新研究發表。",
+      "about": "東海大學生命科學系簡介、系主任的話、生物醫學組與生態暨生物多樣性組特色，以及系友捐款與基金資訊。",
+      "faculty": "東海大學生命科學系專任教師與研究領域：神經科學、發育生物學、癌症生物學、電生理、生態學、演化與生物多樣性，附各實驗室近期論文。",
+      "news": "東海大學生命科學系最新公告、課務與實習資訊、專題演講與研究專題報導。",
+      "academics": "東海大學生命科學系課程地圖、大學部與碩博士班必修科目表、學程與修業規定。",
+      "admissions": "東海大學生命科學系招生資訊：大學部繁星推薦、個人申請、特殊選才，碩博士班招生，國際學生與獎學金，以及報考生科系常見問題。",
+      "research": "東海大學生命科學系研究成果：期刊論文、專書、專利、榮譽獎項，以及各教師實驗室最新研究發表。",
+      "careers": "東海大學生命科學系實習課程與就業資訊：實習辦法、歷年實習場域與校內實習資源。",
+      "contact": "東海大學生命科學系聯絡方式：台中市西屯區臺灣大道四段 1727 號，電話 04-2359-0121 轉 32400，biology@thu.edu.tw。"
+    }
+  },
+  "hero_title": "東海大學 生命科學系",
+  "hero_slides": [
+    {
+      "id": "slide-biomed",
+      "caption": "生物醫學研究人才培育",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/2f011000d503598228075059a137cf99.jpg"
+    },
+    {
+      "id": "slide-lab",
+      "caption": "完整細胞及分子生物實驗操作訓練",
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/ec025d486c2387271f5cda3102c43150.jpg"
+    }
+  ],
+  "gallery_note": "首頁「系上風采」相簿：把照片放進 assets/img/gallery/ 即可自動出現，檔名會當作說明文字（例如 2026-暑期田野課程.jpg）。"
+}

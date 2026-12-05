@@ -1,0 +1,827 @@
+{
+  "groups": [
+    {
+      "id": "biomed",
+      "name": "生物醫學組",
+      "name_en": "Biomedical Science"
+    },
+    {
+      "id": "ecology",
+      "name": "生態暨生物多樣性組",
+      "name_en": "Ecology & Biodiversity"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "蔡玉真",
+      "name_en": "Yu-Chen Tsai",
+      "slug": "yu-chen-tsai",
+      "title": "教授兼系主任",
+      "group": "biomed",
+      "expertise": [
+        "發育生物學",
+        "遺傳學"
+      ],
+      "email": "yctsaibio@thu.edu.tw",
+      "ext": "32434（辦公室）、32435（實驗室）",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0002-4975-3076",
+        "openalex": [
+          "A5014394167"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.fda7c76ad1a5528ba53367bbb6c470e8.jpg.w500_h462.jpg"
+    },
+    {
+      "name": "謝明麗",
+      "name_en": "Mingli Hsieh",
+      "slug": "mingli-hsieh",
+      "title": "終身特聘教授",
+      "group": "biomed",
+      "expertise": [
+        "神經退化性疾病",
+        "分子醫學",
+        "轉錄調控機制"
+      ],
+      "email": "mhsieh@go.thu.edu.tw",
+      "ext": "32443（辦公室）、32444（實驗室）",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0002-8097-0466",
+        "openalex": [
+          "A5102778286"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.cc6b6ca48f78cdc0ea6058560812daa0.jpg.w500_h451.jpg"
+    },
+    {
+      "name": "范聖興",
+      "name_en": "Seng-Sheen Fan",
+      "slug": "seng-sheen-fan",
+      "title": "教授",
+      "group": "biomed",
+      "expertise": [
+        "型態發育的分子機轉",
+        "神經細胞的型態發育"
+      ],
+      "email": "sfan@thu.edu.tw",
+      "ext": "32450",
+      "website": "",
+      "scholar": {
+        "orcid": "",
+        "openalex": [
+          "A5030227566",
+          "A5110016504",
+          "A5109939064",
+          "A5049906771"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.028d23e8c030b1a60f26e238de47f948.png.w401_h500.png"
+    },
+    {
+      "name": "劉薏雯",
+      "name_en": "Yi-Wen Liu",
+      "slug": "yi-wen-liu",
+      "title": "教授",
+      "group": "biomed",
+      "expertise": [
+        "斑馬魚模式生物",
+        "腎臟發育與再生醫學",
+        "分子內分泌與神經發育",
+        "人類罕見疾病機制"
+      ],
+      "email": "dlslys@thu.edu.tw",
+      "ext": "32432（辦公室）、32433（實驗室）",
+      "website": "http://thdlsywliu.wixsite.com/yiwenliulab",
+      "scholar": {
+        "orcid": "",
+        "openalex": [
+          "A5100770939"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.0ecf9e0ea990fbee6abe9657daddc691.jpg.w303_h500.jpg"
+    },
+    {
+      "name": "趙偉廷",
+      "name_en": "Wei-Ting Chao",
+      "slug": "wei-ting-chao",
+      "title": "副教授",
+      "group": "biomed",
+      "expertise": [
+        "大腸癌及乳癌轉移機制",
+        "細胞囊泡運送與抗藥性",
+        "腫瘤藥物配對與人工智慧"
+      ],
+      "email": "wtchao@thu.edu.tw",
+      "ext": "32447（辦公室）、32448（實驗室）",
+      "website": "https://celllab.thu.edu.tw/",
+      "scholar": {
+        "orcid": "0000-0003-4122-2198",
+        "openalex": [
+          "A5101845513"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.9d7804214df5fa34d0820849f4291166.jpg.w500_h334.jpg"
+    },
+    {
+      "name": "陳仁祥",
+      "name_en": "Ren-Shiang Chen",
+      "slug": "ren-shiang-chen",
+      "title": "助理教授",
+      "group": "biomed",
+      "expertise": [
+        "神經與心臟細胞電生理學",
+        "離子通道生物物理學",
+        "單一離子通道記錄"
+      ],
+      "email": "rschen@thu.edu.tw",
+      "ext": "32436（辦公室）、32439（實驗室）",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0001-6703-9864",
+        "openalex": [
+          "A5079217172"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2377_ab501c58.jpg.w500_h500.jpg"
+    },
+    {
+      "name": "張雅嵐",
+      "name_en": "Ya-Lan Chang",
+      "slug": "ya-lan-chang",
+      "title": "助理教授",
+      "group": "biomed",
+      "expertise": [
+        "老化生物學"
+      ],
+      "email": "yalanchang@thu.edu.tw",
+      "ext": "32430",
+      "website": "",
+      "scholar": {
+        "orcid": "",
+        "openalex": [],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/8d12f37569d82f8205d1b6eb899a2217.jpg"
+    },
+    {
+      "name": "林惠真",
+      "name_en": "Hui-Chen Lin",
+      "slug": "hui-chen-lin",
+      "title": "終身特聘教授兼研發長",
+      "group": "ecology",
+      "expertise": [
+        "生理生態學",
+        "演化生理學",
+        "水域生物學",
+        "濕地生態學"
+      ],
+      "email": "hclin@thu.edu.tw",
+      "ext": "32418（辦公室）、32419（實驗室）",
+      "website": "https://resume.thu.edu.tw/portfolio/main/hclin/",
+      "scholar": {
+        "orcid": "",
+        "openalex": [
+          "A5058679821"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.8dfc4534cd1bfb26c63b72ece5ce4b40.jpeg.w334_h500.jpeg"
+    },
+    {
+      "name": "卓逸民",
+      "name_en": "I-Min Tso",
+      "slug": "i-min-tso",
+      "title": "特聘教授兼勞教長",
+      "group": "ecology",
+      "expertise": [
+        "行為生態學",
+        "蜘蛛絲仿生研究",
+        "生物多樣性"
+      ],
+      "email": "spider@thu.edu.tw",
+      "ext": "32410（辦公室）、32411（實驗室）",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0002-7296-5595",
+        "openalex": [
+          "A5000129538"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/14_1782a909.jpg"
+    },
+    {
+      "name": "林宜靜",
+      "name_en": "Yi-Ching Lin",
+      "slug": "yi-ching-lin",
+      "title": "教授",
+      "group": "ecology",
+      "expertise": [
+        "植物生態學",
+        "森林動態",
+        "群聚建構",
+        "計量生態學"
+      ],
+      "email": "yichingtree@gmail.com",
+      "ext": "32406（辦公室）、32407（實驗室）",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0003-4604-5063",
+        "openalex": [
+          "A5062490312"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.8982b0b84eb639c282e0b6859a366335.jpg.w500_h375.jpg"
+    },
+    {
+      "name": "江智民",
+      "name_en": "Jyh-Min Chiang",
+      "slug": "jyh-min-chiang",
+      "title": "教授兼生態與環境中心主任",
+      "group": "ecology",
+      "expertise": [
+        "生態系生態學",
+        "植物生理生態學",
+        "植物群聚生態學"
+      ],
+      "email": "jyhmin@thu.edu.tw",
+      "ext": "32408（辦公室）、32409（實驗室）",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0002-6293-1551",
+        "openalex": [
+          "A5044436008"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.97e3210a47e7635331447c76349b7f22.jpg.w500_h494.jpg"
+    },
+    {
+      "name": "劉少倫",
+      "name_en": "Shao-Lun Liu",
+      "slug": "shao-lun-liu",
+      "title": "教授",
+      "group": "ecology",
+      "expertise": [
+        "分子和基因體演化",
+        "分子系統分類",
+        "分子生態"
+      ],
+      "email": "shaolunliu@thu.edu.tw",
+      "ext": "32414（辦公室）、32415（實驗室）",
+      "website": "https://sites.google.com/view/algae-molecular-ecology-lab/home",
+      "scholar": {
+        "orcid": "0000-0002-4936-0459",
+        "openalex": [
+          "A5024827417",
+          "A5153656051"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.10ecab3a0a27e5d281fe840c16ba1c0f.jpg.w375_h500.jpg"
+    },
+    {
+      "name": "溫國彰",
+      "name_en": "Colin Kuo-Chang Wen",
+      "slug": "colin-kuo-chang-wen",
+      "title": "教授",
+      "group": "ecology",
+      "expertise": [
+        "珊瑚礁魚類生態",
+        "海洋保護區",
+        "海洋保育"
+      ],
+      "email": "ckcwen@thu.edu.tw",
+      "ext": "32412",
+      "website": "https://sites.google.com/go.thu.edu.tw/fishlab/home",
+      "scholar": {
+        "orcid": "0000-0002-7684-8820",
+        "openalex": [
+          "A5089869914"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.0bf83fec6052d665a34661299b1d2f83.jpg.w500_h376.jpg"
+    },
+    {
+      "name": "張仲德",
+      "name_en": "Chung-Te Chang",
+      "slug": "chung-te-chang",
+      "title": "教授",
+      "group": "ecology",
+      "expertise": [
+        "地理資訊科學",
+        "空間分析",
+        "長期生態研究",
+        "地景生態學"
+      ],
+      "email": "chungtechang@thu.edu.tw",
+      "ext": "32403",
+      "website": "https://sites.google.com/view/chungtechang",
+      "scholar": {
+        "orcid": "0000-0003-0064-1935",
+        "openalex": [
+          "A5080172410",
+          "A5163300359"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.9992024f1706b01278d3dff0b0d96a7f.jpg.w376_h500.jpg"
+    },
+    {
+      "name": "吳立偉",
+      "name_en": "Li-Wei Wu",
+      "slug": "li-wei-wu",
+      "title": "副教授",
+      "group": "ecology",
+      "expertise": [
+        "昆蟲系統分類學",
+        "蝴蝶保育遺傳學",
+        "歷史生物地理學"
+      ],
+      "email": "liweiwu@thu.edu.tw",
+      "ext": "32420",
+      "website": "",
+      "scholar": {
+        "orcid": "0000-0001-5254-0322",
+        "openalex": [
+          "A5070370841"
+        ],
+        "tunghai_only": true,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.b23a3291cd089cedd8d743b096d195f5.jpg.w376_h500.jpg"
+    },
+    {
+      "name": "徐斌彥",
+      "name_en": "Bin-Yan Hsu",
+      "slug": "bin-yan-hsu",
+      "title": "助理教授",
+      "group": "ecology",
+      "expertise": [
+        "鳥類學",
+        "演化生理學",
+        "行為生態學"
+      ],
+      "email": "binyanhsu@thu.edu.tw",
+      "ext": "32423",
+      "website": "https://binyannhsu.weebly.com/",
+      "scholar": {
+        "orcid": "0000-0002-3799-0509",
+        "openalex": [
+          "A5066691679"
+        ],
+        "tunghai_only": false,
+        "exclude_doi": [],
+        "extra": []
+      },
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/86b3c3b3cbe87f47f7c5ffd027f039b2.jpg"
+    }
+  ],
+  "staff": [
+    {
+      "name": "蕭淑文",
+      "title": "行政助理",
+      "duties": "大學部教務與招生、系所人事、經費核銷與會計、系友事務",
+      "id": "staff-01",
+      "photo_source": ""
+    },
+    {
+      "name": "江文宏",
+      "title": "行政助理",
+      "duties": "碩博士班教務與招生、勞安與環安、儀器與空間管理、學生實習、獎學金、系友捐款、網站維護",
+      "id": "staff-02",
+      "photo_source": ""
+    }
+  ],
+  "other_lists": [
+    {
+      "label": "教學助教",
+      "url": "http://biology.thu.edu.tw/en/front/member/member5/member.php?ID=dGh1X2Jpb2xvZ3lfZW4mbWVtYmVyNQ=="
+    }
+  ],
+  "_說明": "scholar 欄位供論文自動更新使用：orcid 優先；沒有 ORCID 時用 openalex 作者編號；tunghai_only=true 時只收作者單位含東海大學的論文；exclude_doi 填誤收論文的 DOI；extra 可手動補論文。 photo_source 為照片原始網址，fetch_photos.py 會下載到 assets/img/<slug>.jpg；若要換照片，直接把新照片存成 assets/img/<slug>.jpg（覆蓋即可）。 memorial 為懷念師長：years 可填生卒年（如 1930–2020），tribute 可填一段紀念文字。",
+  "adjunct": [
+    {
+      "id": "adjunct-01",
+      "name": "鄭元凱",
+      "title": "助理教授",
+      "affiliation": "耳鼻喉科主治醫師",
+      "expertise": [
+        "鼻科學",
+        "鼻竇疾病",
+        "睡眠醫學",
+        "過敏"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2367_cccdce9c.jpg"
+    },
+    {
+      "id": "adjunct-02",
+      "name": "陳怡行",
+      "title": "副教授",
+      "affiliation": "臺中榮總過敏免疫風濕科主治醫師",
+      "expertise": [
+        "臨床免疫學",
+        "過敏",
+        "醫學教育"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2384_9e706e80.jpg.w333_h500.jpg"
+    },
+    {
+      "id": "adjunct-03",
+      "name": "陳呈旭",
+      "title": "教授",
+      "affiliation": "臺中榮總腎臟科主治醫師",
+      "expertise": [
+        "腎絲球腎炎",
+        "慢性腎衰竭",
+        "糖尿病腎病變",
+        "腎臟移植"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2388_8898d79e.jpg.w389_h500.jpg"
+    },
+    {
+      "id": "adjunct-04",
+      "name": "曹銘陽",
+      "title": "助理教授",
+      "affiliation": "亮宇生物科技總經理",
+      "expertise": [
+        "實驗室認證制度",
+        "產業實驗動物應用",
+        "生物相容性",
+        "微生物學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2958_19db46b4.jpg"
+    },
+    {
+      "id": "adjunct-05",
+      "name": "林維文",
+      "title": "副教授",
+      "affiliation": "臺中榮總心臟內科主治醫師",
+      "expertise": [
+        "心臟超音波",
+        "動脈硬化分子研究"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2366_28f30a42.jpg"
+    },
+    {
+      "id": "adjunct-06",
+      "name": "陳昭倫",
+      "title": "研究員",
+      "affiliation": "中央研究院生物多樣性研究中心",
+      "expertise": [
+        "海洋生態學",
+        "珊瑚生物學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.1b537477f6ce0ea3f978d0094335ca82.jpg.w333_h500.jpg"
+    },
+    {
+      "id": "adjunct-07",
+      "name": "張鈞翔",
+      "title": "教授",
+      "affiliation": "國立自然科學博物館",
+      "expertise": [
+        "古生物學",
+        "比較解剖學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2349_b367b7a4.jpg"
+    },
+    {
+      "id": "adjunct-08",
+      "name": "黃文山",
+      "title": "教授",
+      "affiliation": "國立自然科學博物館",
+      "expertise": [
+        "生態學",
+        "行為生態學",
+        "爬蟲類生態",
+        "島嶼生物地理學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2370_165481a2.jpg.w500_h375.jpg"
+    },
+    {
+      "id": "adjunct-09",
+      "name": "徐欣伶",
+      "title": "副教授",
+      "affiliation": "國家衛生研究院分子與基因醫學研究所",
+      "expertise": [
+        "細胞與分子生物學",
+        "基因體結構",
+        "放射腫瘤生物學",
+        "訊息傳遞"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2383_e0fa2f53.jpg.w334_h500.jpg"
+    },
+    {
+      "id": "adjunct-10",
+      "name": "何鴻鋆",
+      "title": "助理教授",
+      "affiliation": "臺中榮總心臟內科主治醫師",
+      "expertise": [
+        "心血管疾病",
+        "心導管介入治療"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2350_81ee9847.jpg"
+    },
+    {
+      "id": "adjunct-11",
+      "name": "江運金",
+      "title": "副教授",
+      "affiliation": "國家衛生研究院分子與基因醫學研究所",
+      "expertise": [
+        "發育生物學",
+        "細胞訊息調控"
+      ],
+      "photo_source": ""
+    },
+    {
+      "id": "adjunct-12",
+      "name": "陳文盛",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "微生物基因體結構與演化"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2380_04f8ae31.jpg.w500_h500.jpg"
+    },
+    {
+      "id": "adjunct-13",
+      "name": "陳怡榮",
+      "title": "副教授",
+      "affiliation": "國家衛生研究院分子與基因醫學研究所",
+      "expertise": [
+        "癌症生物學",
+        "抗癌藥物開發",
+        "訊息傳遞",
+        "細胞生物學"
+      ],
+      "photo_source": ""
+    },
+    {
+      "id": "adjunct-14",
+      "name": "楊宗愈",
+      "title": "教授",
+      "affiliation": "國立自然科學博物館",
+      "expertise": [
+        "植物系統分類學",
+        "臺灣毛茛科花粉形態與細胞學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2af80569a8475d9fc1a2e3808dff1db6.jpg.w407_h500.jpg"
+    },
+    {
+      "id": "adjunct-15",
+      "name": "趙寧",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "魚類學",
+        "石首魚科系統分類",
+        "亞馬遜魚類保育",
+        "演化與生物地理"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2390_e24416d1.jpg.w334_h500.jpg"
+    }
+  ],
+  "honorary": [
+    {
+      "id": "honorary-01",
+      "name": "楊金山",
+      "title": "榮譽講座",
+      "affiliation": "",
+      "expertise": [
+        "微生物學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2959_cc790b2c.jpg"
+    },
+    {
+      "id": "honorary-02",
+      "name": "吳仲義",
+      "title": "榮譽講座",
+      "affiliation": "美國芝加哥大學生態與演化系教授",
+      "expertise": [
+        "遺傳學",
+        "演化生物學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2960_cc483e32.jpg"
+    },
+    {
+      "id": "honorary-03",
+      "name": "周昌弘",
+      "title": "榮譽講座",
+      "affiliation": "中央研究院植物暨微生物學研究所",
+      "expertise": [
+        "植物生態學",
+        "植物化學生態學",
+        "分子生態學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2963_c2c1e04f.jpg"
+    },
+    {
+      "id": "honorary-04",
+      "name": "吳春放",
+      "title": "榮譽講座",
+      "affiliation": "美國愛荷華大學生物系教授",
+      "expertise": [
+        "神經科學",
+        "神經生理學",
+        "神經遺傳學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2961_00404dc2.jpg"
+    },
+    {
+      "id": "honorary-05",
+      "name": "楊秋忠",
+      "title": "榮譽講座",
+      "affiliation": "地天泰農業生技股份有限公司董事長",
+      "expertise": [
+        "土壤微生物與生化",
+        "土壤-微生物-植物關係"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.2964_703e5f03.jpg.w449_h500.jpg"
+    },
+    {
+      "id": "honorary-06",
+      "name": "施明哲",
+      "title": "榮譽講座",
+      "affiliation": "中央研究院生物農業科學研究所（第 18 屆系友）",
+      "expertise": [
+        "植物分子生理學",
+        "基因體學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/c51c9eed0421062201f55113eb3ad188.jpg"
+    },
+    {
+      "id": "honorary-07",
+      "name": "唐堂",
+      "title": "榮譽講座",
+      "affiliation": "中央研究院生物醫學科學研究所（第 20 屆系友）",
+      "expertise": [
+        "分子細胞生物學",
+        "人類遺傳學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/8c85b1b40ed55d986fc8f353e1813c1f.jpg"
+    }
+  ],
+  "retired": [
+    {
+      "id": "retired-01",
+      "name": "黃光裕",
+      "title": "榮譽教授",
+      "affiliation": "",
+      "expertise": [
+        "病毒學",
+        "免疫學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/21d8f06660324318058716b393aadbdf.jpeg"
+    },
+    {
+      "id": "retired-02",
+      "name": "關永才",
+      "title": "終身特聘教授",
+      "affiliation": "",
+      "expertise": [
+        "兩棲爬蟲學",
+        "行為與生理生態學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.029a9a9f3e25621c943cd905f214cbc6.jpg.w500_h496.jpg"
+    },
+    {
+      "id": "retired-03",
+      "name": "汪碧涵",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "微生物生態學",
+        "真菌多樣性"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.13_abf2b1c3.jpg.w500_h375.jpg"
+    },
+    {
+      "id": "retired-04",
+      "name": "林良恭",
+      "title": "特聘教授",
+      "affiliation": "",
+      "expertise": [
+        "野生動物生態學",
+        "保育生物學",
+        "哺乳動物學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.12_8b0943fc.jpg.w500_h314.jpg"
+    },
+    {
+      "id": "retired-05",
+      "name": "胡承波",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "免疫學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/20_6346b387.jpg"
+    },
+    {
+      "id": "retired-06",
+      "name": "鄭葳",
+      "title": "榮譽教授",
+      "affiliation": "",
+      "expertise": [
+        "動脈硬化",
+        "細胞膽固醇釋出"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/18_cb6e0443.jpg"
+    }
+  ],
+  "memorial": [
+    {
+      "id": "memorial-01",
+      "name": "林善雄",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "苔蘚植物與真菌分類"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2363_395ea48d.jpg",
+      "years": "",
+      "tribute": ""
+    },
+    {
+      "id": "memorial-02",
+      "name": "蕭奕昭",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "藻類生理生態",
+        "藻類養殖",
+        "海洋微生物學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2360_0223e003.jpg",
+      "years": "",
+      "tribute": ""
+    },
+    {
+      "id": "memorial-03",
+      "name": "劉國鈞",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "植物學",
+        "植物解剖學"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/2359_858b1a47.jpg",
+      "years": "",
+      "tribute": ""
+    },
+    {
+      "id": "memorial-04",
+      "name": "林俊義",
+      "title": "教授",
+      "affiliation": "",
+      "expertise": [
+        "動物生態學",
+        "演化",
+        "野生動物經營管理"
+      ],
+      "photo_source": "https://biology.thu.edu.tw/en/files/member/cache.559031257d99d24a8caecb374ff5d4ce.jpg.w282_h500.jpg",
+      "years": "",
+      "tribute": ""
+    }
+  ],
+  "memorial_intro": "感念曾在東海生科作育英才的師長。他們的教誨與研究，至今仍在一代代系友身上延續。"
+}
