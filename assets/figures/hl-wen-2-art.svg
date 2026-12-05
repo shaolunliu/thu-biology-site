@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+<defs>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6ecf7"/><stop offset="1" stop-color="#9fcde6"/></linearGradient>
+  <g id="boat"><line x1="0" y1="-26" x2="0" y2="-2" stroke="#1d2320" stroke-width="2.5"/><rect x="-10" y="-14" width="18" height="13" rx="2" fill="#fff" stroke="#1d2320" stroke-width="2"/><path d="M-30 0 L30 0 L22 12 L-22 12 Z" fill="#1d2320"/></g>
+  <g id="fish" stroke="#1d2320" stroke-width="1.8"><path d="M0 0 L-15 -11 L-15 11 Z"/><path d="M0 0 C10 -14 36 -14 46 0 C36 14 10 14 0 0 Z"/><circle cx="36" cy="-3" r="3.2" fill="#1d2320" stroke="none"/></g>
+  <g id="line"><line x1="0" y1="0" x2="0" y2="92" stroke="#1d2320" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M0 92 q0 9 -7 7" fill="none" stroke="#1d2320" stroke-width="2"/></g>
+</defs>
+<rect width="640" height="360" fill="url(#sea)"/>
+<rect width="640" height="62" fill="#fbfaf6"/>
+<path d="M0 62 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V70 H0Z" fill="#d6ecf7"/>
+<text x="160" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#1d2320">珊瑚少的礁區</text>
+<text x="480" y="38" text-anchor="middle" font-size="26" font-weight="700" fill="#1d2320">珊瑚多的礁區</text>
+<line x1="320" y1="10" x2="320" y2="296" stroke="#fff" stroke-width="4" stroke-dasharray="10 8"/>
+<!-- boats: same fishing pressure both sides -->
+<use href="#boat" x="70" y="64"/><use href="#boat" x="165" y="62"/><use href="#boat" x="255" y="65"/>
+<use href="#boat" x="390" y="64"/><use href="#boat" x="485" y="62"/><use href="#boat" x="575" y="65"/>
+<use href="#line" x="92" y="76"/><use href="#line" x="187" y="74"/><use href="#line" x="277" y="77"/>
+<use href="#line" x="412" y="76"/><use href="#line" x="507" y="74"/><use href="#line" x="597" y="77"/>
+<!-- left: flat rubble bottom -->
+<path d="M0 270 q40 -10 80 -2 t80 0 t80 -4 t80 2 V300 H0Z" fill="#e8d9b0" stroke="#b89d5e" stroke-width="2"/>
+<g fill="#b7b2a6" stroke="#1d2320" stroke-width="1.5"><ellipse cx="60" cy="272" rx="14" ry="7"/><ellipse cx="150" cy="270" rx="10" ry="6"/><ellipse cx="250" cy="268" rx="16" ry="7"/></g>
+<g stroke="#D55E00" stroke-width="8" stroke-linecap="round" fill="none"><path d="M200 268 V248 M200 256 L190 242 M200 254 L210 240"/></g>
+<use href="#fish" x="110" y="190" fill="#F0E442"/><use href="#fish" x="215" y="225" fill="#56B4E9"/>
+<!-- right: rich coral -->
+<path d="M320 270 q40 -8 80 -2 t80 0 t80 -4 t80 2 V300 H320Z" fill="#e8d9b0" stroke="#b89d5e" stroke-width="2"/>
+<g stroke="#D55E00" stroke-width="9" stroke-linecap="round" fill="none">
+ <path d="M360 270 V222 M360 246 L340 222 M360 240 L382 214 M340 222 L332 206 M382 214 L392 198"/>
+ <path d="M520 270 V216 M520 238 L498 212 M520 232 L546 206 M498 212 L492 194 M546 206 L556 190 M520 216 L520 196"/>
+</g>
+<g fill="#E69F00" stroke="#1d2320" stroke-width="2">
+ <path d="M410 270 a38 34 0 0 1 76 0 Z"/><path d="M570 270 a30 28 0 0 1 60 0 Z"/><path d="M440 270 a18 16 0 0 1 36 0 Z" fill="#CC79A7"/>
+</g>
+<g stroke="#1d2320" stroke-width="1.5" fill="none" opacity=".5"><path d="M420 262 q28 -22 56 0 M430 252 q18 -14 36 0"/><path d="M578 262 q22 -18 44 0"/></g>
+<use href="#fish" x="350" y="140" fill="#F0E442"/><use href="#fish" x="430" y="175" fill="#56B4E9"/><use href="#fish" x="560" y="150" fill="#F0E442"/>
+<use href="#fish" x="470" y="125" fill="#CC79A7"/><use href="#fish" x="585" y="215" fill="#56B4E9"/><use href="#fish" x="395" y="205" fill="#CC79A7"/>
+<use href="#fish" x="520" y="185" fill="#F0E442"/>
+<!-- captions -->
+<rect x="14" y="306" width="292" height="44" rx="12" fill="#fff" stroke="#D55E00" stroke-width="3"/>
+<text x="160" y="336" text-anchor="middle" font-size="22" font-weight="700" fill="#1d2320">漁船多，魚變少 ▼</text>
+<rect x="334" y="306" width="292" height="44" rx="12" fill="#fff" stroke="#0072B2" stroke-width="3"/>
+<text x="480" y="336" text-anchor="middle" font-size="22" font-weight="700" fill="#1d2320">漁船一樣多，魚仍多 ＝</text>
+</svg>
