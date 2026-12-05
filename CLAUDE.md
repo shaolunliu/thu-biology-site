@@ -19,6 +19,8 @@
 | 搜尋結果摘要文字、首頁標題 | `data/site.json` 的 `seo` |
 | 課程地圖（各學期課程、學分結構、畢業出路） | `data/courses.json` |
 | 課程與修業子頁（學生手冊、必修科目表、碩博士班規定、學程、網路資源） | `data/academic_pages.json`；附件放 `files`、圖片放 `images`，`_核對` 只給系辦看 |
+| 獎學金、捐款、年度報告、高中生專區、系學會、研究成果清單、實習辦法等子頁 | `data/subpages.json`（parent 決定所屬主頁，網址為 `<parent>-<id>.html`） |
+| 教學助教 | `data/people.json` → `assistants` |
 | 招生常見問題 | `data/pages.json` → `admissions.faq` |
 
 ## 照片總覽

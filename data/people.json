@@ -432,12 +432,7 @@
       "photo_source": ""
     }
   ],
-  "other_lists": [
-    {
-      "label": "教學助教",
-      "url": "http://biology.thu.edu.tw/en/front/member/member5/member.php?ID=dGh1X2Jpb2xvZ3lfZW4mbWVtYmVyNQ=="
-    }
-  ],
+  "other_lists": [],
   "_說明": "scholar 欄位供論文自動更新使用：orcid 優先；沒有 ORCID 時用 openalex 作者編號；tunghai_only=true 時只收作者單位含東海大學的論文；exclude_doi 填誤收論文的 DOI；extra 可手動補論文。 photo_source 為照片原始網址，fetch_photos.py 會下載到 assets/img/<slug>.jpg；若要換照片，直接把新照片存成 assets/img/<slug>.jpg（覆蓋即可）。 memorial 為懷念師長：years 可填生卒年（如 1930–2020），tribute 可填一段紀念文字。",
   "adjunct": [
     {
@@ -823,5 +818,25 @@
       "tribute": ""
     }
   ],
-  "memorial_intro": "感念曾在東海生科作育英才的師長。他們的教誨與研究，至今仍在一代代系友身上延續。"
+  "memorial_intro": "感念曾在東海生科作育英才的師長。他們的教誨與研究，至今仍在一代代系友身上延續。",
+  "assistants": [
+    {
+      "id": "ta-01",
+      "name": "卓承亞",
+      "title": "助教",
+      "duties": "研究興趣為博物館學、情緒研究與博物館教育"
+    },
+    {
+      "id": "ta-02",
+      "name": "陳俊佾",
+      "title": "助教",
+      "duties": "負責分子生物學相關課程；研究興趣為分子與細胞生物學"
+    },
+    {
+      "id": "ta-03",
+      "name": "游家豪",
+      "title": "助教",
+      "duties": "負責普通生物學、生物統計、生態學相關課程；研究興趣為動物行為"
+    }
+  ]
 }

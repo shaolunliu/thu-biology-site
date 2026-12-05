@@ -32,8 +32,12 @@ def targets():
             yield x["id"], x.get("image_source"), x.get("caption") or x.get("label")
     for x in news["items"]:
         yield "news-" + x["id"], x.get("image_source"), x["title"]
-    ap = ROOT / "data/academic_pages.json"
-    if ap.exists():
+        for im in x.get("images", []):
+            yield im["id"], im.get("image_source"), im.get("alt") or x["title"]
+    for name in ("academic_pages", "subpages"):
+        ap = ROOT / "data" / f"{name}.json"
+        if not ap.exists():
+            continue
         for pg in json.loads(ap.read_text(encoding="utf-8"))["pages"]:
             for im in pg.get("images", []):
                 yield im["id"], im.get("image_source"), im.get("alt") or pg["title"]
@@ -49,10 +53,13 @@ def fetch_files():
     p = ROOT / "data/courses.json"
     if p.exists():
         items += json.loads(p.read_text(encoding="utf-8")).get("files", [])
-    ap = ROOT / "data/academic_pages.json"
-    if ap.exists():
-        for pg in json.loads(ap.read_text(encoding="utf-8"))["pages"]:
-            items += pg.get("files", [])
+    for name in ("academic_pages", "subpages"):
+        ap = ROOT / "data" / f"{name}.json"
+        if ap.exists():
+            for pg in json.loads(ap.read_text(encoding="utf-8"))["pages"]:
+                items += pg.get("files", [])
+    for it in json.loads((ROOT / "data/news.json").read_text(encoding="utf-8"))["items"]:
+        items += it.get("files", [])
     d = ROOT / "assets/files"
     d.mkdir(parents=True, exist_ok=True)
     seen = set()

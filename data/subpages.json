@@ -1,0 +1,1285 @@
+{
+  "_說明": "各主選單底下的子頁（招生、獎學金、捐款、研究成果、實習）。parent 為所屬主頁，網址為 <parent>-<id>.html；children 會列出子頁卡片；_核對 只給系辦看。",
+  "pages": [
+    {
+      "id": "scholarships",
+      "parent": "admissions",
+      "title": "獎學金",
+      "lead": "除了學校的獎學金，系上另有多項由系友與各界捐贈的獎助學金，大學部每年總額最高 20 萬元。",
+      "blocks": [
+        {
+          "h": "大學部｜入學獎勵",
+          "list": [
+            "經申請入學或繁星推薦入學、學測自然科達頂標者，第一學年學雜費全額補助。",
+            "經繁星推薦、特殊選才或申請入學者，每人 1 萬元，不限名額，由系辦通知，5 月發放。",
+            "申請入學各組前兩名（共 4 名）另獲東海優秀新生獎學金，每人 6 萬元。"
+          ]
+        },
+        {
+          "h": "大學部｜入學後學業獎勵",
+          "table": {
+            "head": [
+              "項目",
+              "金額",
+              "名額",
+              "申請"
+            ],
+            "rows": [
+              [
+                "全方位優秀（大一至大三）",
+                "40,000 元",
+                "2 名",
+                "4 月 15 日前申請，5 月發放"
+              ],
+              [
+                "班級前三名",
+                "第 1 名 15,000 元；第 2、3 名 6,000 元",
+                "第 1 名 2 名；第 2、3 名 4 名",
+                "免申請，5 月、11 月發放"
+              ],
+              [
+                "成績進步（系排名較前一學期進步 10 名以上）",
+                "6,000 元",
+                "不限",
+                "4 月 1 日或 10 月 1 日前"
+              ],
+              [
+                "大一普通生物學成績優異",
+                "1,000 元",
+                "至多 30 名",
+                "免申請"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "大學部｜海外學習",
+          "list": [
+            "長期交換（一學期或一學年）補助經濟艙來回機票，另給生活費 5 萬至 18 萬元，2 至 4 名，出國前於 4 月 15 日前申請。",
+            "短期研習、研討會或競賽，亞洲航線 15,000 元，歐美澳非航線 40,000 元，至多 10 名，回國後於 4 月 15 日前申請（以 8 月 1 日至翌年 7 月 31 日的活動計算）。"
+          ]
+        },
+        {
+          "h": "大學部｜特殊境遇與服務學習",
+          "list": [
+            "特殊境遇及工讀學習助學金每人 1 萬元，2 名，4 月 15 日或 10 月 15 日前申請。",
+            "服務學習助學金每人 1 萬元，9 名，完成 20 小時服務學習，於每學期第一週申請。"
+          ]
+        },
+        {
+          "h": "研究所（碩士先修、碩士班、博士班，115 學年度起適用）",
+          "list": [
+            "入學獎學金：博士班 10 萬元（已領國科會或教育部獎學金者不重複發給）；碩士班逕修讀 8 萬元；一般入學碩士生 3 萬元，由系辦通知。",
+            "海外學習：亞洲航線 15,000 元，歐美澳非航線 40,000 元，至多 6 名，4 月 15 日前申請。"
+          ]
+        },
+        {
+          "h": "經費來源",
+          "paragraphs": [
+            "這些獎助學金來自六十多年來系友與各界捐贈設立的基金，感謝所有捐款人長期支持。各項基金的設立緣由與辦法，請見下方的冠名獎學金介紹。"
+          ]
+        }
+      ],
+      "children": [
+        "sch-dev-fund",
+        "sch-chen",
+        "sch-yu",
+        "sch-paul",
+        "sch-innovation",
+        "sch-newstudent",
+        "sch-sun",
+        "sch-kengmei",
+        "sch-liu-chia",
+        "sch-ma",
+        "sch-jinshan",
+        "sch-jen",
+        "sch-boyuan",
+        "about-giving-methods"
+      ],
+      "files": [
+        {
+          "id": "sch-newstudent-rules",
+          "label": "東海大學優秀新生入學獎勵辦法（PDF）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1130612%E4%BF%AE%E8%A8%82-%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%84%AA%E7%A7%80%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%B8%E7%8D%8E%E5%8B%B5%E8%BE%A6%E6%B3%95(1).pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-form-excellence",
+          "label": "學業優異獎學金申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E5%AD%B8%E6%A5%AD%E5%84%AA%E7%95%B0%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%A1%A8.odt",
+          "ext": ".odt"
+        },
+        {
+          "id": "sch-form-progress",
+          "label": "成績進步獎學金申請表（115-1）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%88%90%E7%B8%BE%E9%80%B2%E6%AD%A5%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%A1%A8(2).odt",
+          "ext": ".odt"
+        },
+        {
+          "id": "sch-form-overseas-ug",
+          "label": "大學部海外學習獎學金申請表（歐保羅教授獎學金）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%AD%90%E4%BF%9D%E7%BE%85%E6%B5%B7%E5%A4%96%E7%8D%8E%E5%AD%B8%E9%87%91-%E5%A4%A7%E5%AD%B8%E9%83%A8%E7%94%B3%E8%AB%8B%E8%A1%A820230328(1).doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "sch-form-special",
+          "label": "特殊境遇、金山助學金申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%89%B9%E6%AE%8A%E5%A2%83%E9%81%87%E3%80%81%E9%87%91%E5%B1%B1%E7%8D%8E%E5%8A%A9%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%A1%A8%E6%A0%BC.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "sch-form-service",
+          "label": "服務學習助學金申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/11308%E3%80%8C%E6%9C%8D%E5%8B%99%E5%AD%B8%E7%BF%92%E5%8A%A9%E5%AD%B8%E9%87%91%E3%80%8D%E7%94%B3%E8%AB%8B%E8%A1%A8(2).odt",
+          "ext": ".odt"
+        },
+        {
+          "id": "sch-form-overseas-grad",
+          "label": "研究所海外學習獎學金申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%B5%B7%E5%A4%96%E5%AD%B8%E7%BF%92%E7%8D%8E%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%A1%A8-%E7%A0%94%E7%A9%B6%E6%89%8020220414.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "sch-rules-pdf",
+          "label": "生命科學系獎助學金發放辦法（PDF）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/00%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E7%8D%8E%E5%8A%A9%E5%AD%B8%E9%87%91%E7%99%BC%E6%94%BE%E8%BE%A6%E6%B3%9520240314.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-rules-docx",
+          "label": "生命科學系獎助學金發放辦法（Word）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E7%8D%8E%E5%8A%A9%E5%AD%B8%E9%87%91%E7%99%BC%E6%94%BE%E8%BE%A6%E6%B3%9520240314.docx",
+          "ext": ".docx"
+        }
+      ],
+      "_核對": "「心得報告表」舊站沒有附檔，請補上。"
+    },
+    {
+      "id": "sch-dev-fund",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "系發展基金",
+      "lead": "接受各界捐款，用於系所整體發展。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "系發展基金設置辦法於民國 88 年通過，91 年、105 年修訂。基金用途包括獎學金、教學研究設備、圖書資料、邀請國外學者、舉辦學術會議，以及師生出國參加學術活動的旅費。",
+            "捐款可用現金、匯款、信用卡或支票，學校會計室開立捐款收據，可用於報稅。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch-chen",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "陳賢芳教授獎學金",
+      "lead": "鼓勵優秀的研究與教學，改善學生學習環境。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "本獎學金於民國 88 年 3 月經系務會議通過，89 年 3 月修訂。經費來自系友楊金山博士捐贈的 10 萬美元（存於美國的永久基金，每年孳息撥交學校），以及陳賢芳教授的奠儀 30 萬元與其他指定捐款。",
+            "孳息可用於獎學金、設備與圖書、邀請訪問學者、學術活動，以及師生出席國際會議的旅費，由三位校外系友與四位系上教師組成的七人委員會審核。"
+          ]
+        }
+      ],
+      "_核對": "舊站列有「申請表」標題但沒有附檔。"
+    },
+    {
+      "id": "sch-yu",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "于名振教授紀念獎學金",
+      "lead": "協助遭遇特殊困難的大學部與研究所學生。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "基金來自于名振教授的奠儀 108,700 元與指定捐款，孳息可累積使用。辦法於民國 100 年 10 月 20 日系務會議通過，102 年、105 年修訂。",
+            "申請須由導師推薦，或自行檢附證明文件申請，並附前一學年成績證明，由系務會議審核受獎人數與金額。"
+          ]
+        }
+      ],
+      "_核對": "舊站列有「申請表」標題但沒有附檔。"
+    },
+    {
+      "id": "sch-paul",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "歐保羅教授獎學金",
+      "lead": "紀念歐保羅（Paul Alexander）教授對東海的貢獻。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "系上於 2011 年設立本獎學金，2013 年訂定辦法並經多次修訂，經費來自認同設立宗旨的捐款人。"
+          ],
+          "list": [
+            "新生獎勵：大一新生 1 萬元；碩一生每學期 3 萬元；博士生 5 萬元。",
+            "學業成就獎：生態組與生醫組各一名表現最優異的學生，每人 1,500 美元（以新台幣發給）。",
+            "出國旅費補助：每年 2 至 4 名，每人 3,000 至 6,000 美元；申請時須附出國計畫，回國後繳交收據並公開分享。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "sch-paul-info",
+          "label": "歐保羅教授獎學金說明",
+          "file_source": "https://biology.thu.edu.tw/files/archive/1507_0f3a9798.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-form-overseas-ug",
+          "label": "大學部海外學習獎學金申請表（歐保羅教授獎學金）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E6%AD%90%E4%BF%9D%E7%BE%85%E6%B5%B7%E5%A4%96%E7%8D%8E%E5%AD%B8%E9%87%91-%E5%A4%A7%E5%AD%B8%E9%83%A8%E7%94%B3%E8%AB%8B%E8%A1%A820230328(1).doc",
+          "ext": ".doc"
+        }
+      ]
+    },
+    {
+      "id": "sch-innovation",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "創新獎學金",
+      "lead": "表揚優秀的研究、教學與創新表現，提升學生的學術與就業能力。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "經費主要來自第 25 屆系友簡森垣先生捐贈，以及不定期的對外募款。優先用於創新創業補助、每學期大一普通生物學前 30 名獎勵、研討會與短期課程補助、優秀大學專題論文獎，以及教學研究設施改善，各項用途經系務會議通過。",
+            "辦法於民國 104 年、108 年、114 年經系務會議通過與修訂。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch-newstudent",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "優秀新生獎學金",
+      "lead": "鼓勵優秀新生就讀本系。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "經申請入學或繁星推薦入學、學測自然科達頂標並完成註冊的新生，可獲第一學年學雜費補助，經費也可用於國內學術會議、短期研習與野外研究。受獎人數由系務會議決定。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "sch-newstudent-rules",
+          "label": "東海大學優秀新生入學獎勵辦法（PDF）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1130612%E4%BF%AE%E8%A8%82-%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%84%AA%E7%A7%80%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%B8%E7%8D%8E%E5%8B%B5%E8%BE%A6%E6%B3%95(1).pdf",
+          "ext": ".pdf"
+        }
+      ]
+    },
+    {
+      "id": "sch-sun",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "孫克勤教授紀念獎學金",
+      "lead": "紀念孫克勤教授，照顧經濟困難與成績優異的學生。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "由孫克勤教授子女捐贈 5 萬美元設立，另有匿名捐款人一年內等額配捐最高 5 萬美元，系友與各界持續捐助。辦法於民國 107 年系務會議通過，113 年修訂。",
+            "用途包括經濟困難或成績優異學生的獎助、新生獎勵、出席國際會議旅費（大學部與碩士生限一次，博士生限兩次）、大學專題論文獎與緊急救助，由系務會議審核資格、名額與金額。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch-kengmei",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "鏗美獎助學金",
+      "lead": "協助單親或低收入家庭學生完成大學學業，並鼓勵優秀學生繼續攻讀研究所。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "經費來自匿名捐款人與對外募款，可開立抵稅收據。申請對象包括低收入戶或單親家庭子女、非自願失業者子女、家庭突遭變故者，以及未在職的碩一、碩二與博士班學生。",
+            "每學期開學一個月內，檢附導師推薦與申請表提出，由系上委員會審核。辦法於民國 107 年訂定，111 年修訂。"
+          ]
+        }
+      ],
+      "_核對": "舊站列有「申請表」標題但沒有附檔。"
+    },
+    {
+      "id": "sch-liu-chia",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "劉鴻文院士暨賈咏南博士伉儷獎學金",
+      "lead": "鼓勵優秀學生參與國際學術交流。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "2020 年設立，補助大學部學生赴國外短期實驗室研習、出席研討會發表，以及系上專題論文研討會；前兩項每年 2 至 4 名，每名 1 萬元。",
+            "請於活動開始前兩個月，將申請表、證明文件與指導老師推薦函送交系辦；活動結束後繳交約 500 字心得、照片與出國證明後撥款。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch-ma",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "馬氏基金會獎學金",
+      "lead": "第 24 屆系友馬俊信博士與蘇美智博士設立，感謝師長並鼓勵優秀學生。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "辦法草案於 2022 年 10 月通過，2023、2024、2026 年修訂。每年約 2 名入學成績優異的新生各獲 2 萬元；導師推薦的學生每學期 1 萬元，優先照顧特殊境遇者，受獎者須在系辦完成 20 小時工讀，由獎學金委員會審核。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "sch-ma-rules",
+          "label": "馬氏基金會獎學金設置與管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E9%A6%AC%E6%B0%8F%E5%9F%BA%E9%87%91%E6%9C%83%E7%8D%8E%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E8%88%87%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95%E8%8D%89%E6%A1%88V3_202304.docx",
+          "ext": ".docx"
+        }
+      ]
+    },
+    {
+      "id": "sch-jinshan",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "金山助學金",
+      "lead": "協助經濟弱勢的大學部與研究所學生。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "依「生物系助學金設置與管理辦法」辦理，經費來自楊金山博士、系友與各界捐款。可由導師或授課老師推薦，或自行申請並經老師簽名；受獎人數與金額由系務會議決定，受獎者每學期須完成 20 小時服務學習。辦法於 113 年 3 月 14 日通過，115 年 3 月 19 日修訂。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "sch-bio-aid-rules",
+          "label": "生物系助學金設置與管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/11%E7%94%9F%E7%89%A9%E7%B3%BB%E5%8A%A9%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E8%88%87%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95-20260319.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-form-special",
+          "label": "特殊境遇、金山助學金申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%89%B9%E6%AE%8A%E5%A2%83%E9%81%87%E3%80%81%E9%87%91%E5%B1%B1%E7%8D%8E%E5%8A%A9%E5%AD%B8%E9%87%91%E7%94%B3%E8%AB%8B%E8%A1%A8%E6%A0%BC.docx",
+          "ext": ".docx"
+        }
+      ]
+    },
+    {
+      "id": "sch-jen",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "任守松先生及任郭雲英女士基金獎學金",
+      "lead": "第 9 屆系友任晃蓀先生為紀念雙親設立。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "任晃蓀先生捐贈 10 萬美元，存於東海大學美國永久基金，每年孳息與其他指定捐款用於學生獎學金，以及教學研究設施、設備與圖書等教師發展用途。辦法於 113 年 1 月 11 日系務會議通過。",
+            "學生獎學金由系主任擔任召集人、至少兩位專任教師組成的委員會審核，受獎者須在頒獎典禮時繳交感謝函。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sch-boyuan",
+      "parent": "admissions",
+      "group": "scholarships",
+      "title": "柏源助學金",
+      "lead": "柏源投資股份有限公司為感念陳國成教授與江瑞湖教授設立。",
+      "blocks": [
+        {
+          "paragraphs": [
+            "辦法於 115 年 3 月 19 日系務會議通過，經費也可來自系友陳曉慧或其他捐款人。每年 2 至 4 名，每名 1 萬元，未用完的經費可累積。",
+            "對象為經濟困難的大學部與研究所學生，可由導師或授課老師推薦，或自行檢附資料並經老師簽名申請；受獎者每學期須完成 20 小時服務學習。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "sch-boyuan-rules",
+          "label": "柏源助學金設置與管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/13%E6%9F%8F%E6%BA%90%E5%8A%A9%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E8%88%87%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95-20260319.pdf",
+          "ext": ".pdf"
+        }
+      ]
+    },
+    {
+      "id": "giving-methods",
+      "parent": "about",
+      "title": "捐款方式",
+      "lead": "您的捐款將用於獎助學金、學生國際交流與教學研究環境。",
+      "blocks": [
+        {
+          "h": "線上與銀行捐款",
+          "paragraphs": [
+            "支票、信用卡（單筆或分期）與銀行轉帳／ATM，請透過東海大學社會資源發展委員會的線上捐款頁辦理，並註明捐給生命科學系及指定用途。"
+          ]
+        },
+        {
+          "h": "郵政劃撥",
+          "paragraphs": [
+            "請填寫郵政劃撥單，戶名為東海大學，並在通訊欄註明捐款用途與收據抬頭。劃撥單見下方附件。"
+          ]
+        },
+        {
+          "h": "現金",
+          "paragraphs": [
+            "可親自或委託他人送至系辦，由系辦同仁協助辦理。"
+          ]
+        },
+        {
+          "h": "海外捐款",
+          "paragraphs": [
+            "海外捐款人可開立抬頭為「United Board」的支票，註明捐給東海大學生命科學系獎學金，寄至 United Board, 475 Riverside Drive, New York, N.Y. 10115, U.S.A.。"
+          ]
+        },
+        {
+          "h": "收據",
+          "paragraphs": [
+            "如收據抬頭需要與捐款人姓名不同，請在捐款時說明。有任何問題請聯絡系辦，電話 04-2359-0121 轉 32400，Email biology@thu.edu.tw。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "giving-postal-form",
+          "label": "郵政劃撥單",
+          "file_source": "https://biology.thu.edu.tw/files/users/2369/%E9%83%B5%E5%B1%80%E5%8A%83%E6%92%A5%E5%96%AE(1).pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "東海大學線上捐款",
+          "url": "https://donation.thu.edu.tw/DonateProject/toDonate"
+        }
+      ]
+    },
+    {
+      "id": "fund-regulations",
+      "parent": "about",
+      "title": "基金設置及管理辦法",
+      "lead": "系上各項獎助學金與基金的設置及管理辦法。",
+      "children": [
+        "sch-dev-fund",
+        "sch-chen",
+        "sch-yu",
+        "sch-paul",
+        "sch-innovation",
+        "sch-newstudent",
+        "sch-sun",
+        "sch-kengmei",
+        "sch-liu-chia",
+        "sch-ma",
+        "sch-jinshan",
+        "sch-jen",
+        "sch-boyuan"
+      ],
+      "files": [
+        {
+          "id": "sch-rules-pdf",
+          "label": "生命科學系獎助學金發放辦法（PDF）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/00%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E7%8D%8E%E5%8A%A9%E5%AD%B8%E9%87%91%E7%99%BC%E6%94%BE%E8%BE%A6%E6%B3%9520240314.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-rules-docx",
+          "label": "生命科學系獎助學金發放辦法（Word）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E7%8D%8E%E5%8A%A9%E5%AD%B8%E9%87%91%E7%99%BC%E6%94%BE%E8%BE%A6%E6%B3%9520240314.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "sch-bio-aid-rules",
+          "label": "生物系助學金設置與管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/11%E7%94%9F%E7%89%A9%E7%B3%BB%E5%8A%A9%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E8%88%87%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95-20260319.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-boyuan-rules",
+          "label": "柏源助學金設置與管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/13%E6%9F%8F%E6%BA%90%E5%8A%A9%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E8%88%87%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95-20260319.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-edu-rules",
+          "label": "生命科學系學生教育獎學金設置管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/14%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%B8%E7%B3%BB%E5%AD%B8%E7%94%9F%E6%95%99%E8%82%B2%E7%8D%8E%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%9520260917.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sch-ma-rules",
+          "label": "馬氏基金會獎學金設置與管理辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E9%A6%AC%E6%B0%8F%E5%9F%BA%E9%87%91%E6%9C%83%E7%8D%8E%E5%AD%B8%E9%87%91%E8%A8%AD%E7%BD%AE%E8%88%87%E7%AE%A1%E7%90%86%E8%BE%A6%E6%B3%95%E8%8D%89%E6%A1%88V3_202304.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "sch-newstudent-rules",
+          "label": "東海大學優秀新生入學獎勵辦法（PDF）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/1130612%E4%BF%AE%E8%A8%82-%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%84%AA%E7%A7%80%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%B8%E7%8D%8E%E5%8B%B5%E8%BE%A6%E6%B3%95(1).pdf",
+          "ext": ".pdf"
+        }
+      ]
+    },
+    {
+      "id": "annual-reports",
+      "parent": "about",
+      "title": "年度報告",
+      "lead": "系上每年的發展、獎助學金與捐款運用報告。",
+      "files": [
+        {
+          "id": "report-2025",
+          "label": "2025 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2025%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A(1).pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2024",
+          "label": "2024 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2024%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A-114_1_%E5%90%AB%E5%B0%81%E9%9D%A2%E5%B0%81%E5%BA%95(1).pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2023",
+          "label": "2023 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2023%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%EF%BC%BF%E6%9C%80%E7%B5%82%E7%89%88_3.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2022",
+          "label": "2022 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2022%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A-%E6%9C%80%E7%B5%82%E7%89%88.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2021",
+          "label": "2021 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2021%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A(1).pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2019",
+          "label": "2019 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2019%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2018",
+          "label": "2018 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2018%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2017",
+          "label": "2017 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2017%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2016",
+          "label": "2016 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2016%20%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2015",
+          "label": "2015 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2015%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2014",
+          "label": "2014 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2014%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2013",
+          "label": "2013 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2013%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2012",
+          "label": "2012 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2012%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8_%E4%B8%8A%E7%B6%B2%E7%89%88_1221.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2011",
+          "label": "2011 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2011%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "report-2010",
+          "label": "2010 年度報告",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/2010%E5%B9%B4%E5%BA%A6%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "2020 年度報告（Google Drive）",
+          "url": "https://drive.google.com/file/d/1-cTurgPxbkf4KgITYdJWDBl2-b52w1wg/view?usp=sharing"
+        }
+      ],
+      "_核對": "2020 年度報告放在 Google Drive，無法自動搬進新站，請提供 PDF。"
+    },
+    {
+      "id": "highschool",
+      "parent": "admissions",
+      "title": "高中生專區",
+      "lead": "歡迎高中生到東海生科參觀，認識生命科學的學習樣貌。",
+      "blocks": [
+        {
+          "h": "到校參觀",
+          "paragraphs": [
+            "系上歡迎高中生到校參觀。學校每年春季開放高中生申請免停車費入校，當日往返、不可過夜，請至少提前 3 天申請，每人限申請一次，入校時請攜帶學生證；未申請的汽車需付停車費，機車未申請不得入校。招生日當天不需申請。"
+          ]
+        },
+        {
+          "h": "營隊與田野課程",
+          "list": [
+            "寒假舉辦「國高中冬令營：生命科學暨醫學探索營」，在東海校園進行 3 天課程，名額 25 人。",
+            "暑假開放少數名額，讓即將升高二、高三的學生參加蓮華池試驗林生態田野課程。"
+          ]
+        },
+        {
+          "h": "招生諮詢",
+          "paragraphs": [
+            "對入學管道有任何問題，可以加入系上的招生諮詢 LINE 群組。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "highschool-wintercamp",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/messageImage_1734416989085.jpg",
+          "alt": "國高中冬令營海報"
+        }
+      ],
+      "links": [
+        {
+          "label": "田野課程介紹",
+          "url": "news-field-course.html"
+        },
+        {
+          "label": "生命科學暨醫學探索營（推廣部）",
+          "url": "https://eec.thu.edu.tw/course/detail/24835"
+        },
+        {
+          "label": "招生諮詢 LINE 群組",
+          "url": "https://line.me/ti/g2/rNMcCywtIpLekwOApEUe5OIwrkiTZgsYu8duww?utm_source=invitation&utm_medium=link_copy&utm_campaign=default"
+        },
+        {
+          "label": "生科系線上導覽影片",
+          "url": "https://www.youtube.com/watch?v=Bw2QEaj1qu4"
+        }
+      ],
+      "_核對": "舊站列的是 2026 年 4–6 月的免停車費申請（表單尚未公布）、2025 年冬令營與 2024 年田野課程，新站改寫為一般性說明，請提供最新梯次日期。"
+    },
+    {
+      "id": "student-association",
+      "parent": "admissions",
+      "title": "系學會",
+      "lead": "東海生科系學會由學生自治，舉辦迎新、導生聚、系露等活動。",
+      "blocks": [
+        {
+          "h": "年度活動",
+          "list": [
+            "迎新茶會",
+            "導生聚會",
+            "新生自我介紹",
+            "新生認直屬學長姊",
+            "系露"
+          ]
+        },
+        {
+          "h": "系學會選舉",
+          "paragraphs": [
+            "第 65 屆系學會正副會長選舉說明請見下方連結。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "sa-welcome",
+          "image_source": "https://biology.thu.edu.tw/files/users/2985/%E8%BF%8E%E6%96%B0%E8%8C%B6%E6%9C%83%E7%85%A7%E7%89%87_201212_0.jpg",
+          "alt": "迎新茶會"
+        },
+        {
+          "id": "sa-2",
+          "image_source": "https://biology.thu.edu.tw/files/users/2985/DSC00301.JPG",
+          "alt": "導生聚會"
+        },
+        {
+          "id": "sa-3",
+          "image_source": "https://biology.thu.edu.tw/files/users/2985/DSC00529.JPG",
+          "alt": "新生自我介紹"
+        },
+        {
+          "id": "sa-4",
+          "image_source": "https://biology.thu.edu.tw/files/users/2985/IMG_4868%20(2).JPG",
+          "alt": "新生認直屬學長姊"
+        },
+        {
+          "id": "sa-5",
+          "image_source": "https://biology.thu.edu.tw/files/users/2985/109%E7%B3%BB%E9%9C%B2%EF%BC%88%E6%89%8B%E6%A9%9F_201024.jpg",
+          "alt": "109 學年度系露"
+        }
+      ],
+      "links": [
+        {
+          "label": "系學會 Facebook",
+          "url": "https://facebook.com/THUbiology1955/"
+        },
+        {
+          "label": "系學會 Instagram",
+          "url": "http://instagram.com/thu.ls"
+        },
+        {
+          "label": "第 65 屆正副會長選舉說明",
+          "url": "https://drive.google.com/file/d/1h_yPXpuSvtZ3_nnJ5FsEbSMsYdPOuYyZ/view?usp=sharing"
+        },
+        {
+          "label": "活動影片",
+          "url": "https://www.youtube.com/watch?v=y-7DD3W69xg"
+        },
+        {
+          "label": "活動影片",
+          "url": "https://www.youtube.com/watch?v=Eh7NrCyXc64"
+        },
+        {
+          "label": "活動影片",
+          "url": "https://www.youtube.com/watch?v=-AK_bTxeHpw"
+        }
+      ],
+      "_核對": "照片下方說明依舊站照片順序推測，請確認；舊站另有約 40 張活動照片未搬，可挑選放進首頁「系上風采」。"
+    },
+    {
+      "id": "prospective",
+      "parent": "admissions",
+      "title": "Prospective Students",
+      "lang": "en",
+      "lead": "Department of Life Science, Tunghai University, Taichung, Taiwan.",
+      "blocks": [
+        {
+          "paragraphs": [
+            "Founded in 1955 as one of Tunghai University's original departments, the Department of Life Science offers bachelor's, master's and doctoral programs in two divisions: Biomedical Science, and Ecology & Biodiversity.",
+            "Students train in molecular biology, genetics, physiology, ecology and evolution, with access to electron and confocal microscopes and animal facilities. Graduates go on to medical schools, research institutes, government agencies and biotechnology companies."
+          ]
+        },
+        {
+          "h": "Admission for international students",
+          "paragraphs": [
+            "Applications from overseas Chinese, international and mainland Chinese students are handled by the university's Office of International Education Cooperation. Please see the links below, and feel free to contact the department office."
+          ]
+        },
+        {
+          "h": "Contact",
+          "list": [
+            "No. 1727, Sec. 4, Taiwan Blvd., Xitun District, Taichung 407224, Taiwan",
+            "Phone +886-4-23590121 ext. 32400",
+            "Email biology@thu.edu.tw"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Foreign students (Office of International Education Cooperation)",
+          "url": "http://oiep.thu.edu.tw/INTL/main.php"
+        },
+        {
+          "label": "Overseas Chinese students",
+          "url": "http://oiep.thu.edu.tw/OCS/main.php"
+        },
+        {
+          "label": "Mainland Chinese students",
+          "url": "http://oiep.thu.edu.tw/page3/super_pages.php?ID=page301"
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "parent": "research",
+      "title": "期刊論文",
+      "lead": "全系專任教師近年發表的期刊論文，依年份排列，每週自動更新。",
+      "builtin": "all-pubs"
+    },
+    {
+      "id": "presentations",
+      "parent": "research",
+      "title": "研討會發表",
+      "lead": "師生在國內外研討會的發表紀錄。",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "年度",
+              "作者",
+              "研討會"
+            ],
+            "rows": [
+              [
+                "2024",
+                "Hsien-Fu Chiu、Guan-Yi Tsai、Yu-Shan Huang、Wei-Leng Chen、Chen-Wei Su、Yi-Hua Tang、Yi-Wen Liu",
+                "2024 Taiwan Zebrafish Symposium"
+              ],
+              [
+                "2023",
+                "曾廣瑜、謝韻婷、林惠真",
+                "2024 動物行為暨生態研討會"
+              ],
+              [
+                "2023",
+                "謝韻婷、林惠真",
+                "2024 動物行為暨生態研討會"
+              ],
+              [
+                "2023",
+                "洪昆瑨、林惠真",
+                "2024 動物行為暨生態研討會"
+              ],
+              [
+                "2023",
+                "Joni Johanda Putra、Hui-Chen Lin",
+                "2024 動物行為暨生態研討會"
+              ],
+              [
+                "2023",
+                "陳郁文、梁庭瑀、林惠真",
+                "2024 動物行為暨生態研討會"
+              ],
+              [
+                "2023",
+                "李睿珊、林惠真、龔羽芊",
+                "2024 動物行為暨生態研討會"
+              ],
+              [
+                "2023",
+                "Chih-Wei Chou、Jin Tian、Jamie Lin、Hsin-Yu Hou、Sheng-Hua Li、Yun-Jin Jiang、Yi-Wen Liu",
+                "Second International Symposium of Chinese Comparative Endocrinologists"
+              ],
+              [
+                "2022",
+                "陳郁慧、張郡倫、林惠真",
+                "2023 動物行為暨生態研討會"
+              ],
+              [
+                "2022",
+                "劉翰昀、劉怡彣、林惠真",
+                "2023 動物行為暨生態研討會"
+              ]
+            ]
+          }
+        }
+      ],
+      "_核對": "舊站「大學專題論文」實為研討會發表紀錄，共約 37 頁，新站只搬了最新 10 筆，且舊站缺講題；建議改由各老師每年提供，或改為大學部專題成果展示。"
+    },
+    {
+      "id": "books",
+      "parent": "research",
+      "title": "專書",
+      "lead": "本系教師撰寫或參與編著的專書。",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "年度",
+              "書名"
+            ],
+            "rows": [
+              [
+                "2019",
+                "女生物人：當代女性生物科技人才圖像"
+              ],
+              [
+                "2016",
+                "Fish otolith assemblages in Recent sea bottoms and in ancient (Eocene and Miocene) fossiliferous deposits…"
+              ],
+              [
+                "2015",
+                "走入海岸線"
+              ],
+              [
+                "2014",
+                "保護區經營管理技術手冊：基礎篇"
+              ],
+              [
+                "2014",
+                "話說高美"
+              ],
+              [
+                "2012",
+                "Otolith Atlas of Taiwan Fishes 臺灣魚類耳石圖鑑"
+              ],
+              [
+                "2011",
+                "由生態保育觀點評述流域管理"
+              ],
+              [
+                "2010",
+                "土壤生物多樣性"
+              ],
+              [
+                "2010",
+                "台灣現生與古魚類的耳石形態學研究 Morphology of Otolith of Living and Fossil Fishes from Taiwan"
+              ],
+              [
+                "2009",
+                "土壤微生物多樣性監測"
+              ]
+            ]
+          }
+        }
+      ],
+      "_核對": "舊站缺作者與出版社，且第 2 頁（2009 年以前）未搬；2016 年書名被截斷。"
+    },
+    {
+      "id": "patents",
+      "parent": "research",
+      "title": "專利",
+      "lead": "本系教師的專利成果。",
+      "blocks": [
+        {
+          "list": [
+            "胜肽與鈣離子通道之調控",
+            "評估血管新生作用之體外分析方法"
+          ]
+        }
+      ],
+      "_核對": "舊站兩筆專利的年份顯示異常（3923、3921），也缺發明人、國別與專利號，請提供完整資料。"
+    },
+    {
+      "id": "honors",
+      "parent": "research",
+      "title": "榮譽獎項",
+      "lead": "本系教師近年獲得的研究與教學獎項。",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "年度",
+              "獎項",
+              "頒發單位"
+            ],
+            "rows": [
+              [
+                "2025",
+                "國科會補助大專校院研究獎勵",
+                "國科會"
+              ],
+              [
+                "2024",
+                "高引用期刊論文獎",
+                "東海大學"
+              ],
+              [
+                "2024",
+                "國科會補助大專校院研究獎勵",
+                "國科會"
+              ],
+              [
+                "2023",
+                "國科會補助大專校院研究獎勵",
+                "國科會"
+              ],
+              [
+                "2022",
+                "東海大學 110 學年度產學合作特優獎",
+                "東海大學"
+              ],
+              [
+                "2022",
+                "國科會補助大專校院研究獎勵",
+                "國科會"
+              ],
+              [
+                "2022",
+                "高引用期刊論文獎",
+                "東海大學"
+              ],
+              [
+                "2021",
+                "東海大學 109 學年度產學合作績優獎",
+                "東海大學"
+              ],
+              [
+                "2021",
+                "東海大學 109 學年度學術著作傑出獎",
+                "東海大學"
+              ],
+              [
+                "2020",
+                "東海大學 108 學年度產學合作績優獎",
+                "東海大學"
+              ]
+            ]
+          }
+        }
+      ],
+      "_核對": "舊站沒有得獎人欄位，2020 年以前的紀錄也未搬；建議補上得獎老師姓名。"
+    },
+    {
+      "id": "internship-rules",
+      "parent": "careers",
+      "title": "實習課程與辦法",
+      "lead": "系上依教育部與學校規定開設校外實習課程，幫助同學在畢業前累積實務經驗與職場倫理。",
+      "blocks": [
+        {
+          "h": "申請前",
+          "paragraphs": [
+            "請先與實習課程老師討論；未經老師同意自行實習，不能申請學分。"
+          ]
+        },
+        {
+          "h": "實習流程",
+          "list": [
+            "實習前：實習機構評估、簽訂實習合約、家長同意須知，並參加職前說明與安全訓練。",
+            "實習期間：擬定個別實習計畫，老師到機構輔導訪視；如需轉換或終止實習，須提出申請。",
+            "實習結束：由學校與實習機構評量實習成效，雙方填寫意見回饋，並登錄學校實習平台。"
+          ]
+        },
+        {
+          "h": "管理",
+          "paragraphs": [
+            "系上設有校外實習委員會，由系主任擔任召集人，負責規劃實習、評估實習機構、擬訂合約與個別計畫、處理申訴與意外事件，並檢討訪視結果。"
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": "int-1",
+          "label": "表一 學生校外實習機構評估表（教師用）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A81%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%A7%8B%E8%A9%95%E4%BC%B0%E8%A1%A8.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-2",
+          "label": "表二 學生校外實習家長同意須知",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A82%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E5%AE%B6%E9%95%B7%E5%90%8C%E6%84%8F%E9%A0%88%E7%9F%A5.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-3a",
+          "label": "表三 實習合約書（有工資版）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A83%E5%AF%A6%E7%BF%92%E5%90%88%E7%B4%84%E6%9B%B8_%E5%B7%A5%E8%B3%87%E7%89%88_.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "int-3b",
+          "label": "表三 實習合約書（無工資版）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A83%E5%AF%A6%E7%BF%92%E5%90%88%E7%B4%84%E6%9B%B8_%E7%84%A1%E5%B7%A5%E8%B3%87%E7%89%88_.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "int-3c",
+          "label": "表三 實習合約書（三方合約範本）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8-%E8%A1%A83%E5%AF%A6%E7%BF%92%E5%90%88%E7%B4%84%E6%9B%B8-%E4%B8%89%E6%96%B9%E5%90%88%E7%B4%84-%E7%AF%84%E6%9C%AC.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "int-4",
+          "label": "表四 學生實習計畫書",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E8%A1%A82_%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%AD%B8%E7%94%9F%E5%AF%A6%E7%BF%92%E8%A8%88%E7%95%AB%E6%9B%B8_ISF2306(01)-%E4%B8%AD02(1).docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "int-5",
+          "label": "表五 學生校外實習輔導訪視紀錄",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A85%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E8%BC%94%E5%B0%8E%E8%A8%AA%E8%A6%96%E7%B4%80%E9%8C%84.docx",
+          "ext": ".docx"
+        },
+        {
+          "id": "int-6a",
+          "label": "表六 實習成效考評表（校方）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A86-1%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E6%88%90%E6%95%88%E8%80%83%E8%A9%95%E8%A1%A8-%E6%A0%A1%E6%96%B9.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-6b",
+          "label": "表六 實習成效考評表（實習機構）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A86-2%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E6%88%90%E6%95%88%E8%80%83%E8%A9%95%E8%A1%A8-%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%A7%8B.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-7",
+          "label": "表七 轉換實習機構申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A87%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E5%AD%B8%E7%94%9F%E8%BD%89%E6%8F%9B%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%A7%8B%E7%94%B3%E8%AB%8B%E8%A1%A8.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-8",
+          "label": "表八 終止實習申請表",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A88%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E5%AD%B8%E7%94%9F%E7%B5%82%E6%AD%A2%E5%AF%A6%E7%BF%92%E7%94%B3%E8%AB%8B%E8%A1%A8.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-9a",
+          "label": "表九 實習機構對學生意見回饋",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A8%EF%BC%99-1%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%A7%8B%E5%B0%8D%E5%AF%A6%E7%BF%92%E5%AD%B8%E7%94%9F%E6%84%8F%E8%A6%8B%E5%9B%9E%E9%A5%8B%E8%AA%BF%E6%9F%A5.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-9b",
+          "label": "表九 學生對實習機構意見回饋",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E8%A1%A8%EF%BC%99-2%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%AF%A6%E7%BF%92%E5%AD%B8%E7%94%9F%E5%B0%8D%E5%AF%A6%E7%BF%92%E6%A9%9F%E6%A7%8B%E6%84%8F%E8%A6%8B%E5%9B%9E%E9%A5%8B%E8%AA%BF%E6%9F%A5.doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-rules-dept",
+          "label": "生科系學生校外實習辦法（110.06.24）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2954/%E7%94%9F%E7%A7%91%E7%B3%BB%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E8%BE%A6%E6%B3%95(1100624).doc",
+          "ext": ".doc"
+        },
+        {
+          "id": "int-rules-univ",
+          "label": "東海大學學生校外實習辦法",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E8%BE%A6%E6%B3%95-107%E5%B9%B411%E6%9C%8813%E6%97%A5%E7%AC%AC161%E6%AC%A1%E6%95%99%E5%8B%99%E6%9C%83%E8%AD%B0%E4%BF%AE%E6%AD%A3.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "int-rules-univ-detail",
+          "label": "東海大學學生校外實習施行細則（中英對照）",
+          "file_source": "https://biology.thu.edu.tw/files/users/2392/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%AF%A6%E7%BF%92%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87_%E4%B8%AD%E8%8B%B1%E5%B0%8D%E7%85%A7_(1).pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "實習與學生成就中心｜實習流程",
+          "url": "https://isac-net.thu.edu.tw/web/page/page.php?lang=zh_tw&scid=117&sid=109"
+        }
+      ],
+      "_核對": "舊站沒有寫實習課程名稱、學分與時數，請補充。"
+    },
+    {
+      "id": "internship-sites",
+      "parent": "careers",
+      "title": "歷年實習單位",
+      "lead": "同學曾到研究機構、博物館、保育單位與生技公司實習。",
+      "blocks": [
+        {
+          "h": "近年實習單位",
+          "table": {
+            "head": [
+              "學年度",
+              "實習單位"
+            ],
+            "rows": [
+              [
+                "114",
+                "國立自然科學博物館"
+              ],
+              [
+                "113",
+                "國立自然科學博物館"
+              ],
+              [
+                "112",
+                "農業部林業及自然保育署嘉義分署"
+              ],
+              [
+                "111",
+                "臺北市立動物園"
+              ],
+              [
+                "110",
+                "財團法人食品工業發展研究所（3 人）、國家衛生研究院分子與基因醫學研究所、中央研究院生物醫學科學研究所、中央研究院神經科學研究計畫暑期大專生"
+              ],
+              [
+                "109",
+                "觀察家生態顧問有限公司（3 人）、行政院農委會特有生物研究保育中心、國家衛生研究院分子與基因醫學研究所"
+              ],
+              [
+                "108",
+                "臺北市立動物園、國立自然科學博物館、東海小棧（11 人）、國家衛生研究院癌症研究所、國家衛生研究院分子與基因醫學研究所（2 人）、上海中科院藥物研究所"
+              ]
+            ]
+          }
+        },
+        {
+          "h": "公部門與研究機構",
+          "list": [
+            "中央研究院生物多樣性研究中心",
+            "中央研究院生物醫學科學研究所",
+            "國家衛生研究院",
+            "國立自然科學博物館",
+            "國立海洋生物博物館",
+            "臺北市立動物園",
+            "台北植物園",
+            "林業試驗所",
+            "水產試驗所",
+            "特有生物研究保育中心",
+            "農業藥物毒物試驗所",
+            "林務局池南自然教育中心、奧萬大國家森林遊樂區"
+          ]
+        },
+        {
+          "h": "企業與民間單位",
+          "list": [
+            "聿磊國際專利商標聯合事務所",
+            "觀察家生態顧問有限公司",
+            "民享環境生態調查有限公司",
+            "優克美有限公司",
+            "亮宇生技公司",
+            "食品工業發展研究所",
+            "台中市野生動物保育學會",
+            "財團法人塑膠研究中心",
+            "東海大學附屬中學",
+            "東海生創股份有限公司"
+          ]
+        }
+      ],
+      "_核對": "舊站「近年學生實習單位」列有學生姓名，新站只保留人數；部分機關已改制（如農委會改為農業部），名稱沿用實習當年。"
+    },
+    {
+      "id": "career-resources",
+      "parent": "careers",
+      "title": "東海校內實習與就業資源",
+      "lead": "學校提供的實習、履歷與求職資源。",
+      "groups": [
+        {
+          "h": "實習",
+          "items": [
+            [
+              "實習與學生成就中心｜實習辦法與流程",
+              "https://aca.thu.edu.tw/web/isac/page.php?scid=112&sid=109"
+            ],
+            [
+              "東海實習資源整合平台",
+              "https://guide.thu.edu.tw/entry.php"
+            ],
+            [
+              "國際全球專業實習聯盟平台",
+              "http://intern.thu.edu.tw/"
+            ]
+          ]
+        },
+        {
+          "h": "履歷與求職",
+          "items": [
+            [
+              "東海人才網",
+              "https://jobs.thu.edu.tw/"
+            ],
+            [
+              "人才網個人資料管理",
+              "https://jobs.thu.edu.tw/my-profile"
+            ],
+            [
+              "電子履歷使用教學影片",
+              "https://reurl.cc/KbmzvMTHU"
+            ],
+            [
+              "人才網學生操作教學影片",
+              "https://ithu.tw/JjYK7"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

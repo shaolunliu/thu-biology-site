@@ -1,5 +1,5 @@
 {
-  "_說明": "每一類由新到舊排列，新消息加在最上面。有 body 就會產生站內內頁；沒有 body 則連到 url（舊站原文）。deadline 填 YYYY-MM-DD，網頁會自動標示「已截止」。",
+  "_說明": "每一類由新到舊排列，新消息加在最上面。內文寫在 body（段落陣列），可加 table、files（附件）、images（圖片）、links（外部系統連結）。source_url 只是舊站原文出處，不會顯示。deadline 填 YYYY-MM-DD，網頁會自動標示「已截止」。_核對 只給系辦看。",
   "categories": [
     {
       "id": "announce",
@@ -23,31 +23,115 @@
       "id": "2094",
       "category": "announce",
       "title": "116 學年度特殊選才招生考試面試注意事項",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2094"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2094",
+      "body": [
+        "本系 116 學年度特殊選才招生考試面試，於 115 年 12 月 5 日（星期六）上午 9 時開始，地點在生命科學館 LS124，採個別面試。請於面試前 20 分鐘到生命科學館 LS125 報到。",
+        "請攜帶准考證與國民身分證正本；身分證可用護照、駕照或附照片的健保 IC 卡代替。交通方式請參考學校交通與地圖頁面，其他未盡事宜依學校規定辦理。",
+        "開車到校的考生可以掃描准考證上的 QR code 折抵停車費。離場前請先透過線上停車查詢或繳費機完成折抵，每個 QR code 限用一次、最長 8 小時，繳費後請在 20 分鐘內離場。",
+        "如有疑問，請於上班時間聯絡蕭淑文小姐，電話 04-23590121 轉 32402，Email sw2842@thu.edu.tw。"
+      ],
+      "links": [
+        {
+          "label": "東海大學交通與地圖",
+          "url": "http://www.thu.edu.tw/web/guide/detail.php?scid=22&sid=34"
+        },
+        {
+          "label": "停車費查詢與繳費",
+          "url": "https://ithu.tw/23598900"
+        }
+      ],
+      "_核對": "舊站另附面試時程表圖片，可能含考生資訊，新站未放。"
     },
     {
       "id": "2092",
       "category": "announce",
       "title": "116 學年度碩士班甄試入學第 1 梯次錄取名單",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2092"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2092",
+      "body": [
+        "東海大學公告 116 學年度碩士班甄試入學第 1 梯次錄取名單。本系生醫組依缺額正取 1 名，生態暨生物多樣性組正取 5 名。",
+        "成績單與錄取通知請至報名網頁「考試結果」下載，學校不另寄紙本。正取生須於 115 年 12 月 4 日上午 10 時至 12 月 11 日中午 12 時完成網路報到，逾期視同放棄。",
+        "備取遞補自 115 年 12 月 15 日起至 115 學年度第 2 學期開學（預計 116 年 2 月 22 日）止，每週二、四公告，備取生須在公告期限內完成網路報到。",
+        "預計於 116 年 2 月 22 日前取得學位或同等學力證明者，可於 116 年 1 月 14 日前申請提前於 115 學年度第 2 學期入學。「優秀新生入學獎勵」辦法請見招生網站研究所招生專區。"
+      ],
+      "links": [
+        {
+          "label": "東海大學招生資訊網",
+          "url": "http://recruit.thu.edu.tw"
+        }
+      ],
+      "_核對": "錄取名單細節未放上新站，只保留各組錄取人數。"
     },
     {
       "id": "2096",
       "category": "announce",
       "title": "2026 ICDL 資訊安全能力競賽",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2096"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2096",
+      "date": "2026-12-02",
+      "body": [
+        "中華民國電腦技能基金會與國立成功大學資安科技研究中心、計算機與網路中心合辦「2026 ICDL 資訊安全能力競賽」，於 2026 年 12 月 19 日（星期六）在成功大學自強校區舉行，採線上報名。",
+        "參賽資格、獎項與報名期限請見附件簡章。學校聯絡人為張廣欽先生，電話 04-23590121 轉 30232，Email erick@thu.edu.tw。"
+      ],
+      "files": [
+        {
+          "id": "news-2096-1",
+          "label": "2026 ICDL 資訊安全能力競賽公文",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=43ca7da81fbf3c320cfdb9376ece9183.PDF",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2096-2",
+          "label": "2026 ICDL 資訊安全能力競賽簡章",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=a0686c5549d1713051b5cbd41209cacc.pdf",
+          "ext": ".pdf"
+        }
+      ]
     },
     {
       "id": "2095",
       "category": "announce",
       "title": "2027 台積電生物多樣性獎學金暨提案獎勵計畫",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2095"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2095",
+      "body": [
+        "農業部生物多樣性研究所與台積電「EcoPlus! 生態共融計畫」辦理「2027 台積電生物多樣性獎學金暨提案獎勵計畫」，表揚生物多樣性保育工作並鼓勵跨領域提案。申請期間為 2027 年 2 月 1 日至 3 月 15 日，以主辦單位最終公告為準。",
+        "獎項分為四類。新秀獎給生物相關科系大學部學生，可個人或組隊並由老師指導，須繳交保育報告並簡報；菁英獎給生物相關科系在學或畢業 2 年內的碩博士生；提案獎給國內大學或公立研究機構；深耕獎給國內 NGO、NPO、研究團體或其他組織。",
+        "說明會將於 2026 年 12 月 7 日 12:30–13:40 在本系 LS114 舉行，另有 12 月 1 日臺灣師範大學、12 月 14 日屏東科技大學場次。報名採先到先得，前 100 名提供餐點與小禮物。",
+        "聯絡人為生物多樣性研究所黃朝卿先生，電話（049）2761331，Email hcch0725@tbri.gov.tw。"
+      ],
+      "files": [
+        {
+          "id": "news-2095-1",
+          "label": "2027 台積電生物多樣性獎學金說明會海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=d0ad446dcce0582b1ef10849e9d0ee73.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "台積電生物多樣性獎學金網站",
+          "url": "https://ecoplusbiodiversityaward.com"
+        },
+        {
+          "label": "說明會報名表",
+          "url": "https://forms.gle/Lf8wWMqhE3grwDS69"
+        }
+      ]
     },
     {
       "id": "2075",
       "category": "announce",
       "title": "恭賀本系二位傑出系友榮獲東海大學榮譽講座",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2075"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2075",
+      "body": [
+        "恭賀本系兩位傑出系友，第 18 屆系友施明哲院士與第 20 屆系友唐堂院士，榮獲東海大學榮譽講座，並於七十一週年校慶期間返校受頒。"
+      ],
+      "images": [
+        {
+          "id": "news-2075-img",
+          "image_source": "http://biology.thu.edu.tw/files/users/2954/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%83%E5%8D%81%E4%B8%80%E9%80%B1%E5%B9%B4%E6%A6%AE%E8%AD%BD%E8%AC%9B%E5%BA%A7%E9%A0%92%E6%8E%88%E5%85%B8%E7%A6%AE.png",
+          "alt": "東海大學七十一週年榮譽講座頒授典禮"
+        }
+      ],
+      "_核對": "舊站此則只有標題與圖片；內文依系主任的話與圖片檔名補寫，請確認。"
     },
     {
       "id": "2049",
@@ -55,66 +139,281 @@
       "title": "生命科學系（生醫組）誠徵專任教師",
       "deadline": "2027-02-28",
       "pinned": true,
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2049"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news1&Sn=2049",
+      "body": [
+        "東海大學生命科學系生醫組誠徵助理教授以上專任教師 1 名，自 2027 年 8 月 1 日起聘。",
+        "徵求專長為神經科學、認知與行為科學、轉譯醫學或生物醫學研究。需能教授普通生物學、神經科學、轉譯醫學、分子與細胞生物學等課程，可用英文授課者尤佳。",
+        "應徵者須具博士學位與博士後研究經驗，近五年至少發表 2 篇 SCI 期刊論文，並曾參與或正在執行研究計畫。",
+        "應備資料包括履歷與著作目錄、學位證書影本、代表著作至多 3 篇、至少 3 門課的教學大綱、教學理念、未來研究計畫，以及 3 封推薦信（請推薦人直接寄至系辦）。",
+        "請於 2027 年 2 月 28 日前將紙本資料寄至 407224 台中市西屯區臺灣大道四段 1727 號 東海大學生命科學系；海外申請者可寄送電子檔。聯絡人蕭淑文小姐，電話 04-23590121 轉 32402，Email sw2842@thu.edu.tw。"
+      ],
+      "images": [
+        {
+          "id": "news-2049-img",
+          "image_source": "http://biology.thu.edu.tw/files/users/2954/image-20260701152112-1.png",
+          "alt": "生醫組徵聘教師"
+        }
+      ],
+      "_核對": "舊站另有英文版徵才內容，新站目前只放中文。"
     },
     {
       "id": "1917",
       "category": "course",
       "title": "115 學年度上學期 Seminar 專題討論時間表",
       "date": "2026-11-25",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=1917"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=1917",
+      "body": [
+        "115 學年度上學期專題討論（Seminar）的演講時程與海報如下，歡迎全系師生參加。"
+      ],
+      "table": {
+        "head": [
+          "日期",
+          "講者"
+        ],
+        "rows": [
+          [
+            "2026-10-28",
+            "陳小樺"
+          ],
+          [
+            "2026-11-25",
+            "曾廣瑜"
+          ],
+          [
+            "2026-12-02",
+            "詹仕凡"
+          ],
+          [
+            "2026-12-09",
+            "鄭元誠"
+          ],
+          [
+            "2026-12-23",
+            "鄭琬萱"
+          ]
+        ]
+      },
+      "files": [
+        {
+          "id": "seminar-1151028",
+          "label": "10/28 陳小樺 海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=c7881b1c4dad46de50510cd140b0de47.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "seminar-1151125",
+          "label": "11/25 曾廣瑜 海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=fd8d8aa8e13a704e187a22e008ff0540.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "seminar-1151202",
+          "label": "12/02 詹仕凡 海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=7382249588001b50ee52ffd3eb685728.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "seminar-1151209",
+          "label": "12/09 鄭元誠 海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=072b050c0937c063eafad425f0939462.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "seminar-1151223",
+          "label": "12/23 鄭琬萱 海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=7f05f6964e00335b18a6435c595dc669.pdf",
+          "ext": ".pdf"
+        }
+      ]
     },
     {
       "id": "2090",
       "category": "course",
       "title": "啟新生技 × 台美檢驗 實習招募",
       "deadline": "2026-12-07",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2090"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2090",
+      "date": "2026-11-23",
+      "body": [
+        "啟新生技與台美檢驗科技（位於新北市五股、新莊）招收實驗室與研發實習生，對象為相關科系升大四學生、碩士班在學生，以及應屆畢業的大學生或碩士生，不限人數。準備升學的同學建議選擇研究專題，但須能每天到班。",
+        "學期實習為 2027 年 2 月 22 日至 6 月 30 日，申請至 115 年 12 月 7 日截止，12 月舉行團體面試、12 月 23 日前公布結果；暑期實習為 2027 年 7 月 1 日至 8 月 27 日。",
+        "每週到班 5 天，多數部門 8:00–17:00（部分 8:30–17:30），中午休息 1 小時。學期實習每月全勤獎金 15,000 元、暑期每月 5,000 元，並提供團體保險，不提供餐食、住宿與交通車。",
+        "申請請準備公司制式履歷、成績單（附老師推薦信尤佳）與面試問題回覆表。完成時數並通過考評者發給實習證明；畢業後一個月內到職且考評達 70 分以上者另有留任獎金。"
+      ],
+      "files": [
+        {
+          "id": "news-2090-1",
+          "label": "啟新集團實習申請相關說明",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=700d83b593091a234c5ff0cd366b29c3.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2090-2",
+          "label": "啟新集團實習生職缺介紹",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=58c817c590239acb0db9a1c1097eaff2.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2090-3",
+          "label": "面試問題回覆表",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=4ebd7e522f4ab726028c069ef4da0aad.xlsx",
+          "ext": ".xlsx"
+        }
+      ],
+      "_核對": "舊站寫暑期實習申請截止為 2026 年 5 月 24 日，早於公告日期，應為 2027 年，請確認。"
     },
     {
       "id": "2091",
       "category": "course",
       "title": "臺北捷運 116 年大專院校學生實習計畫",
       "deadline": "2026-12-18",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2091"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2091",
+      "date": "2026-11-24",
+      "body": [
+        "臺北大眾捷運股份有限公司辦理「116 年臺北捷運公司大專院校學生實習計畫」，對象為國內公私立大專院校相關科系在學學生，共提供 26 個實習名額，受理申請至 115 年 12 月 18 日。",
+        "實施計畫與申請表請見附件。聯絡人為臺北捷運楊鈞譯先生，電話 02-25363001 轉 8534，Email e27799@metro.taipei。"
+      ],
+      "files": [
+        {
+          "id": "news-2091-1",
+          "label": "實習實施計畫",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=97d8114780418e21a645dc769e9b8a7b.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2091-2",
+          "label": "實習申請表",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=1aef599a8acacb30aec29c28c6cf8a11.odt",
+          "ext": ".odt"
+        }
+      ]
     },
     {
       "id": "2089",
       "category": "course",
       "title": "台灣高鐵 116 年全年實習方案",
       "deadline": "2026-12-31",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2089"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2089",
+      "date": "2026-11-16",
+      "body": [
+        "台灣高速鐵路股份有限公司推出「116 年台灣高鐵全年實習方案」，實習期間提供薪資與多項福利，並安排完整訓練。",
+        "申請資料包括人事資料表與自傳（須電腦打字）、近兩學期出缺勤紀錄與成績單（均須學校用印）。高鐵不受理學生個人申請，須由學校或系所彙整後，於 115 年 12 月 31 日前以 Email 寄送；錄取後由公司與學校簽訂實習合約。",
+        "有意申請的同學請先與系辦聯絡。高鐵聯絡人為人力資源處鄭佳惠小姐，電話 02-8789-2000 轉 73016，Email ch_cheng@thsrc.com.tw。"
+      ],
+      "files": [
+        {
+          "id": "news-2089-1",
+          "label": "高鐵公文",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=c7e50f7a3e83fefce84b03473abf4dfc.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2089-2",
+          "label": "實習方案說明",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=5831d44cb4aaef5b3239c32747b3cdf9.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2089-3",
+          "label": "報名名冊（xls）",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=a26e1e1ce5a342f4c65a35ff6736e0e1.xls",
+          "ext": ".xls"
+        },
+        {
+          "id": "news-2089-4",
+          "label": "報名資料（xlsx）",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=b6760a7016262d5ebcafa30e3655a51f.xlsx",
+          "ext": ".xlsx"
+        },
+        {
+          "id": "news-2089-5",
+          "label": "人事資料表",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=75e2c93df11326a74511bc196708c0e1.docx",
+          "ext": ".docx"
+        }
+      ]
     },
     {
       "id": "2076",
       "category": "course",
       "title": "衛武營 116 年第一梯次領航就業實習計畫",
       "deadline": "2026-11-30",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2076"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news5&Sn=2076",
+      "date": "2026-10-15",
+      "body": [
+        "衛武營國家藝術文化中心辦理「116 年第一梯次領航就業實習計畫」，讓學生在畢業前累積藝文場館實務經驗。實習單位包括藝術總監辦公室、營運、行銷、藝術教育推廣、節目與技術等部門。",
+        "實習期間為 2027 年 2 月至 6 月，報名至 115 年 11 月 30 日，12 月 17 日統一面試，預計 2027 年 1 月 8 日前後於衛武營網站公布結果。申請資格與報名方式請見附件簡章。",
+        "聯絡人為衛武營行政部人力資源組謝宜真小姐，電話 07-2626725，Email ichen.hsieh@npac-weiwuying.org。"
+      ],
+      "files": [
+        {
+          "id": "news-2076-1",
+          "label": "領航就業實習計畫簡章",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=5bbe17f69a105357b15dd2409450c256.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "news-2076-2",
+          "label": "領航就業實習計畫報名表",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=e91be69a42924459115b4b939c06ac35.docx",
+          "ext": ".docx"
+        }
+      ]
     },
     {
       "id": "2085",
       "category": "seminar",
-      "title": "Evolutionary and behavioral ecology of anurans…",
+      "title": "Evolutionary and behavioral ecology of anurans: from reproductive strategies to environ…",
       "speaker": "鄭元誠 博士",
       "event_date": "2026-12-09",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2085"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2085",
+      "body": [
+        "演講詳細資訊請見海報。"
+      ],
+      "images": [
+        {
+          "id": "news-2085-poster",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(286).png",
+          "alt": "專題演講海報"
+        }
+      ],
+      "_核對": "舊站標題被截斷，請提供完整講題。"
     },
     {
       "id": "2087",
       "category": "seminar",
-      "title": "Plant Biodiversity",
+      "title": "Plant Biodiversity: From Evolutionary History to Human–Plant Relationships",
       "speaker": "陳綺娟 博士",
       "event_date": "2026-12-04",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2087"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2087",
+      "body": [
+        "演講詳細資訊請見海報。"
+      ],
+      "images": [
+        {
+          "id": "news-2087-poster",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(291).png",
+          "alt": "專題演講海報"
+        }
+      ]
     },
     {
       "id": "2084",
       "category": "seminar",
-      "title": "Why Do Species Stop Where They Do?…",
+      "title": "Why Do Species Stop Where They Do? Species Interactions and Range Limits…",
       "speaker": "詹仕凡 博士",
       "event_date": "2026-12-02",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2084"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2084",
+      "body": [
+        "演講詳細資訊請見海報。"
+      ],
+      "images": [
+        {
+          "id": "news-2084-poster",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(285).png",
+          "alt": "專題演講海報"
+        }
+      ],
+      "_核對": "舊站標題被截斷，請提供完整講題。"
     },
     {
       "id": "2083",
@@ -122,31 +421,110 @@
       "title": "Exploring dynamic ecosystems…",
       "speaker": "曾廣瑜 博士",
       "event_date": "2026-11-25",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2083"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2083",
+      "body": [
+        "演講詳細資訊請見海報。"
+      ],
+      "images": [
+        {
+          "id": "news-2083-poster",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(284).png",
+          "alt": "專題演講海報"
+        }
+      ],
+      "_核對": "舊站標題被截斷，請提供完整講題。"
     },
     {
       "id": "2082",
       "category": "seminar",
-      "title": "影像之路分享",
+      "title": "期待人人有功練的未來——陳小樺的影像之路分享",
       "speaker": "陳小樺 導演",
       "event_date": "2026-10-28",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2082"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2082",
+      "body": [
+        "演講詳細資訊請見海報。"
+      ],
+      "images": [
+        {
+          "id": "news-2082-poster",
+          "image_source": "https://biology.thu.edu.tw/files/users/2954/image(283).png",
+          "alt": "專題演講海報"
+        }
+      ]
     },
     {
       "id": "2033",
       "category": "feature",
-      "title": "澎湖南方四島魚類研究成果",
+      "title": "海洋保育的科學守護者：揭開澎湖南方四島魚類「成年的秘密」",
       "date": "2026-04-16",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news3&Sn=2033",
-      "image_source": "https://biology.thu.edu.tw/files/news/acc78bd460069331d151bc638597232d.jpg"
+      "image_source": "https://biology.thu.edu.tw/files/news/acc78bd460069331d151bc638597232d.jpg",
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news3&Sn=2033",
+      "body": [
+        "本系團隊研究澎湖南方四島國家公園的礁岩魚類，成果發表於國際保育期刊，並獲中央社、自由時報等媒體報導。",
+        "研究發現石斑、鸚哥魚和笛鯛隨著成長會改變棲地偏好。幼魚以大型藻床做為育幼場，成魚則移往結構複雜的礁區，笛鯛成魚則偏好沙地。",
+        "團隊結合臉書釣魚漁獲照片、潛水影像調查（DOV）與水下目視調查（UVC），發現魚類密度在 2013 到 2015 年間下降一半，2023–2024 年已從每平方公尺 0.07 尾回升到 0.12 尾，但物種組成已經改變。研究建議採取同時保護幼魚與成魚熱點的兩層分區策略。"
+      ],
+      "images": [
+        {
+          "id": "news-2033-1",
+          "image_source": "https://biology.thu.edu.tw/files/users/2392/%E6%BD%9B%E6%B0%B4%E8%AA%BF%E6%9F%A5%E5%B7%A5%E4%BD%9C.jpg",
+          "alt": "潛水調查工作"
+        },
+        {
+          "id": "news-2033-2",
+          "image_source": "https://biology.thu.edu.tw/files/users/2392/%E6%BE%8E%E6%B9%96%20%E8%B1%B9%E9%B1%A0%E7%9F%B3%E6%96%91.JPG",
+          "alt": "澎湖的豹鱠石斑"
+        },
+        {
+          "id": "news-2033-3",
+          "image_source": "https://biology.thu.edu.tw/files/users/2392/%E6%BE%8E%E6%B9%96%E8%AA%BF%E6%9F%A52024_%E5%B3%B6%E6%BE%B3%E4%B8%83%E4%B8%83%E6%8F%90%E4%BE%9B02.jpg",
+          "alt": "2024 年澎湖調查"
+        }
+      ],
+      "links": [
+        {
+          "label": "台灣科技媒體中心專家意見",
+          "url": "https://smctw.tw/19749/"
+        },
+        {
+          "label": "中央社報導",
+          "url": "https://www.cna.com.tw/news/ahel/202604160201.aspx"
+        },
+        {
+          "label": "自由時報報導",
+          "url": "https://news.ltn.com.tw/amp/news/life/breakingnews/5405734"
+        },
+        {
+          "label": "研究亮點：替澎湖的石斑與鸚哥魚找到育嬰房",
+          "url": "index.html#hl-wen"
+        }
+      ]
     },
     {
       "id": "1604",
       "category": "feature",
       "title": "系友施明哲、唐堂榮膺中研院第 33 屆院士",
       "date": "2022-07-10",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news3&Sn=1604",
-      "image_source": "https://biology.thu.edu.tw/files/news/cache.ef8fac8d5728fc71610a5955964ba319.jpg.w500_h268.jpg"
+      "image_source": "https://biology.thu.edu.tw/files/news/cache.ef8fac8d5728fc71610a5955964ba319.jpg.w500_h268.jpg",
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news3&Sn=1604",
+      "body": [
+        "中央研究院公布第 33 屆院士名單，本系前身東海大學生物系的兩位系友施明哲與唐堂，同時當選生命科學組院士。",
+        "施明哲院士為 1976 年畢業系友，取得美國愛荷華大學遺傳學博士，曾任該校教授與比較基因體中心主任，後來主持中研院農業生物科技研究中心並擔任秘書長，以精準育種平台將作物育種時間從 10–15 年縮短到 3–5 年著稱。",
+        "唐堂院士為 1978 年畢業系友，取得耶魯大學遺傳學博士，現為中研院生物醫學科學研究所特聘研究員，研究分子細胞生物學、人類遺傳學、腦部發育與小頭症。加上吳春放、吳仲義兩位院士，東海生物系系友已有四位中研院院士。"
+      ],
+      "images": [
+        {
+          "id": "news-1604-1",
+          "image_source": "http://biology.thu.edu.tw/files/users/22/%E4%B8%AD%E7%A0%94%E9%99%A2%E5%A3%AB%E6%96%BD%E6%98%8E%E5%93%B2.jpg",
+          "alt": "中研院第 33 屆院士施明哲"
+        },
+        {
+          "id": "news-1604-2",
+          "image_source": "http://biology.thu.edu.tw/files/users/22/%E4%B8%AD%E7%A0%94%E9%99%A2%E5%A3%AB%E5%94%90%E5%A0%82.jpg",
+          "alt": "中研院第 33 屆院士唐堂"
+        }
+      ],
+      "_核對": "舊站列表日期為 2022-07-10，但內文指中研院於 2020 年 7 月 7 日公布第 33 屆院士，請確認日期。"
     },
     {
       "id": "60th",
@@ -154,7 +532,108 @@
       "title": "《生生不息》東海大學生物系／生命科學系 60 週年特輯",
       "date": "2020-02-27",
       "image_source": "https://biology.thu.edu.tw/files/news/066da210f0dfa442390ba8ae30eddc58.jpg",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=news3"
+      "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news3",
+      "body": [
+        "東海大學生物系／生命科學系 60 週年特輯《生生不息》免費線上閱讀。林惠真老師在特輯中回顧系史，從 1955 年創校時的七個學系之一，到 2004 年更名為生命科學系並分為生態與生物醫學兩組。",
+        "特輯收錄 13 位系友與師長的回憶，強調系上扎實的實驗訓練與對生物多樣性的尊重。紙本每本 500 元，收入全數挹注系上獎學金。"
+      ],
+      "images": [
+        {
+          "id": "news-60th-1",
+          "image_source": "https://biology.thu.edu.tw/files/users/2369/%E7%94%9F%E7%94%9F%E4%B8%8D%E6%81%AF2.png",
+          "alt": "《生生不息》60 週年特輯"
+        },
+        {
+          "id": "news-60th-2",
+          "image_source": "https://biology.thu.edu.tw/files/users/2369/13%E4%BD%8D%E7%B3%BB%E5%8F%8B.png",
+          "alt": "特輯收錄的 13 位系友與師長"
+        }
+      ],
+      "files": [
+        {
+          "id": "sheng-sheng-cover",
+          "label": "《生生不息》封面",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=d2aec709b49467b9a7deffa17f621be9.pdf",
+          "ext": ".pdf"
+        },
+        {
+          "id": "sheng-sheng-body",
+          "label": "《生生不息》內文",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=219e1b875767162b09eeb9c321ba9150.pdf",
+          "ext": ".pdf"
+        }
+      ]
+    },
+    {
+      "id": "field-course",
+      "category": "feature",
+      "title": "生科系田野課程，開放限量高中生參與",
+      "date": "2024-05-01",
+      "body": [
+        "為培養高中生的生態與環境素養、科學探究能力與野外調查技術，系上田野課程開放 5 名即將升高二、高三的高中生（含自學生）申請參加。",
+        "課程 7 月 1–4 日在東海生科系上課（不提供住宿），7 月 5–10 日到南投蓮華池研究中心進行野外實習（含交通與住宿），學員須在蓮華池完成一項獨立科學專題。學費全免，活動費 2,000 元，全程參與者發給結業證書。",
+        "申請須填寫線上表單，並上傳高中成績單（自學生可附學習計畫或報告）、300 字動機說明與一封推薦信。"
+      ],
+      "links": [
+        {
+          "label": "課程簡章",
+          "url": "https://t.ly/GiDdA"
+        }
+      ],
+      "_核對": "這是 2024 年的招生資訊（7 月 1–10 日、5 月 30 日截止），舊站首頁仍掛著；若有新一年度的梯次請更新，否則可改為課程介紹。日期 2024-05-01 為暫定排序用。"
+    },
+    {
+      "id": "coral-workshop",
+      "category": "feature",
+      "title": "珊瑚礁生物多樣性與水下生態調查技術研習會",
+      "date": "2024-05-02",
+      "body": [
+        "由中央研究院、東海大學與臺灣珊瑚礁學會合辦，邀請珊瑚礁生物多樣性研究者授課，並與 PADI 課程總監合作開設 12 天開放水域潛水課程，學員可取得潛水證照。",
+        "潛水訓練在綠島海洋研究站進行。課程列為東海生命科學系 3 學分選修，外校相關科系學生也可修習取得學分。"
+      ],
+      "images": [
+        {
+          "id": "coral-1",
+          "image_source": "https://biology.thu.edu.tw/files/users/2369/S__23699506.jpg",
+          "alt": "水下潛水訓練"
+        },
+        {
+          "id": "coral-2",
+          "image_source": "https://biology.thu.edu.tw/files/users/2369/S__23699505.jpg",
+          "alt": "在綠島與海蛇一起訓練"
+        },
+        {
+          "id": "coral-3",
+          "image_source": "https://biology.thu.edu.tw/files/users/2369/30420656_425576424557380_1544009025066754481_o.jpg",
+          "alt": "傳統的水下結業典禮"
+        }
+      ],
+      "links": [
+        {
+          "label": "研習會報名網站",
+          "url": "https://crbestworkshop.biodiv.tw/"
+        }
+      ],
+      "_核對": "舊站標題寫 2026 年 7 月 25 日至 8 月 7 日，內文卻寫 2024 年 7 月 22 日至 8 月 2 日，新站暫不寫日期，請提供正確梯次。"
+    },
+    {
+      "id": "20261223",
+      "category": "seminar",
+      "title": "專題演講",
+      "speaker": "鄭琬萱",
+      "event_date": "2026-12-23",
+      "body": [
+        "演講海報請見附件。"
+      ],
+      "files": [
+        {
+          "id": "seminar-1151223",
+          "label": "12/23 鄭琬萱 海報",
+          "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=7f05f6964e00335b18a6435c595dc669.pdf",
+          "ext": ".pdf"
+        }
+      ],
+      "_核對": "舊站只有海報，請提供講題與講者頭銜。"
     }
   ]
 }

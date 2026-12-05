@@ -28,19 +28,10 @@
     ],
     "giving": {
       "text": "系友與各界的捐款支持獎學金、學生國際交流與教學研究環境改善。捐款方式、基金管理辦法與年度報告請見下列連結。",
-      "links": [
-        {
-          "label": "捐款方式",
-          "url": "https://biology.thu.edu.tw/redirect.php?ID=deve1"
-        },
-        {
-          "label": "基金設置及管理辦法",
-          "url": "https://biology.thu.edu.tw/redirect.php?ID=Regulation"
-        },
-        {
-          "label": "年度報告",
-          "url": "https://biology.thu.edu.tw/redirect.php?ID=About3"
-        }
+      "pages": [
+        "about-giving-methods",
+        "about-fund-regulations",
+        "about-annual-reports"
       ]
     }
   },
@@ -120,13 +111,16 @@
         ],
         "links": [
           {
-            "label": "招生公告",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=enrollnews"
+            "label": "招生公告（最新消息）",
+            "url": "news.html#announce"
           },
           {
-            "label": "東海大學優秀新生入學獎勵辦法（PDF）",
-            "url": "http://biology.thu.edu.tw/files/users/2954/%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E8%B7%AF%E6%80%9D%E7%BE%A9%E7%8D%8E%E5%AD%B8%E9%87%91%E8%BE%A6%E6%B3%95.pdf"
+            "label": "東海大學招生資訊網",
+            "url": "https://recruit.thu.edu.tw/"
           }
+        ],
+        "pages": [
+          "academics-handbook"
         ]
       },
       {
@@ -135,15 +129,10 @@
         "paragraphs": [
           "碩士班與博士班的招生時程與名額請見招生公告。歡迎在報考前先與有興趣的指導老師聯繫，了解實驗室的研究方向。"
         ],
-        "links": [
-          {
-            "label": "碩士班必修科目表",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course21"
-          },
-          {
-            "label": "博士班必修科目表",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=course31"
-          }
+        "pages": [
+          "academics-master-required",
+          "academics-phd-required",
+          "academics-master-prereq"
         ]
       },
       {
@@ -151,21 +140,24 @@
         "title": "國際學生",
         "links": [
           {
-            "label": "僑生",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=page2"
+            "label": "僑生專區（國際處）",
+            "url": "http://oiep.thu.edu.tw/OCS/main.php"
           },
           {
-            "label": "外國學生",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=page3"
+            "label": "外國學生專區（國際處）",
+            "url": "http://oiep.thu.edu.tw/INTL/main.php"
           },
           {
-            "label": "陸生",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=page4"
-          },
-          {
-            "label": "Prospective Students（English）",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=34656757"
+            "label": "陸生專區（國際處）",
+            "url": "http://oiep.thu.edu.tw/page3/super_pages.php?ID=page301"
           }
+        ],
+        "paragraphs": [
+          "僑生、外國學生與陸生的申請，由東海大學國際教育合作處統一辦理，申請資格與時程請見國際處專區；有任何問題也歡迎聯絡系辦。"
+        ],
+        "pages": [
+          "admissions-prospective",
+          "academics-dual-degree"
         ]
       },
       {
@@ -174,15 +166,9 @@
         "paragraphs": [
           "系上為高中生提供認識生命科學的活動資訊與線上導覽影片，歡迎提前了解東海生科的學習樣貌。"
         ],
-        "links": [
-          {
-            "label": "高中生相關活動",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=highschoolact"
-          },
-          {
-            "label": "生科系線上導覽影片",
-            "url": "https://www.youtube.com/watch?v=Bw2QEaj1qu4"
-          }
+        "pages": [
+          "admissions-highschool",
+          "admissions-student-association"
         ]
       },
       {
@@ -191,11 +177,9 @@
         "paragraphs": [
           "除學校獎學金外，系上另有多項系友與各界捐贈的冠名獎學金與助學金。第一學年普通生物學成績前 30 名者，可獲「生命科學創新獎學金」學業優良獎。"
         ],
-        "links": [
-          {
-            "label": "系獎學金及申請辦法",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=scholarship"
-          }
+        "pages": [
+          "admissions-scholarships",
+          "about-giving-methods"
         ]
       }
     ],
@@ -229,31 +213,13 @@
       {
         "id": "outputs",
         "title": "學術成果",
-        "links": [
-          {
-            "label": "期刊論文",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=writingjournal"
-          },
-          {
-            "label": "大學專題論文",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Seminarpaper"
-          },
-          {
-            "label": "專書",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Selectedbook"
-          },
-          {
-            "label": "專利",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Patent"
-          },
-          {
-            "label": "榮譽獎項",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Honor"
-          },
-          {
-            "label": "系上出版品",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=others"
-          }
+        "pages": [
+          "research-publications",
+          "research-presentations",
+          "research-books",
+          "research-patents",
+          "research-honors",
+          "news-60th"
         ]
       }
     ]
@@ -265,23 +231,11 @@
       {
         "id": "intern",
         "title": "實習資訊",
-        "links": [
-          {
-            "label": "實習課程與辦法",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=practical"
-          },
-          {
-            "label": "歷年實習場域",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=intern-company"
-          },
-          {
-            "label": "近年學生實習單位",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=Internship3"
-          },
-          {
-            "label": "東海校內實習資源",
-            "url": "https://biology.thu.edu.tw/redirect.php?ID=THU-resource"
-          }
+        "pages": [
+          "careers-internship-rules",
+          "careers-internship-sites",
+          "careers-career-resources",
+          "news#course"
         ]
       }
     ]

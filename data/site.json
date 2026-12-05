@@ -70,21 +70,21 @@
     {
       "id": "ql-student",
       "label": "系學會",
-      "url": "https://biology.thu.edu.tw/redirect.php?ID=student",
       "desc": "學生活動與系學會",
-      "image_source": "https://biology.thu.edu.tw/files/banner_pic/41b2117d1637368c25166fa8e4040514.jpg"
+      "image_source": "https://biology.thu.edu.tw/files/banner_pic/41b2117d1637368c25166fa8e4040514.jpg",
+      "page": "admissions-student-association"
     }
   ],
   "highlights": [
     {
       "title": "暑期田野課程",
       "text": "走出教室，在野外學習生態調查與資料蒐集。",
-      "url": "https://biology.thu.edu.tw/en/app/news.php?Sn=1726"
+      "url": "news-field-course.html"
     },
     {
       "title": "珊瑚礁生態調查研習",
       "text": "珊瑚礁生物多樣性與水下生態調查技術研習會。",
-      "url": "http://biology.thu.edu.tw/app/news.php?Sn=1303"
+      "url": "news-coral-workshop.html"
     },
     {
       "title": "AI 與生醫跨域學習",
