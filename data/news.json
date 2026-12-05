@@ -362,11 +362,12 @@
     {
       "id": "2085",
       "category": "seminar",
-      "title": "Evolutionary and behavioral ecology of anurans: from reproductive strategies to environ…",
+      "title": "Evolutionary and behavioral ecology of anurans: from reproductive strategies to environmental adaptation：探討蛙類在多變環境下的演化與繁殖策略",
       "speaker": "鄭元誠 博士",
       "event_date": "2026-12-09",
       "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2085",
       "body": [
+        "本場演講由國立臺灣師範大學生命科學系博士後研究員鄭元誠博士主講。",
         "演講詳細資訊請見海報。"
       ],
       "images": [
@@ -375,17 +376,17 @@
           "image_source": "https://biology.thu.edu.tw/files/users/2954/image(286).png",
           "alt": "專題演講海報"
         }
-      ],
-      "_核對": "舊站標題被截斷，請提供完整講題。"
+      ]
     },
     {
       "id": "2087",
       "category": "seminar",
-      "title": "Plant Biodiversity: From Evolutionary History to Human–Plant Relationships",
+      "title": "Plant Biodiversity: From Evolutionary History to Human–Plant Relationships：探討氣候變遷與人類活動下的植物多樣性",
       "speaker": "陳綺娟 博士",
       "event_date": "2026-12-04",
       "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2087",
       "body": [
+        "本場演講由芬蘭赫爾辛基大學博士後研究員陳綺娟博士主講。",
         "演講詳細資訊請見海報。"
       ],
       "images": [
@@ -399,11 +400,12 @@
     {
       "id": "2084",
       "category": "seminar",
-      "title": "Why Do Species Stop Where They Do? Species Interactions and Range Limits…",
+      "title": "Why Do Species Stop Where They Do? Species Interactions and Range Limits from Theory to Conservation：物種為何止步於此？",
       "speaker": "詹仕凡 博士",
       "event_date": "2026-12-02",
       "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2084",
       "body": [
+        "本場演講由中央研究院博士後研究員詹仕凡博士主講。",
         "演講詳細資訊請見海報。"
       ],
       "images": [
@@ -412,17 +414,17 @@
           "image_source": "https://biology.thu.edu.tw/files/users/2954/image(285).png",
           "alt": "專題演講海報"
         }
-      ],
-      "_核對": "舊站標題被截斷，請提供完整講題。"
+      ]
     },
     {
       "id": "2083",
       "category": "seminar",
-      "title": "Exploring dynamic ecosystems…",
+      "title": "Exploring dynamic ecosystems through machine learning and simulation models：利用機器學習與模擬模型解析複雜生態交互作用",
       "speaker": "曾廣瑜 博士",
       "event_date": "2026-11-25",
       "source_url": "https://biology.thu.edu.tw/redirect.php?ID=news4&Sn=2083",
       "body": [
+        "本場演講由國立彰化師範大學地理學系長期生態研究站曾廣瑜博士主講。",
         "演講詳細資訊請見海報。"
       ],
       "images": [
@@ -431,8 +433,7 @@
           "image_source": "https://biology.thu.edu.tw/files/users/2954/image(284).png",
           "alt": "專題演講海報"
         }
-      ],
-      "_核對": "舊站標題被截斷，請提供完整講題。"
+      ]
     },
     {
       "id": "2082",
@@ -619,10 +620,11 @@
     {
       "id": "20261223",
       "category": "seminar",
-      "title": "專題演講",
-      "speaker": "鄭琬萱",
+      "title": "Understanding and Predicting Ecosystem Functioning in a Changing Environment：探討環境變遷對生態系功能的影響",
+      "speaker": "鄭琬萱 博士",
       "event_date": "2026-12-23",
       "body": [
+        "本場演講由國立臺灣大學漁業科學研究所博士後研究員鄭琬萱博士主講。",
         "演講海報請見附件。"
       ],
       "files": [
@@ -632,8 +634,7 @@
           "file_source": "https://biology.thu.edu.tw/download.php?dir=news&filename=7f05f6964e00335b18a6435c595dc669.pdf",
           "ext": ".pdf"
         }
-      ],
-      "_核對": "舊站只有海報，請提供講題與講者頭銜。"
+      ]
     }
   ]
 }
